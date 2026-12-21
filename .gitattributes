@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.ttf binary
+*.pdf binary
+*.png binary
+*.woff2 binary
+kOA-Workflow-Studio.html linguist-generated=true
+examples/variants.csv linguist-generated=true
+examples/mosaic-links.json linguist-generated=true
+examples/furniture-plan.json linguist-generated=true
+
+# Markdown hard line breaks in the generated reference.
+Workflow-Codex.md whitespace=-blank-at-eol

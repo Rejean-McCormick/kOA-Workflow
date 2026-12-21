@@ -1,0 +1,159 @@
+{
+  "format": "koa.workflow/1.0",
+  "id": "custom",
+  "editions": [
+    {
+      "spec": {
+        "rules": [],
+        "inserts": [],
+        "custom": {
+          "title": "Review a contested decision",
+          "hook": "A person disputes an outcome and supplies a reason.",
+          "finish": "The person receives the reasoned response and the record preserves the original decision.",
+          "steps": [
+            {
+              "id": "L01",
+              "actor": "Access coordinator",
+              "place": "Role previews",
+              "needs": [],
+              "pattern": "M14",
+              "action": "Choose the fields each role needs, set access rights and test each view.",
+              "proof": "A test for each role confirms that required fields are visible and restricted fields stay hidden.",
+              "result": "Each person can open only the information their task requires.",
+              "recovery": "If a restricted field appears, revoke the permission that exposed it and repeat the test.",
+              "guard": true
+            },
+            {
+              "id": "L02",
+              "actor": "Case manager",
+              "place": "Challenge",
+              "needs": [
+                "L01"
+              ],
+              "pattern": "M46",
+              "action": "Record their objection, hear their reasons and assign an independent reviewer.",
+              "proof": "A written response addresses every objection and identifies the facts behind the conclusion.",
+              "result": "The person receives the reviewed decision and the remaining options for appeal.",
+              "recovery": "If the reviewer took part in the original decision, reassign the review.",
+              "guard": false
+            },
+            {
+              "id": "L03",
+              "actor": "Case manager",
+              "place": "Acknowledgement",
+              "needs": [
+                "L02"
+              ],
+              "pattern": "M26",
+              "action": "Identify the submission, check the attachments and acknowledge receipt with a response date.",
+              "proof": "The dated acknowledgement lists the submission reference and the files received.",
+              "result": "The sender has a tracking number while the team processes the submission.",
+              "recovery": "If an attachment is unreadable, name it in the acknowledgement and request another copy.",
+              "guard": false
+            },
+            {
+              "id": "L04",
+              "actor": "Archivist",
+              "place": "Original record",
+              "needs": [
+                "L02"
+              ],
+              "pattern": "M09",
+              "action": "Gather the documents, group them by use and link each one to its source.",
+              "proof": "Every required item has a readable copy, a source and a date.",
+              "result": "The person doing the work can open a complete case file.",
+              "recovery": "If a document is missing or out of date, request a replacement from its source.",
+              "guard": false
+            },
+            {
+              "id": "L05",
+              "actor": "Independent reviewer",
+              "place": "Source review",
+              "needs": [
+                "L03",
+                "L04"
+              ],
+              "pattern": "M38",
+              "action": "Trace the claim to its original source and check the passage, date and context.",
+              "proof": "The link, version and cited passage identify the exact supporting evidence.",
+              "result": "The verified fact can inform the decision within the limits of its source.",
+              "recovery": "If the source cannot be found, mark the claim as uncertain and seek independent confirmation.",
+              "guard": false
+            },
+            {
+              "id": "L06",
+              "actor": "Independent reviewer",
+              "place": "Review findings",
+              "needs": [
+                "L05"
+              ],
+              "pattern": "M43",
+              "action": "Compare the new fact with the original rationale and explain why the decision stands or changes.",
+              "proof": "The review notice links both decisions, their reasons and their effective dates.",
+              "result": "Those affected know which decision applies and when it takes effect.",
+              "recovery": "If past effects are uncertain, identify the cases involved before changing them.",
+              "guard": true
+            },
+            {
+              "id": "L07",
+              "actor": "Review chair",
+              "place": "Reasoning check",
+              "needs": [
+                "L06"
+              ],
+              "pattern": "M32",
+              "action": "Inspect the result one criterion at a time and record an observation for each finding.",
+              "proof": "Every finding in the completed checklist points to verifiable evidence in the result.",
+              "result": "Conforming work moves to a decision and specific defects go back for correction.",
+              "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+              "guard": true
+            },
+            {
+              "id": "L08",
+              "actor": "Second reviewer",
+              "place": "Independent review",
+              "needs": [
+                "L07"
+              ],
+              "pattern": "M33",
+              "action": "Give the same version to another qualified reviewer and compare findings after their review.",
+              "proof": "Two dated opinions concern the same version and a countersignature confirms agreement.",
+              "result": "The decision record includes the outcome of both checks.",
+              "recovery": "If opinions differ, retain both assessments and refer the disagreement to an adjudicator.",
+              "guard": true
+            },
+            {
+              "id": "L09",
+              "actor": "Case manager",
+              "place": "Response",
+              "needs": [
+                "L08"
+              ],
+              "pattern": "M52",
+              "action": "Answer each question and explain the next useful action.",
+              "proof": "The saved reply includes the request number and covers each question raised.",
+              "result": "The person knows what to do next and how to resume the same conversation.",
+              "recovery": "If a question remains open, name who will answer it and when.",
+              "guard": false
+            },
+            {
+              "id": "L10",
+              "actor": "Archivist",
+              "place": "Retention",
+              "needs": [
+                "L09"
+              ],
+              "pattern": "M58",
+              "action": "Index the records by decision, preserve their sources and test retrieval after archiving.",
+              "proof": "An authorized person can retrieve the right version using the decision number alone.",
+              "result": "The intended roles can access the evidence until the scheduled retention review.",
+              "recovery": "If a record is unreadable or misfiled, retrieve the original and repeat the search test.",
+              "guard": false
+            }
+          ]
+        }
+      },
+      "events": []
+    }
+  ]
+}

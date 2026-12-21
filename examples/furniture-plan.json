@@ -1,0 +1,1603 @@
+{
+  "format": "koa.plan/1.0",
+  "edition": 1,
+  "id": "pilote-meubles",
+  "title": "Table 17 waits its turn",
+  "domain": "Furniture making and municipal procurement",
+  "trigger": "The shop has 23 ash tables ready to pack. A scratch runs across the last tabletop. When Maude arrives for the evening shift, how will she find table 17 and know who can clear it for delivery?",
+  "start": "The Battures municipal library has ordered 24 reading tables. Claire lays a paper cutout of an open atlas on plan A. The lamp cord crosses the page. She asks the shop to move the cable opening on all 24 tables.",
+  "finish": "Claire counts 16 tables in the main hall and 8 on the mezzanine. She opens her atlas on table 17. The cord runs behind the lamp. Back at the shop, Anaïs finds the signed receipt and the inspection record for table 17 under the same order.",
+  "measure": "At shift change, time how long it takes to find the approved plan and the next table number. Count the records opened and the questions asked of the outgoing shift. Check that table 01 counts once and that the shipping list excludes table 17 until it passes reinspection.",
+  "discussion": "If the truck arrives while Maude is refinishing table 17, what can Rémi prepare? Whose decision does he still need before the whole order can leave?",
+  "systems": [
+    "Orgo",
+    "Konnaxion"
+  ],
+  "roles": [
+    {
+      "name": "Anaïs",
+      "role": "shop project manager",
+      "entry": "Orgo · Orders → B24. Match the municipal purchase order to Claire’s request.",
+      "limit": "Set up the order lines and close the order after acceptance. Claire signs for the library.",
+      "resume": "B24 → Order lines. Check room totals and unresolved issues."
+    },
+    {
+      "name": "Noé",
+      "role": "furniture drafter",
+      "entry": "Orgo · B24 → Plans. Open Claire’s annotated sketch.",
+      "limit": "Revise the drawing and explain the change. Claire approves the new version.",
+      "resume": "Plans → Compare A and B. Find the chair symbol and the request that prompted the change."
+    },
+    {
+      "name": "Rémi",
+      "role": "inventory and shipping coordinator",
+      "entry": "Orgo · B24 → Reservations. Check how many ash tops are available.",
+      "limit": "Reserve materials, pack cleared tables and arrange delivery. Judith releases tables held for rework.",
+      "resume": "Shipping → B24. Check the packing list by room and the loading dock booking."
+    },
+    {
+      "name": "Claire",
+      "role": "library furnishings coordinator",
+      "entry": "Konnaxion · Battures Library → Order B24. Review the drawing from the reader’s seat.",
+      "limit": "Approve the plan, accept the first table and sign for delivery. Shift notes stay in the shop.",
+      "resume": "B24 → My decisions. Find the approved plan, the photo of table 01 and the rooms to check."
+    },
+    {
+      "name": "Éloi",
+      "role": "day shift cabinetmaker",
+      "entry": "Orgo · My shift → B24. Check the drawing and the first assigned number.",
+      "limit": "Build the first table and the approved run. Claire accepts table 01 after Judith inspects it.",
+      "resume": "My shift → Handoff. Check the last finished table and Maude’s acknowledgement."
+    },
+    {
+      "name": "Judith",
+      "role": "quality inspector",
+      "entry": "Orgo · Inspections → B24. Compare the first table with the drawing and finish sample.",
+      "limit": "Accept or hold individual tables and inspect repairs. Refer drawing changes to Noé.",
+      "resume": "Inspections → Open issues. Review table 17 with the first inspection record and the new photo."
+    },
+    {
+      "name": "Maude",
+      "role": "evening shift cabinetmaker",
+      "entry": "Orgo · Handoffs → B24. Check the last tag with Éloi.",
+      "limit": "Take over the remaining work and return repaired pieces to Judith for inspection.",
+      "resume": "My shift → Rework. Find the table, the reported defect and the person waiting for a response."
+    }
+  ],
+  "stages": [
+    {
+      "id": "T0",
+      "title": "The lamp and the atlas",
+      "tasks": [
+        {
+          "id": "pilote-meubles-t0-task-01",
+          "title": "Assign 24 tables to two rooms"
+        },
+        {
+          "id": "pilote-meubles-t0-task-02",
+          "title": "Revise the drawing and reserve ash in parallel"
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "title": "The first table",
+      "tasks": [
+        {
+          "id": "pilote-meubles-t1-task-01",
+          "title": "Get approval for B and build 01 from the reserved lot"
+        },
+        {
+          "id": "pilote-meubles-t1-task-02",
+          "title": "Inspect the piece and get Claire’s approval for the run"
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Handoff at table 13",
+      "tasks": [
+        {
+          "id": "pilote-meubles-t2-task-01",
+          "title": "Confirm the last finished table and the next number"
+        },
+        {
+          "id": "pilote-meubles-t2-task-02",
+          "title": "Book the loading dock with the library"
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "A scratch on table 17",
+      "tasks": [
+        {
+          "id": "pilote-meubles-t3-task-01",
+          "title": "Finish the run under plan B"
+        },
+        {
+          "id": "pilote-meubles-t3-task-02",
+          "title": "Inspect the run and isolate the table that needs work"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "The first 23 packages",
+      "tasks": [
+        {
+          "id": "pilote-meubles-t4-task-01",
+          "title": "Repair table 17 while the other tables are packed"
+        },
+        {
+          "id": "pilote-meubles-t4-task-02",
+          "title": "Check the repair and sign the release"
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "title": "From the main hall to the mezzanine",
+      "tasks": [
+        {
+          "id": "pilote-meubles-t5-task-01",
+          "title": "Match all tags and deliver the 24 tables together"
+        },
+        {
+          "id": "pilote-meubles-t5-task-02",
+          "title": "Get signed acceptance by room and close B24"
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "event": "The link printed in Maude’s binder opens plan A after B was approved.",
+      "response": "Maude pauses at 13, finds B through Claire’s decision and gets the link corrected before continuing.",
+      "proof": "The link reopens B. Table 12 remains the last day shift piece and 13 the first evening shift piece."
+    },
+    {
+      "event": "Claire approves plan B, then asks to see the finish on table 01 again.",
+      "response": "Judith rechecks the finish on 01. Éloi waits for Claire to accept the revised piece before starting the run.",
+      "proof": "Plan B stays approved. No table from 02 to 24 enters production before Claire accepts 01."
+    },
+    {
+      "event": "The truck arrives while table 17 still awaits reinspection.",
+      "response": "Rémi holds the 23 packed tables, alerts Claire and agrees on a new time if Judith cannot release 17 in time.",
+      "proof": "The draft slip lists 16 and 7 tags. The complete order cannot leave before Judith signs."
+    },
+    {
+      "event": "Claire finds 17 in the main hall and 16 on the mezzanine. Both room totals are correct.",
+      "response": "Claire flags the two lines. Rémi arranges the swap and Claire checks the tags again before signing.",
+      "proof": "Closure waits for confirmation of both corrected locations. The shop can still review the repair to table 17."
+    }
+  ],
+  "steps": [
+    {
+      "id": "D01",
+      "stage": "T0",
+      "actor": "Anaïs",
+      "when": "Day 1 · 8 am",
+      "place": "Konnaxion · Battures request → Orgo · Order B24",
+      "question": "The purchase order calls for one delivery. Claire’s sketch puts the tables in two rooms. How will the team track each table on arrival?",
+      "action": "Open B24. Assign 01–16 to the main hall and 17–24 to the mezzanine. Attach the sketch and purchase order.",
+      "alternative": "Enter one line for 24 tables and leave the room assignments in Claire’s message.",
+      "recovery": "A single line hides room mix-ups. Add the 24 numbers to the existing order.",
+      "result": "Noé receives the sketch while Rémi checks the ash inventory. Both work from B24.",
+      "visible": "B24 open. One delivery covers the main hall and the mezzanine.",
+      "pattern": "M01",
+      "needs": [],
+      "proof": "B24 purchase order and 24 numbers assigned by room",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D02",
+      "stage": "T0",
+      "actor": "Noé",
+      "when": "Day 1 · 9 am",
+      "place": "Orgo · Order B24 → Plans",
+      "question": "Claire drew her atlas on the sketch and wrote “on the right.” From which side of the table should Noé read that note?",
+      "action": "Create plan B from A. Draw the chair and put the opening at the back right from the seated reader’s perspective.",
+      "alternative": "Move the opening to the right side of the page and replace the drawing on the order.",
+      "recovery": "Turning the page changes which side looks right. Restore A and submit B with the chair as a reference.",
+      "result": "Claire can compare the drawings and see where the lamp will sit beside the atlas.",
+      "visible": "Plan B submitted for all 24 tables. Plan A retained.",
+      "pattern": "M16",
+      "needs": [
+        "D01"
+      ],
+      "proof": "Plan B linked to A with a chair marking the reader’s position",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D03",
+      "stage": "T0",
+      "actor": "Rémi",
+      "when": "Day 1 · 9 am",
+      "place": "Orgo · Inventory → B24 reservations",
+      "question": "Lot F8 contains 26 ash tops. Two already carry another order number. How many can Rémi set aside for B24?",
+      "action": "Reserve the 24 available tops in F8, including the one for the first table.",
+      "alternative": "Reserve 24 tops for the run and one more for the first table.",
+      "recovery": "The first table counts toward the 24. Remove the extra reservation and leave the other order’s two tops in place.",
+      "result": "Éloi can find the reserved lot. Work on table 01 also needs Claire’s approval of the drawing.",
+      "visible": "24 tops reserved from F8, including table 01.",
+      "pattern": "M10",
+      "needs": [
+        "D01"
+      ],
+      "proof": "24 tops reserved from F8, including table 01",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D04",
+      "stage": "T1",
+      "actor": "Claire",
+      "when": "Day 1 · 11 am",
+      "place": "Konnaxion · Order B24 → Compare plans",
+      "question": "From the chair drawn on B, the cord runs behind the lamp. What can Claire approve at this point?",
+      "action": "Approve plan B for both rooms and ask to see table 01 before the production run.",
+      "alternative": "Reply “Looks good” to the original message, which still contains plan A.",
+      "recovery": "The reply points to A. Open the comparison and record approval against B for all 24 numbers.",
+      "result": "Plan B becomes the shop reference. Once the ash is reserved, Éloi can build table 01 only.",
+      "visible": "B approved for 24 tables. First piece due for review.",
+      "pattern": "M07",
+      "needs": [
+        "D02"
+      ],
+      "proof": "Claire’s approval of B for both rooms",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "R2",
+      "title": "A printer shrinks the template",
+      "trigger": "The printer defaults to fitting the template on one sheet.",
+      "before": "D05",
+      "pattern": "M15",
+      "actor": "Éloi",
+      "place": "Orgo · B24 → Template check",
+      "action": "Print the scale check at actual size and measure its reference line.",
+      "proof": "The printed line matches the dimension shown on the drawing.",
+      "recovery": "Set that print aside and repeat the check on a full-size sheet.",
+      "result": "Éloi marks the verified template for the first piece.",
+      "visible": "The workshop sees the checked print scale.",
+      "when": "A printer shrinks the template",
+      "question": "The printer defaults to fitting the template on one sheet.",
+      "alternative": "",
+      "guard": true,
+      "source": "constraint",
+      "stage": "T1",
+      "needs": [
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "id": "D05",
+      "stage": "T1",
+      "actor": "Éloi",
+      "when": "Day 2 · 8 am",
+      "place": "Orgo · My shift → B24 first piece",
+      "question": "Lot F8 is reserved and Claire has approved B. How can Éloi keep the first table in the main hall count?",
+      "action": "Build table 01 to plan B, link its tag to F8 and attach a photo from the reader’s seat.",
+      "alternative": "Create a separate sample outside the order and leave all 24 lines open for production.",
+      "recovery": "The sample already uses a reserved top. Link that piece to line 01 before inspection.",
+      "result": "Judith receives the drawing, lot and photo for table 01. The other 23 lines remain on hold.",
+      "visible": "Table 01 built. 23 tables waiting.",
+      "pattern": "M20",
+      "needs": [
+        "R2"
+      ],
+      "proof": "Photo of table 01 linked to plan B and lot F8",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D06",
+      "stage": "T1",
+      "actor": "Judith",
+      "when": "Day 2 · 2 pm",
+      "place": "Orgo · Inspections → Table 01",
+      "question": "The photo shows the opening clearly. How can Judith also verify the finish the library requested?",
+      "action": "Check table 01 against plan B and the approved matte ash sample. Record both findings and invite Claire to review the piece.",
+      "alternative": "Submit the photo of the opening with a single check mark for the entire table.",
+      "recovery": "The finish remains unverified. Find the sample and complete the inspection at the table.",
+      "result": "Claire receives the photo and inspection findings. She can try table 01 at the shop.",
+      "visible": "Opening and finish verified. Awaiting library approval.",
+      "pattern": "M32",
+      "needs": [
+        "D05"
+      ],
+      "proof": "Judith’s checks of the opening and finish on 01",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "D07",
+      "stage": "T1",
+      "actor": "Claire",
+      "when": "Day 3 · 9 am",
+      "place": "Konnaxion · B24 → First table",
+      "question": "Claire puts the lamp on table 01 and opens the atlas. She can turn the pages without catching the cord. What can she tell the shop?",
+      "action": "Accept table 01 under plan B and authorize the remaining 23 tables to match it.",
+      "alternative": "Confirm plan B again in the discussion about the opening.",
+      "recovery": "The shop needs the decision on the finished piece. Open table 01 and specify which numbers the approval covers.",
+      "result": "Éloi can start tables 02–12. Rémi can arrange a delivery slot with the library.",
+      "visible": "Table 01 accepted. Production authorized for 02–24.",
+      "pattern": "M35",
+      "needs": [
+        "D06"
+      ],
+      "proof": "Claire’s acceptance of 01 and authorization for 02–24",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "D08",
+      "stage": "T2",
+      "actor": "Éloi",
+      "when": "Day 5 · 3:45 pm",
+      "place": "Orgo · My shift → Hand off work",
+      "question": "Éloi finishes table 12. He has opened the record for 13 to look ahead. What should Maude see when she arrives?",
+      "action": "Record the 11 finished tables from 02 through 12. Assign 13–24 to Maude with plan B.",
+      "alternative": "Write “Resume after the last open record” in the shift note.",
+      "recovery": "The last open record is 13. Check the tag on the last finished table and set the next number to 13.",
+      "result": "The handoff shows 12 finished tables including 01. Éloi stays responsible until Maude responds.",
+      "visible": "01–12 finished. Handoff offered for 13–24.",
+      "pattern": "M25",
+      "needs": [
+        "D07"
+      ],
+      "proof": "Éloi’s record through 12 and handoff offer to Maude",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D09",
+      "stage": "T2",
+      "actor": "Maude",
+      "when": "Day 5 · 4 pm",
+      "place": "Orgo · Handoffs → Accept B24",
+      "question": "Maude finds table 12 on the cart and a paper copy of plan A in the binder. What should she check before taking over?",
+      "action": "Match table 12 to Éloi’s record, set aside the outdated copy and accept the remaining 12 lines under B.",
+      "alternative": "Accept the whole cart and leave the drawing check for the next inspection.",
+      "recovery": "Copy A leaves the next steps unclear. Reopen Claire’s decision and confirm that work resumes at 13.",
+      "result": "Éloi receives Maude’s acknowledgement. Her first table of the evening is 13.",
+      "visible": "Maude takes over at table 13 under B.",
+      "pattern": "M27",
+      "needs": [
+        "D08"
+      ],
+      "proof": "Maude’s acknowledgement for 13–24 under B",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "D10",
+      "stage": "T2",
+      "actor": "Rémi",
+      "when": "Day 5 · 4 pm",
+      "place": "Konnaxion · Delivery B24 → Orgo · Calendar",
+      "question": "The library offers the loading dock on the morning of day 10. Production is under way. What can Rémi confirm now?",
+      "action": "Book 8 to 9 am for one complete delivery and attach the room assignments.",
+      "alternative": "Mark all 24 tables ready to ship so the appointment appears on the calendar.",
+      "recovery": "The booking covers dock access. Restore the production statuses and enter the time on the calendar.",
+      "result": "Claire and Rémi share the same appointment. The shipping list still depends on the shop inspections.",
+      "visible": "Dock booked for day 10 from 8 to 9 am.",
+      "pattern": "M10",
+      "needs": [
+        "D07"
+      ],
+      "proof": "Dock confirmed for day 10 from 8 to 9 am",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D11",
+      "stage": "T3",
+      "actor": "Maude",
+      "when": "Day 7 · 8 pm",
+      "place": "Orgo · My shift → B24 production run",
+      "question": "Maude’s 12 tables will go to two rooms. How can she keep track of the ones bound for the mezzanine?",
+      "action": "Finish tables 13–24 under B and link each tag to its room before requesting inspection.",
+      "alternative": "Enter 12 completed pieces against the main hall cart number.",
+      "recovery": "The total would be right, but the last eight would lose their destination. Review tags 17–24.",
+      "result": "Judith sees 23 production pieces ready for inspection and the already accepted table 01.",
+      "visible": "24 tables built. 23 production inspections pending.",
+      "pattern": "M21",
+      "needs": [
+        "D09"
+      ],
+      "proof": "Tags 13–24 linked to their assigned rooms",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D12",
+      "stage": "T3",
+      "actor": "Judith",
+      "when": "Day 8 · 11 am",
+      "place": "Orgo · Inspections → Table 17 issue",
+      "question": "At the end of inspection, Judith finds a scratch on table 17. The rest of the run passes. What can Rémi prepare?",
+      "action": "Hold table 17 with a photo of the scratch, assign the repair to Maude and release the 22 other production pieces.",
+      "alternative": "Hold all eight mezzanine tables under one note that reads “Check top.”",
+      "recovery": "That would hold back seven tables that passed. Find the tag in the photo and limit the hold to 17.",
+      "result": "Including table 01, Rémi can pack 23 pieces. Maude receives one line for repair.",
+      "visible": "23 tables cleared for packing. Table 17 needs rework.",
+      "pattern": "M41",
+      "needs": [
+        "D11"
+      ],
+      "proof": "Photo of table 17 on hold and list of 23 cleared tables",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "D13",
+      "stage": "T4",
+      "actor": "Maude",
+      "when": "Day 8 · 4 pm",
+      "place": "Orgo · Rework → Table 17",
+      "question": "After the repair, table 17 has its matte finish back. How can Maude help Judith check the same spot?",
+      "action": "Attach a second photo from the same angle to table 17 and request another inspection.",
+      "alternative": "Replace the original photo with the new one and return table 17 to the packing list.",
+      "recovery": "That removes the comparison. Restore the original record and send both views to Judith.",
+      "result": "Judith can locate the repaired piece and the original scratch. Table 17 remains on hold.",
+      "visible": "Table 17 repaired. Reinspection requested.",
+      "pattern": "M42",
+      "needs": [
+        "D12"
+      ],
+      "proof": "Two views of table 17 and a reinspection request",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D14",
+      "stage": "T4",
+      "actor": "Rémi",
+      "when": "Day 8 · 4 pm",
+      "place": "Orgo · Shipping → B24 packages",
+      "question": "Rémi packs the tables while Maude works on 17. What should the draft packing slip show?",
+      "action": "Pack 16 tables for the main hall and 7 for the mezzanine. Leave line 17 open on the slip.",
+      "alternative": "Prepare the final slip for 24 tables using the quantities on the purchase order.",
+      "recovery": "The slip would include a piece still on hold. Count the cleared tags again.",
+      "result": "The 23 packages carry room labels. The open line links to the record for table 17.",
+      "visible": "23 packages ready. The mezzanine still needs table 17.",
+      "pattern": "M23",
+      "needs": [
+        "D12"
+      ],
+      "proof": "Draft slip for 16 and 7 packages excluding 17",
+      "guard": false,
+      "source": "reference"
+    },
+    {
+      "id": "D15",
+      "stage": "T4",
+      "actor": "Judith",
+      "when": "Day 9 · 8 am",
+      "place": "Orgo · Open issues → Reinspect table 17",
+      "question": "Judith has both photos and the table in front of her. What lets Rémi add the last package?",
+      "action": "Compare the finish on table 17 with the sample in person, record the result and sign the release.",
+      "alternative": "Close the issue as of the time Maude uploaded the repair photo.",
+      "recovery": "The upload time records the repair. Enter Judith’s inspection findings before releasing the table.",
+      "result": "Rémi receives the release for number 17. Both photos and both inspections remain on record.",
+      "visible": "Judith cleared table 17 for packing.",
+      "pattern": "M32",
+      "needs": [
+        "D13"
+      ],
+      "proof": "Judith’s signed release for table 17",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "D16",
+      "stage": "T5",
+      "actor": "Rémi",
+      "when": "Day 10 · 8:15 am",
+      "place": "Orgo · Shipping B24 → Konnaxion · Delivery slip",
+      "question": "The dock is booked, 23 packages are ready and Judith has cleared 17. How can Rémi check the truck carries the right pieces?",
+      "action": "Pack table 17 and match all 24 tags to the slip by room before departure. Hand both groups to Claire at the dock.",
+      "alternative": "Add one package to the draft count and send the slip as soon as the total reaches 24.",
+      "recovery": "A duplicate number can hide a missing one. Check each tag from 01 to 24 and its destination.",
+      "result": "Claire receives all 24 numbers and both destinations. The repair photos stay in Orgo.",
+      "visible": "24 tables delivered to the dock. Room checks under way.",
+      "pattern": "M30",
+      "needs": [
+        "D10",
+        "D14",
+        "D15"
+      ],
+      "proof": "Slip for 24 distinct numbers handed over at the dock",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "D17",
+      "stage": "T5",
+      "actor": "Claire",
+      "when": "Day 10 · 10 am",
+      "place": "Konnaxion · Slip B24 → Receipt by room",
+      "question": "Claire counts 16 tables in the main hall. On the mezzanine, she opens her atlas on table 17. What else should she check before signing?",
+      "action": "Check the numbers and condition of the tables in each room against the slip. Confirm the 16 and the 8, then sign.",
+      "alternative": "Sign based on the dock total and count the mezzanine seats at the end of the day.",
+      "recovery": "A room swap could go unnoticed. Review both lists before signing or flag the affected lines.",
+      "result": "Claire confirms that all 24 tables arrived in good condition in their assigned rooms. Anaïs receives her decision.",
+      "visible": "16 accepted in the main hall and 8 on the mezzanine.",
+      "pattern": "M36",
+      "needs": [
+        "D16"
+      ],
+      "proof": "Claire’s signed receipt for 16 and 8 tables",
+      "guard": true,
+      "source": "reference"
+    },
+    {
+      "id": "D18",
+      "stage": "T5",
+      "actor": "Anaïs",
+      "when": "Day 10 · 10:15 am",
+      "place": "Orgo · Order B24 → Close order",
+      "question": "Claire has signed the receipt. The scratch photo still appears in the history. How can Anaïs verify the order is complete?",
+      "action": "Match the 24 accepted numbers to the order, check the release for table 17 and close B24 once all issues are resolved.",
+      "alternative": "Delete the scratch record so all 24 lines show the same history.",
+      "recovery": "The first finding explains the second inspection. Keep both decisions and filter for unresolved issues.",
+      "result": "The library can find its signed receipt. The shop can trace table 17 from lot F8 to the mezzanine.",
+      "visible": "B24 closed. 24 tables accepted, no open issues.",
+      "pattern": "M59",
+      "needs": [
+        "D17"
+      ],
+      "proof": "Anaïs’s closure of B24 with 24 lines accepted and no open issues",
+      "guard": true,
+      "source": "reference"
+    }
+  ],
+  "edges": [
+    {
+      "from": "D01",
+      "to": "D02",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D01",
+      "to": "D03",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D02",
+      "to": "D04",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D03",
+      "to": "R2",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D04",
+      "to": "R2",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "R2",
+      "to": "D05",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "D05",
+      "to": "D06",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D06",
+      "to": "D07",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D07",
+      "to": "D08",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D08",
+      "to": "D09",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D07",
+      "to": "D10",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D09",
+      "to": "D11",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "D11",
+      "to": "D12",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D12",
+      "to": "D13",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D12",
+      "to": "D14",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D13",
+      "to": "D15",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D10",
+      "to": "D16",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "D14",
+      "to": "D16",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "D15",
+      "to": "D16",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D16",
+      "to": "D17",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "D17",
+      "to": "D18",
+      "relay": true,
+      "move": true
+    }
+  ],
+  "levels": [
+    [
+      "D01"
+    ],
+    [
+      "D02",
+      "D03"
+    ],
+    [
+      "D04"
+    ],
+    [
+      "R2"
+    ],
+    [
+      "D05"
+    ],
+    [
+      "D06"
+    ],
+    [
+      "D07"
+    ],
+    [
+      "D08",
+      "D10"
+    ],
+    [
+      "D09"
+    ],
+    [
+      "D11"
+    ],
+    [
+      "D12"
+    ],
+    [
+      "D13",
+      "D14"
+    ],
+    [
+      "D15"
+    ],
+    [
+      "D16"
+    ],
+    [
+      "D17"
+    ],
+    [
+      "D18"
+    ]
+  ],
+  "stats": {
+    "steps": 19,
+    "roles": 7,
+    "links": 21,
+    "depth": 16,
+    "relays": 17,
+    "changes": 21,
+    "joins": 2,
+    "forks": 3,
+    "guards": 10
+  },
+  "patterns": [
+    {
+      "id": "M01",
+      "title": "Capture a request",
+      "family": 1,
+      "entry": "Someone describes a need by phone, by email or in person.",
+      "action": "Restate the outcome they want and record how to reach them.",
+      "proof": "The intake record links the original message to the requested outcome and reply channel.",
+      "exit": "The request gets a tracking number and enters the triage queue.",
+      "recovery": "If the outcome is unclear, ask for an example of what would solve the problem.",
+      "layout": "Open the intake form beside the message and reuse the contact details already provided.",
+      "operations": [
+        "O02",
+        "O47",
+        "O23"
+      ],
+      "principles": [
+        "P06",
+        "P14",
+        "P33"
+      ]
+    },
+    {
+      "id": "M16",
+      "title": "Create a baseline version",
+      "family": 2,
+      "entry": "A team needs a stable copy of approved content that may still change.",
+      "action": "Verify approval, preserve a dated copy and share a stable link.",
+      "proof": "The register links the version to its author, approval date and next scheduled review.",
+      "exit": "Everyone opens the same baseline version.",
+      "recovery": "If two versions share a label, confirm the correct one and repair conflicting links.",
+      "layout": "Show the active version in the header and open its history from the version number.",
+      "operations": [
+        "O41",
+        "O20",
+        "O60"
+      ],
+      "principles": [
+        "P05",
+        "P26",
+        "P27"
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Reserve capacity",
+      "family": 2,
+      "entry": "A ready task needs a person, a location or equipment for a known period.",
+      "action": "Check availability and reserve the scarcest resource in a shared slot before the deadline.",
+      "proof": "The calendar confirms the duration, resources and booking number.",
+      "exit": "The reservation appears on the calendars of everyone involved.",
+      "recovery": "If the scarcest resource is unavailable in time, propose two alternative dates.",
+      "layout": "Overlay availability calendars and open the booking form from the selected time range.",
+      "operations": [
+        "O07",
+        "O14",
+        "O65"
+      ],
+      "principles": [
+        "P09",
+        "P11",
+        "P12"
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Obtain consent",
+      "family": 1,
+      "entry": "A specific action requires the affected person’s agreement.",
+      "action": "Explain the consequences, present the choices and ask for an explicit answer.",
+      "proof": "The dated response identifies the person, the proposed action and the terms they reviewed.",
+      "exit": "Only the actions the person agreed to may proceed.",
+      "recovery": "If the person declines or gives no answer, pause the action and offer other ways forward.",
+      "layout": "Show the terms above unselected choices and keep a withdrawal option with the recorded consent.",
+      "operations": [
+        "O68",
+        "O01",
+        "O09",
+        "O30"
+      ],
+      "principles": [
+        "P25",
+        "P28",
+        "P33"
+      ]
+    },
+    {
+      "id": "M15",
+      "title": "Prepare the workspace",
+      "family": 2,
+      "entry": "A frequent task requires visits to several menus to gather the right tools.",
+      "action": "Replace broken shortcuts and arrange the remaining tools in order of use.",
+      "proof": "A trial run confirms every required tool is available from the work area.",
+      "exit": "The workspace is ready for its first live task.",
+      "recovery": "If a link fails, assign the repair to the tool owner and repeat the failed step after the fix.",
+      "layout": "Keep the case ID and frequent commands near the input area across tools.",
+      "operations": [
+        "O13",
+        "O17",
+        "O80"
+      ],
+      "principles": [
+        "P02",
+        "P03",
+        "P10"
+      ]
+    },
+    {
+      "id": "M20",
+      "title": "Produce a first example",
+      "family": 3,
+      "entry": "A new method will produce a series of similar items.",
+      "action": "Make one example and test it under the intended conditions of use.",
+      "proof": "Test results show that the first item meets the criteria for the series.",
+      "exit": "The validated example becomes the reference for subsequent items.",
+      "recovery": "If it falls short, adjust one setting and make another example for comparison.",
+      "layout": "Display the settings beside the result and let the team reuse them for the series.",
+      "operations": [
+        "O27",
+        "O80",
+        "O74"
+      ],
+      "principles": [
+        "P13",
+        "P19",
+        "P38"
+      ]
+    },
+    {
+      "id": "M32",
+      "title": "Check against criteria",
+      "family": 5,
+      "entry": "A result and its checklist are ready for inspection.",
+      "action": "Inspect the result one criterion at a time and record an observation for each finding.",
+      "proof": "Every finding in the completed checklist points to verifiable evidence in the result.",
+      "exit": "Conforming work moves to a decision and specific defects go back for correction.",
+      "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+      "layout": "Scroll the result to the passage linked to the selected checklist item.",
+      "operations": [
+        "O42",
+        "O41",
+        "O30"
+      ],
+      "principles": [
+        "P04",
+        "P17",
+        "P19"
+      ]
+    },
+    {
+      "id": "M35",
+      "title": "Authorize a step",
+      "family": 5,
+      "entry": "The next step requires clearance from an authorized person.",
+      "action": "Check the prerequisites, approve the submitted version and specify the limits of the authorization.",
+      "proof": "The register identifies who authorized which step, for which version and for how long.",
+      "exit": "The designated team can proceed within the approved limits.",
+      "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+      "layout": "Place approval below the completed checks and carry over the version number reviewed.",
+      "operations": [
+        "O41",
+        "O45",
+        "O18"
+      ],
+      "principles": [
+        "P21",
+        "P22",
+        "P28"
+      ]
+    },
+    {
+      "id": "M25",
+      "title": "Transfer a case",
+      "family": 4,
+      "entry": "An active case needs a new owner before closure.",
+      "action": "Send the current status, next action and due date to the proposed owner.",
+      "proof": "The recipient accepts the case and confirms the next action.",
+      "exit": "The case changes owners and appears in the new owner’s queue.",
+      "recovery": "Until someone accepts, the current owner keeps the case and seeks another recipient.",
+      "layout": "Bring the summary, relevant documents and acceptance control together in the transfer view.",
+      "operations": [
+        "O15",
+        "O33",
+        "O34"
+      ],
+      "principles": [
+        "P22",
+        "P23",
+        "P33"
+      ]
+    },
+    {
+      "id": "M27",
+      "title": "Take over a shift",
+      "family": 4,
+      "entry": "A shift change leaves work in progress and alerts to monitor.",
+      "action": "Review recent events together and ask the incoming person to confirm the first planned action.",
+      "proof": "The handover note names the incoming person and the alerts they have taken over.",
+      "exit": "The incoming person monitors active work until the next handover.",
+      "recovery": "If the replacement is absent, notify the on-call lead and maintain the agreed coverage.",
+      "layout": "Group open tasks by due time and pin active alerts above the shift log.",
+      "operations": [
+        "O36",
+        "O37",
+        "O40",
+        "O65"
+      ],
+      "principles": [
+        "P20",
+        "P22",
+        "P23"
+      ]
+    },
+    {
+      "id": "M21",
+      "title": "Process a batch",
+      "family": 3,
+      "entry": "Several ready items share the same settings and an approved example.",
+      "action": "Group a small batch, process it and inspect a sample using the agreed rule.",
+      "proof": "The batch record lists quantities processed, items inspected and any defects found.",
+      "exit": "A conforming batch moves to the next step with its identifier.",
+      "recovery": "If the check fails, hold the batch and trace items made since the last successful check.",
+      "layout": "Keep the batch count visible and open the inspection form from each sampled item.",
+      "operations": [
+        "O29",
+        "O26",
+        "O28",
+        "O42"
+      ],
+      "principles": [
+        "P08",
+        "P13",
+        "P16"
+      ]
+    },
+    {
+      "id": "M41",
+      "title": "Isolate an item",
+      "family": 6,
+      "entry": "A suspect item could be mixed in with items ready for use.",
+      "action": "Identify the item, block its use and keep its link to the original batch.",
+      "proof": "A selection test confirms the isolated item is unavailable for routine operations.",
+      "exit": "The review queue shows the item and the reason for isolation.",
+      "recovery": "If other items may be affected, extend the hold to the batch and trace earlier uses.",
+      "layout": "Flag the item in the batch list and open the reason for isolation from the same row.",
+      "operations": [
+        "O03",
+        "O51",
+        "O30"
+      ],
+      "principles": [
+        "P16",
+        "P17",
+        "P18"
+      ]
+    },
+    {
+      "id": "M42",
+      "title": "Correct and resubmit",
+      "family": 6,
+      "entry": "A version comes back with specific issues to correct.",
+      "action": "Fix the reported issues, repeat the affected checks and submit a new version.",
+      "proof": "Each comment links to a visible change and the result of the repeated check.",
+      "exit": "The reviewer receives the corrected version and a summary of changes.",
+      "recovery": "If a correction introduces a new defect, restore the previous version and isolate the faulty change.",
+      "layout": "Anchor comments to the corrected passage and offer a comparison before submission.",
+      "operations": [
+        "O52",
+        "O41",
+        "O20",
+        "O53"
+      ],
+      "principles": [
+        "P19",
+        "P27",
+        "P29"
+      ]
+    },
+    {
+      "id": "M23",
+      "title": "Match records",
+      "family": 3,
+      "entry": "Two sources describe the same transactions but report different totals.",
+      "action": "Match rows by identifier, compare amounts and account for differences.",
+      "proof": "The reconciliation links each difference to a supporting record or a verified correction.",
+      "exit": "The totals agree after the documented adjustments.",
+      "recovery": "Route unmatched rows to a review queue and assign someone to retrieve each original record.",
+      "layout": "Align matching rows and let users filter differences while both totals remain visible.",
+      "operations": [
+        "O31",
+        "O07",
+        "O56"
+      ],
+      "principles": [
+        "P03",
+        "P17",
+        "P27"
+      ]
+    },
+    {
+      "id": "M30",
+      "title": "Merge parallel work",
+      "family": 4,
+      "entry": "Several contributors have worked independently from a common version.",
+      "action": "Compare each contribution with the baseline, resolve conflicts and combine the changes.",
+      "proof": "The merge record links every retained change to its original contribution.",
+      "exit": "One combined version is ready for contributor review.",
+      "recovery": "If two changes conflict, preserve both alternatives and refer the disputed point for a decision.",
+      "layout": "Place the baseline between the alternatives and offer a merge choice beside each difference.",
+      "operations": [
+        "O29",
+        "O07",
+        "O56",
+        "O20"
+      ],
+      "principles": [
+        "P14",
+        "P27",
+        "P29"
+      ]
+    },
+    {
+      "id": "M36",
+      "title": "Accept a delivery",
+      "family": 5,
+      "entry": "A recipient has a deliverable and agreed acceptance criteria.",
+      "action": "Inspect the deliverable with the recipient and record acceptance or outstanding concerns.",
+      "proof": "A dated report identifies the delivery and assigns an owner to each outstanding concern.",
+      "exit": "The recipient can use accepted items while each outstanding concern gets a separate follow-up.",
+      "recovery": "If a defect prevents acceptance, explain the refusal and agree on a date for another review.",
+      "layout": "Open a concern from the relevant criterion and carry it into the follow-up list.",
+      "operations": [
+        "O42",
+        "O46",
+        "O30"
+      ],
+      "principles": [
+        "P06",
+        "P23",
+        "P28"
+      ]
+    },
+    {
+      "id": "M59",
+      "title": "Close the case",
+      "family": 8,
+      "entry": "The work is complete and the case appears ready to leave the active queue.",
+      "action": "Check completion criteria, confirm delivery and assign any continuing follow-up.",
+      "proof": "The closing record links satisfied criteria to the receipt and any follow-up accepted by its owner.",
+      "exit": "The closed case remains searchable by number and each follow-up has its own due date.",
+      "recovery": "If an obligation has no owner, keep the case open until someone accepts responsibility.",
+      "layout": "Group evidence of completion and open follow-ups immediately above the closure control.",
+      "operations": [
+        "O41",
+        "O65",
+        "O71"
+      ],
+      "principles": [
+        "P05",
+        "P22",
+        "P23"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "id": "P06",
+      "title": "Start with the intended value",
+      "group": "Flow",
+      "rule": "Identify what the recipient needs to do with the result. Connect each step to an acceptance criterion or a specific obligation in the agreed scope.",
+      "test": "Give a recipient a result marked complete. Observe whether they can perform the agreed task without requesting more information.",
+      "measure": "Percentage of reviewed deliveries usable on the first attempt."
+    },
+    {
+      "id": "P14",
+      "title": "Bring related tasks together",
+      "group": "Flow",
+      "rule": "Group the evidence, criteria, and decisions for the same item in one workspace. Preserve the access rights of each role.",
+      "test": "Ask a reviewer to inspect an item and record a decision. Observe whether they have to leave the case to find a criterion or supporting evidence.",
+      "measure": "Average trips outside the case to gather evidence per decision."
+    },
+    {
+      "id": "P33",
+      "title": "Preserve context",
+      "group": "Agency",
+      "rule": "Keep the selection, filters, draft, and return point when a lookup opens another application. Recheck the version and access rights on return.",
+      "test": "Open an external opinion from a filtered queue and return. Check the selected case, draft entries, and notice of any recent changes.",
+      "measure": "Percentage of tested returns that restore the right case and work in progress without retyping."
+    },
+    {
+      "id": "P05",
+      "title": "Sustain",
+      "group": "5S",
+      "rule": "Schedule regular team reviews of queues, templates, and access rights. Assign each issue to an owner and set a date to verify the fix.",
+      "test": "Track an outdated template across two reviews. Find its owner and the evidence that active workflows have stopped using it.",
+      "measure": "Percentage of issues from the previous review still open on their agreed due dates."
+    },
+    {
+      "id": "P26",
+      "title": "Preserve provenance",
+      "group": "Traceability",
+      "rule": "Link each material fact to a dated source and version. For an AI summary, retain the passages supporting each conclusion and flag uncertainty.",
+      "test": "Change a source after generating a summary. From a conclusion, retrieve the original passage and identify what needs a fresh review.",
+      "measure": "Percentage of reviewed claims traceable to the exact source version used."
+    },
+    {
+      "id": "P27",
+      "title": "Maintain a shared reference",
+      "group": "Traceability",
+      "rule": "Identify the authoritative application for each shared value. Propagate new versions and indicate when a local copy is awaiting an update.",
+      "test": "Revise a plan while one workstation is offline. Reconnect it and verify that both teams open the same current plan.",
+      "measure": "Median minutes from a version taking effect to its availability at all affected workstations."
+    },
+    {
+      "id": "P09",
+      "title": "Pull work as capacity opens up",
+      "group": "Flow",
+      "rule": "Let the receiving team claim the next eligible case when it has capacity. Keep the remaining cases in the ready queue.",
+      "test": "Have two people claim different cases at the same time with one slot left. Check that only one case starts and the other keeps its place.",
+      "measure": "Starts without available capacity per 100 cases started."
+    },
+    {
+      "id": "P11",
+      "title": "Level the workload",
+      "group": "Flow",
+      "rule": "Schedule planned work against capacity for each period. Leave room for unexpected demand and show which commitments would move when priorities change.",
+      "test": "Insert an urgent request into a busy week. Check with the teams which commitments they can still meet and which need new dates.",
+      "measure": "Planned hours minus available hours per team per day."
+    },
+    {
+      "id": "P12",
+      "title": "Address the bottleneck",
+      "group": "Flow",
+      "rule": "Compare queue growth and completions across several periods to locate the bottleneck. Prepare its inputs upstream and move supporting tasks to a qualified team with spare capacity.",
+      "test": "Free up time at that stage for a trial period. With a similar mix of requests, check final deliveries and the size of downstream queues.",
+      "measure": "Cases accepted by end recipients per week for a comparable mix of requests."
+    },
+    {
+      "id": "P25",
+      "title": "Make consent explicit",
+      "group": "Responsibility",
+      "rule": "Explain the intended use, information involved, and recipients before recording a choice. Make refusal and withdrawal available from the same case.",
+      "test": "Decline one optional use, consent to another, and then withdraw consent. Check which uses are permitted at each step and how the choices are recorded.",
+      "measure": "Uses initiated without current consent per 100 uses requiring consent."
+    },
+    {
+      "id": "P28",
+      "title": "Record decisions",
+      "group": "Traceability",
+      "rule": "Keep the decision maker, their authority, the date, criteria, and supporting materials with each decision. Link each revision to its predecessor.",
+      "test": "Ask an authorized person who was absent to reconstruct a revised decision. Check that they can distinguish the reasons and evidence for each version.",
+      "measure": "Percentage of reviewed decisions with a retrievable decision maker, authority, date, criteria, and evidence."
+    },
+    {
+      "id": "P02",
+      "title": "Set in order",
+      "group": "5S",
+      "rule": "Give each item a single home in the case file. Provide a stable link from every application that needs the item at a given step.",
+      "test": "Ask two colleagues to find the current document from their respective applications. Compare the item IDs and versions they open.",
+      "measure": "Median seconds to open the correct version from the work queue."
+    },
+    {
+      "id": "P03",
+      "title": "Shine",
+      "group": "5S",
+      "rule": "Route broken links, expired assignments, and missing references to a repair queue. Assign someone to verify that each repair works.",
+      "test": "Break a link in a test case. Follow the report until the person who needs the document can open it again.",
+      "measure": "Median hours from reporting a problem to verifying the repair."
+    },
+    {
+      "id": "P10",
+      "title": "Reduce unnecessary movement",
+      "group": "Flow",
+      "rule": "Pass the case ID and verified information to the next workspace. Give people a direct route back to the case after an external lookup.",
+      "test": "Follow a request from intake to decision. Count the application switches needed to find or copy data already available elsewhere in the workflow.",
+      "measure": "Average application switches to retrieve existing data per completed case."
+    },
+    {
+      "id": "P13",
+      "title": "Reduce batch size",
+      "group": "Flow",
+      "rule": "Divide batches into units the next team can inspect and use independently. When feasible, send a first unit for review before starting the full run.",
+      "test": "Introduce a defect in the first test unit. Count how many units have been produced by the time feedback reaches the originating team.",
+      "measure": "Average units produced per batch before the first feedback arrives."
+    },
+    {
+      "id": "P19",
+      "title": "Check at the point of work",
+      "group": "Quality",
+      "rule": "Place each check where the person doing the work can still correct it. Link each finding to the relevant criterion and the data to review.",
+      "test": "Introduce an inconsistency in a draft. Check that the author can locate and correct it before handing the work over.",
+      "measure": "Percentage of all detected issues found at the step where they originated."
+    },
+    {
+      "id": "P38",
+      "title": "Test on a small scale",
+      "group": "Continuous improvement",
+      "rule": "Try a change on a limited set of cases. Define the expected outcome, a stopping threshold, and a way back to the previous method before the trial.",
+      "test": "Simulate crossing the stopping threshold. Restore the previous workflow and check that owners can still reach all cases already started.",
+      "measure": "Minutes from crossing the threshold to resuming work under the previous method."
+    },
+    {
+      "id": "P04",
+      "title": "Standardize",
+      "group": "5S",
+      "rule": "Define how work enters and leaves each shared state, who may act, and what data must travel with it. Map each application’s local terms to these definitions.",
+      "test": "Move an incomplete request and then a complete one across two applications. Check that both agree on the state and the next actions available.",
+      "measure": "Inconsistent state changes per 100 transitions between applications."
+    },
+    {
+      "id": "P17",
+      "title": "Prevent errors",
+      "group": "Quality",
+      "rule": "Rule out incompatible choices while preparing an action. Recheck the conditions at the time of saving, including during imports.",
+      "test": "Submit the same invalid combination through a form and an import. Check that both paths report the conflict and preserve valid data.",
+      "measure": "Invalid combinations saved per 100 invalid test submissions."
+    },
+    {
+      "id": "P21",
+      "title": "Separate duties",
+      "group": "Responsibility",
+      "rule": "Separate preparation from authorization where an independent review is required. Check the identity of the person acting even when they hold multiple roles.",
+      "test": "Have someone with approval rights prepare a case. Check that a different person must approve that version.",
+      "measure": "Decisions approved by their own authors per 100 decisions requiring independent review."
+    },
+    {
+      "id": "P22",
+      "title": "Keep an owner assigned",
+      "group": "Responsibility",
+      "rule": "Assign someone to follow up on every open case. During a handoff, keep the sender responsible until the incoming owner accepts.",
+      "test": "Have one person decline an assignment and let a second offer expire. Identify who must find a replacement at each step.",
+      "measure": "Average minutes without an assigned owner per open case during the observation period."
+    },
+    {
+      "id": "P23",
+      "title": "Close the handoff loop",
+      "group": "Responsibility",
+      "rule": "Record sending, delivery, and acceptance of responsibility as separate events. Give senders a way to track the request and follow up if they get no reply.",
+      "test": "Simulate delivery without a response from the receiving team. At the deadline, verify that the sender can follow up and the assignment is still pending.",
+      "measure": "Percentage of handoff requests due in the period that received an acceptance or refusal on time."
+    },
+    {
+      "id": "P20",
+      "title": "Protect the ability to resume",
+      "group": "Quality",
+      "rule": "Save the last confirmed action separately from work in draft. Check for changes made elsewhere before repeating any operation after an interruption.",
+      "test": "Disconnect after the system records a submission and before confirmation appears. Reopen the case and check that exactly one submission exists.",
+      "measure": "Duplicate actions per 100 resumptions after an interruption."
+    },
+    {
+      "id": "P08",
+      "title": "Limit work in progress",
+      "group": "Flow",
+      "rule": "Agree on a limit for work in progress at each stage. Include blocked cases and specify who can authorize a temporary exception.",
+      "test": "Reach the limit with one blocked case and try to start another. Check that it stays queued and that any exception requires a reason and an expiry time.",
+      "measure": "Percentage of operating hours when work in progress exceeds the stage limit."
+    },
+    {
+      "id": "P16",
+      "title": "Stop on an exception",
+      "group": "Quality",
+      "rule": "Let the person who detects a problem pause dependent tasks. Specify who may authorize a restart and what evidence they need.",
+      "test": "Remove a required document before a handoff. Verify that the handoff stops, unrelated cases continue, and resumption requires the specified evidence.",
+      "measure": "Handoffs that proceed despite an active hold per 100 handoffs subject to a hold."
+    },
+    {
+      "id": "P18",
+      "title": "Make the current state visible",
+      "group": "Quality",
+      "rule": "Show the case state, responsible role, next available action, and any reason for a hold in each queue. Include the last update time.",
+      "test": "Give the incoming shift a queue of active, blocked, and closed cases. Ask who owns each case and what should happen next.",
+      "measure": "Percentage of test cases for which the incoming colleague correctly identifies both the owner and the next action."
+    },
+    {
+      "id": "P29",
+      "title": "Make corrections reversible",
+      "group": "Traceability",
+      "rule": "Record the prior state and effects of each correction. Provide a way to undo a local change and send a correction to anyone who received the earlier result.",
+      "test": "Correct one value, edit a different part of the case, and undo the first correction. Check that the second edit survives and affected recipients can be identified.",
+      "measure": "Percentage of test reversals that restore the target value while preserving unrelated changes."
+    }
+  ],
+  "operations": [
+    {
+      "id": "O02",
+      "title": "Receive",
+      "input": "Incoming request or document",
+      "output": "Dated receipt linked to a queue",
+      "check": "The sender can locate the receipt by reference even while assignment is pending."
+    },
+    {
+      "id": "O47",
+      "title": "Restate",
+      "input": "Request or instruction in the original wording",
+      "output": "Restatement in the listener’s own words",
+      "check": "The original speaker can confirm the intended outcome or correct a misunderstanding."
+    },
+    {
+      "id": "O23",
+      "title": "Enter data",
+      "input": "Supplied values and target case",
+      "output": "Values saved in the appropriate fields",
+      "check": "When the case reopens, its identity, values, and units match the source."
+    },
+    {
+      "id": "O41",
+      "title": "Verify",
+      "input": "Item and a set of criteria",
+      "output": "Result for each criterion",
+      "check": "Each finding links to the evidence used to reach it."
+    },
+    {
+      "id": "O20",
+      "title": "Create a version",
+      "input": "Current item and any earlier reference",
+      "output": "Dated version with its own ID and origin",
+      "check": "The new version can be cited independently and earlier versions remain retrievable."
+    },
+    {
+      "id": "O60",
+      "title": "Share",
+      "input": "Resource, recipients, and permitted actions",
+      "output": "Access granted to named recipients",
+      "check": "Recipients can perform the allowed actions and an unrelated account remains excluded."
+    },
+    {
+      "id": "O07",
+      "title": "Compare",
+      "input": "Alternatives and shared criteria",
+      "output": "Comparison showing differences and unknowns",
+      "check": "Each alternative is assessed against the same criteria and missing data is flagged."
+    },
+    {
+      "id": "O14",
+      "title": "Reserve",
+      "input": "Resource, time window, and available capacity",
+      "output": "Confirmed booking with duration and holder",
+      "check": "Remaining capacity reflects the booking and prevents unauthorized overbooking."
+    },
+    {
+      "id": "O65",
+      "title": "Confirm",
+      "input": "Statement or event and a means of checking it",
+      "output": "Dated confirmation tied to the subject",
+      "check": "The record identifies who confirmed what and which evidence supports it."
+    },
+    {
+      "id": "O68",
+      "title": "Explain",
+      "input": "Decision or procedure and the audience’s question",
+      "output": "Explanation of the reasoning and practical consequences",
+      "check": "The recipient can describe why the step matters and what to do next."
+    },
+    {
+      "id": "O01",
+      "title": "Request",
+      "input": "Need and intended recipient",
+      "output": "Request stating the desired outcome",
+      "check": "The recipient can identify what is needed and how to reply."
+    },
+    {
+      "id": "O09",
+      "title": "Consent",
+      "input": "Proposed action, scope, and terms",
+      "output": "Dated agreement to a specific use",
+      "check": "The record identifies the person, scope, and terms accepted. Silence leaves the request pending."
+    },
+    {
+      "id": "O30",
+      "title": "Record",
+      "input": "Event, context, and reporting person",
+      "output": "Dated entry in the case history",
+      "check": "The timeline shows what happened, when, and who reported it."
+    },
+    {
+      "id": "O13",
+      "title": "File",
+      "input": "Item and filing plan",
+      "output": "Item stored in a known location",
+      "check": "Another person can find the item by following the filing plan."
+    },
+    {
+      "id": "O17",
+      "title": "Prepare",
+      "input": "Planned task and list of prerequisites",
+      "output": "Ready workspace or list of missing items",
+      "check": "The assigned person can open the required resources and identify anything blocking the start."
+    },
+    {
+      "id": "O80",
+      "title": "Test",
+      "input": "Scenario, starting conditions, and expected outcome",
+      "output": "Observed outcome and comparison with expectations",
+      "check": "Another person can repeat the scenario and identify the first step where any discrepancy appears."
+    },
+    {
+      "id": "O27",
+      "title": "Produce",
+      "input": "Model, resources, and specifications",
+      "output": "Identifiable unit ready for inspection",
+      "check": "The unit can be examined separately and traced to the model used."
+    },
+    {
+      "id": "O74",
+      "title": "Validate",
+      "input": "Proposed result and intended use",
+      "output": "Finding on suitability for the intended task",
+      "check": "A representative user can demonstrate whether the result meets the stated need."
+    },
+    {
+      "id": "O42",
+      "title": "Inspect",
+      "input": "Item or batch and an inspection plan",
+      "output": "Record of observed conditions and defects",
+      "check": "The inspector identifies the units examined and the location of each defect."
+    },
+    {
+      "id": "O45",
+      "title": "Approve",
+      "input": "Specific proposal and supporting evidence",
+      "output": "Approval tied to a version and scope",
+      "check": "The approval identifies who granted it and exactly which work may proceed."
+    },
+    {
+      "id": "O18",
+      "title": "Authorize",
+      "input": "Requested action, role, and conditions",
+      "output": "Permission for a specific action and scope",
+      "check": "The permitted action works within the approved scope and remains unavailable outside it."
+    },
+    {
+      "id": "O15",
+      "title": "Assign",
+      "input": "Work to allocate and eligible person",
+      "output": "Proposed assignment with scope and due date",
+      "check": "The recipient can see the task and respond. Someone remains responsible for follow-up in the meantime."
+    },
+    {
+      "id": "O33",
+      "title": "Send",
+      "input": "Prepared case, recipient, and requested action",
+      "output": "Trackable submission with delivery status",
+      "check": "The record links the recipient, version sent, and requested action. Acceptance is tracked separately."
+    },
+    {
+      "id": "O34",
+      "title": "Accept",
+      "input": "Offer of work and terms of responsibility",
+      "output": "Accepted commitment with owner and deadline",
+      "check": "Both parties see the same owner and agreed next action."
+    },
+    {
+      "id": "O36",
+      "title": "Hand over",
+      "input": "Work in progress and instructions for the next person",
+      "output": "Current work status passed to the incoming owner",
+      "check": "The incoming owner can find the last confirmed action, known risks, and open commitments."
+    },
+    {
+      "id": "O37",
+      "title": "Consult",
+      "input": "Focused question and relevant material",
+      "output": "Advice attributed to a person or reference",
+      "check": "The advice addresses the question and identifies the limits of the answer."
+    },
+    {
+      "id": "O40",
+      "title": "Resume",
+      "input": "Interrupted work and last saved state",
+      "output": "Case reopened at the next valid step",
+      "check": "Draft work is recovered and previously confirmed actions are not repeated."
+    },
+    {
+      "id": "O29",
+      "title": "Group",
+      "input": "Eligible units and grouping rule",
+      "output": "Identified batch with a list of members",
+      "check": "The batch count matches its membership list and each unit retains its own reference."
+    },
+    {
+      "id": "O26",
+      "title": "Execute",
+      "input": "Current instruction and satisfied prerequisites",
+      "output": "Completed action with a recorded outcome",
+      "check": "The observed change to the intended item matches the instruction."
+    },
+    {
+      "id": "O28",
+      "title": "Sample",
+      "input": "Defined population and sampling method",
+      "output": "Sample linked to the original items",
+      "check": "The sample has the planned size and each inclusion can be checked against the method."
+    },
+    {
+      "id": "O03",
+      "title": "Identify",
+      "input": "Available clues and possible matches",
+      "output": "Unique match or flagged ambiguity",
+      "check": "The clues point to a single item before any records are linked."
+    },
+    {
+      "id": "O51",
+      "title": "Isolate",
+      "input": "Suspect item within a larger set",
+      "output": "Item excluded from further processing pending review",
+      "check": "The next step skips the isolated item and continues with eligible items."
+    },
+    {
+      "id": "O52",
+      "title": "Correct",
+      "input": "Known defect and affected version",
+      "output": "Corrected version linked to the defect",
+      "check": "The original defect is resolved and unrelated changes remain intact."
+    },
+    {
+      "id": "O53",
+      "title": "Resubmit",
+      "input": "Corrected work and prior review comments",
+      "output": "New submission linked to the previous review",
+      "check": "The reviewer receives the revised version and can trace each requested change."
+    },
+    {
+      "id": "O31",
+      "title": "Match records",
+      "input": "Two sets of records and matching keys",
+      "output": "Matched pairs, discrepancies, and unpaired records",
+      "check": "Every entry from both sources is accounted for and ambiguous matches are flagged."
+    },
+    {
+      "id": "O56",
+      "title": "Reconcile",
+      "input": "Divergent records and a shared reference",
+      "output": "Merged record with a resolution for each conflict",
+      "check": "Each conflicting value has a documented outcome and compatible edits survive the merge."
+    },
+    {
+      "id": "O46",
+      "title": "Accept delivery",
+      "input": "Delivered items and acceptance criteria",
+      "output": "Formal receipt listing accepted items and any exceptions",
+      "check": "The recipient can account for each item and identify who will resolve each exception."
+    },
+    {
+      "id": "O71",
+      "title": "Close",
+      "input": "Case with completion evidence and outstanding commitments",
+      "output": "Closed case with any remaining work assigned separately",
+      "check": "Every required outcome has evidence and each follow-up has an owner and a reference."
+    }
+  ]
+}

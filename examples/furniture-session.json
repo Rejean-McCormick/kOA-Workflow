@@ -1,0 +1,16 @@
+{
+  "format": "koa.workflow/1.0",
+  "id": "pilote-meubles",
+  "editions": [
+    {
+      "spec": {
+        "rules": [
+          "R2"
+        ],
+        "inserts": [],
+        "custom": null
+      },
+      "events": []
+    }
+  ]
+}

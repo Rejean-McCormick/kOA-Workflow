@@ -1,0 +1,322 @@
+[
+  {
+    "id": "P01",
+    "title": "Sort",
+    "group": "5S",
+    "rule": "Keep only cases the role can act on in its work queue. Move closed cases and confirmed duplicates to the history and preserve their links.",
+    "test": "Submit one request through two channels, confirm the duplicate, and close the case. Check that both submissions remain available and the queue is empty.",
+    "measure": "Closed or duplicate entries per 100 items in the active queue."
+  },
+  {
+    "id": "P02",
+    "title": "Set in order",
+    "group": "5S",
+    "rule": "Give each item a single home in the case file. Provide a stable link from every application that needs the item at a given step.",
+    "test": "Ask two colleagues to find the current document from their respective applications. Compare the item IDs and versions they open.",
+    "measure": "Median seconds to open the correct version from the work queue."
+  },
+  {
+    "id": "P03",
+    "title": "Shine",
+    "group": "5S",
+    "rule": "Route broken links, expired assignments, and missing references to a repair queue. Assign someone to verify that each repair works.",
+    "test": "Break a link in a test case. Follow the report until the person who needs the document can open it again.",
+    "measure": "Median hours from reporting a problem to verifying the repair."
+  },
+  {
+    "id": "P04",
+    "title": "Standardize",
+    "group": "5S",
+    "rule": "Define how work enters and leaves each shared state, who may act, and what data must travel with it. Map each application’s local terms to these definitions.",
+    "test": "Move an incomplete request and then a complete one across two applications. Check that both agree on the state and the next actions available.",
+    "measure": "Inconsistent state changes per 100 transitions between applications."
+  },
+  {
+    "id": "P05",
+    "title": "Sustain",
+    "group": "5S",
+    "rule": "Schedule regular team reviews of queues, templates, and access rights. Assign each issue to an owner and set a date to verify the fix.",
+    "test": "Track an outdated template across two reviews. Find its owner and the evidence that active workflows have stopped using it.",
+    "measure": "Percentage of issues from the previous review still open on their agreed due dates."
+  },
+  {
+    "id": "P06",
+    "title": "Start with the intended value",
+    "group": "Flow",
+    "rule": "Identify what the recipient needs to do with the result. Connect each step to an acceptance criterion or a specific obligation in the agreed scope.",
+    "test": "Give a recipient a result marked complete. Observe whether they can perform the agreed task without requesting more information.",
+    "measure": "Percentage of reviewed deliveries usable on the first attempt."
+  },
+  {
+    "id": "P07",
+    "title": "Map the entire flow",
+    "group": "Flow",
+    "rule": "Link events across applications through a case ID. Map waits, handoffs, and returns from the original request through acceptance.",
+    "test": "Reconstruct a case returned for correction. Account for the owner and duration of every interval, including gaps between applications.",
+    "measure": "Median hours from request to acceptance by case type."
+  },
+  {
+    "id": "P08",
+    "title": "Limit work in progress",
+    "group": "Flow",
+    "rule": "Agree on a limit for work in progress at each stage. Include blocked cases and specify who can authorize a temporary exception.",
+    "test": "Reach the limit with one blocked case and try to start another. Check that it stays queued and that any exception requires a reason and an expiry time.",
+    "measure": "Percentage of operating hours when work in progress exceeds the stage limit."
+  },
+  {
+    "id": "P09",
+    "title": "Pull work as capacity opens up",
+    "group": "Flow",
+    "rule": "Let the receiving team claim the next eligible case when it has capacity. Keep the remaining cases in the ready queue.",
+    "test": "Have two people claim different cases at the same time with one slot left. Check that only one case starts and the other keeps its place.",
+    "measure": "Starts without available capacity per 100 cases started."
+  },
+  {
+    "id": "P10",
+    "title": "Reduce unnecessary movement",
+    "group": "Flow",
+    "rule": "Pass the case ID and verified information to the next workspace. Give people a direct route back to the case after an external lookup.",
+    "test": "Follow a request from intake to decision. Count the application switches needed to find or copy data already available elsewhere in the workflow.",
+    "measure": "Average application switches to retrieve existing data per completed case."
+  },
+  {
+    "id": "P11",
+    "title": "Level the workload",
+    "group": "Flow",
+    "rule": "Schedule planned work against capacity for each period. Leave room for unexpected demand and show which commitments would move when priorities change.",
+    "test": "Insert an urgent request into a busy week. Check with the teams which commitments they can still meet and which need new dates.",
+    "measure": "Planned hours minus available hours per team per day."
+  },
+  {
+    "id": "P12",
+    "title": "Address the bottleneck",
+    "group": "Flow",
+    "rule": "Compare queue growth and completions across several periods to locate the bottleneck. Prepare its inputs upstream and move supporting tasks to a qualified team with spare capacity.",
+    "test": "Free up time at that stage for a trial period. With a similar mix of requests, check final deliveries and the size of downstream queues.",
+    "measure": "Cases accepted by end recipients per week for a comparable mix of requests."
+  },
+  {
+    "id": "P13",
+    "title": "Reduce batch size",
+    "group": "Flow",
+    "rule": "Divide batches into units the next team can inspect and use independently. When feasible, send a first unit for review before starting the full run.",
+    "test": "Introduce a defect in the first test unit. Count how many units have been produced by the time feedback reaches the originating team.",
+    "measure": "Average units produced per batch before the first feedback arrives."
+  },
+  {
+    "id": "P14",
+    "title": "Bring related tasks together",
+    "group": "Flow",
+    "rule": "Group the evidence, criteria, and decisions for the same item in one workspace. Preserve the access rights of each role.",
+    "test": "Ask a reviewer to inspect an item and record a decision. Observe whether they have to leave the case to find a criterion or supporting evidence.",
+    "measure": "Average trips outside the case to gather evidence per decision."
+  },
+  {
+    "id": "P15",
+    "title": "Separate waiting from active work",
+    "group": "Flow",
+    "rule": "Record active work and waiting as distinct intervals. Give each wait a reason, a follow-up owner, and a condition for resuming.",
+    "test": "Pause a case while waiting for a reply, then resume it. Compare the recorded intervals with the actual sequence of events.",
+    "measure": "Total waiting hours as a percentage of total elapsed hours across completed cases."
+  },
+  {
+    "id": "P16",
+    "title": "Stop on an exception",
+    "group": "Quality",
+    "rule": "Let the person who detects a problem pause dependent tasks. Specify who may authorize a restart and what evidence they need.",
+    "test": "Remove a required document before a handoff. Verify that the handoff stops, unrelated cases continue, and resumption requires the specified evidence.",
+    "measure": "Handoffs that proceed despite an active hold per 100 handoffs subject to a hold."
+  },
+  {
+    "id": "P17",
+    "title": "Prevent errors",
+    "group": "Quality",
+    "rule": "Rule out incompatible choices while preparing an action. Recheck the conditions at the time of saving, including during imports.",
+    "test": "Submit the same invalid combination through a form and an import. Check that both paths report the conflict and preserve valid data.",
+    "measure": "Invalid combinations saved per 100 invalid test submissions."
+  },
+  {
+    "id": "P18",
+    "title": "Make the current state visible",
+    "group": "Quality",
+    "rule": "Show the case state, responsible role, next available action, and any reason for a hold in each queue. Include the last update time.",
+    "test": "Give the incoming shift a queue of active, blocked, and closed cases. Ask who owns each case and what should happen next.",
+    "measure": "Percentage of test cases for which the incoming colleague correctly identifies both the owner and the next action."
+  },
+  {
+    "id": "P19",
+    "title": "Check at the point of work",
+    "group": "Quality",
+    "rule": "Place each check where the person doing the work can still correct it. Link each finding to the relevant criterion and the data to review.",
+    "test": "Introduce an inconsistency in a draft. Check that the author can locate and correct it before handing the work over.",
+    "measure": "Percentage of all detected issues found at the step where they originated."
+  },
+  {
+    "id": "P20",
+    "title": "Protect the ability to resume",
+    "group": "Quality",
+    "rule": "Save the last confirmed action separately from work in draft. Check for changes made elsewhere before repeating any operation after an interruption.",
+    "test": "Disconnect after the system records a submission and before confirmation appears. Reopen the case and check that exactly one submission exists.",
+    "measure": "Duplicate actions per 100 resumptions after an interruption."
+  },
+  {
+    "id": "P21",
+    "title": "Separate duties",
+    "group": "Responsibility",
+    "rule": "Separate preparation from authorization where an independent review is required. Check the identity of the person acting even when they hold multiple roles.",
+    "test": "Have someone with approval rights prepare a case. Check that a different person must approve that version.",
+    "measure": "Decisions approved by their own authors per 100 decisions requiring independent review."
+  },
+  {
+    "id": "P22",
+    "title": "Keep an owner assigned",
+    "group": "Responsibility",
+    "rule": "Assign someone to follow up on every open case. During a handoff, keep the sender responsible until the incoming owner accepts.",
+    "test": "Have one person decline an assignment and let a second offer expire. Identify who must find a replacement at each step.",
+    "measure": "Average minutes without an assigned owner per open case during the observation period."
+  },
+  {
+    "id": "P23",
+    "title": "Close the handoff loop",
+    "group": "Responsibility",
+    "rule": "Record sending, delivery, and acceptance of responsibility as separate events. Give senders a way to track the request and follow up if they get no reply.",
+    "test": "Simulate delivery without a response from the receiving team. At the deadline, verify that the sender can follow up and the assignment is still pending.",
+    "measure": "Percentage of handoff requests due in the period that received an acceptance or refusal on time."
+  },
+  {
+    "id": "P24",
+    "title": "Limit disclosure",
+    "group": "Responsibility",
+    "rule": "Define the information each role needs. Apply the same limits to case files, searches, notifications, and exports.",
+    "test": "Add a fictional restricted detail to a test case. Check every channel, including previews, with a role that lacks access to that detail.",
+    "measure": "Channels exposing the restricted detail divided by channels tested."
+  },
+  {
+    "id": "P25",
+    "title": "Make consent explicit",
+    "group": "Responsibility",
+    "rule": "Explain the intended use, information involved, and recipients before recording a choice. Make refusal and withdrawal available from the same case.",
+    "test": "Decline one optional use, consent to another, and then withdraw consent. Check which uses are permitted at each step and how the choices are recorded.",
+    "measure": "Uses initiated without current consent per 100 uses requiring consent."
+  },
+  {
+    "id": "P26",
+    "title": "Preserve provenance",
+    "group": "Traceability",
+    "rule": "Link each material fact to a dated source and version. For an AI summary, retain the passages supporting each conclusion and flag uncertainty.",
+    "test": "Change a source after generating a summary. From a conclusion, retrieve the original passage and identify what needs a fresh review.",
+    "measure": "Percentage of reviewed claims traceable to the exact source version used."
+  },
+  {
+    "id": "P27",
+    "title": "Maintain a shared reference",
+    "group": "Traceability",
+    "rule": "Identify the authoritative application for each shared value. Propagate new versions and indicate when a local copy is awaiting an update.",
+    "test": "Revise a plan while one workstation is offline. Reconnect it and verify that both teams open the same current plan.",
+    "measure": "Median minutes from a version taking effect to its availability at all affected workstations."
+  },
+  {
+    "id": "P28",
+    "title": "Record decisions",
+    "group": "Traceability",
+    "rule": "Keep the decision maker, their authority, the date, criteria, and supporting materials with each decision. Link each revision to its predecessor.",
+    "test": "Ask an authorized person who was absent to reconstruct a revised decision. Check that they can distinguish the reasons and evidence for each version.",
+    "measure": "Percentage of reviewed decisions with a retrievable decision maker, authority, date, criteria, and evidence."
+  },
+  {
+    "id": "P29",
+    "title": "Make corrections reversible",
+    "group": "Traceability",
+    "rule": "Record the prior state and effects of each correction. Provide a way to undo a local change and send a correction to anyone who received the earlier result.",
+    "test": "Correct one value, edit a different part of the case, and undo the first correction. Check that the second edit survives and affected recipients can be identified.",
+    "measure": "Percentage of test reversals that restore the target value while preserving unrelated changes."
+  },
+  {
+    "id": "P30",
+    "title": "Verify before release",
+    "group": "Traceability",
+    "rule": "Check the version, audience, and actual output for each channel before release. Require a fresh review if any of these changes.",
+    "test": "Replace an attachment or expand the audience after approval. Check that the old approval cannot release the changed notice.",
+    "measure": "Releases with a version, audience, or content mismatch per 100 releases checked against approved previews."
+  },
+  {
+    "id": "P31",
+    "title": "Make choices recognizable",
+    "group": "Agency",
+    "rule": "Present eligible choices with familiar cues such as a name, place, and date. Let people find a case without having to remember its number.",
+    "test": "Give someone two cases with similar names and a reference date. Observe whether they open the right case on the first try.",
+    "measure": "Percentage of searches without a case number that open the correct case first."
+  },
+  {
+    "id": "P32",
+    "title": "Reveal detail progressively",
+    "group": "Agency",
+    "rule": "Keep the routine path focused on decisions needed at the current step. Open specialized branches as answers warrant and show consequences and blocking conditions before commitment.",
+    "test": "Run a routine case and a case with an exception. Verify that the extra condition appears in the second case in time for the person to change their choice.",
+    "measure": "Average questions with no bearing on the next steps per routine case."
+  },
+  {
+    "id": "P33",
+    "title": "Preserve context",
+    "group": "Agency",
+    "rule": "Keep the selection, filters, draft, and return point when a lookup opens another application. Recheck the version and access rights on return.",
+    "test": "Open an external opinion from a filtered queue and return. Check the selected case, draft entries, and notice of any recent changes.",
+    "measure": "Percentage of tested returns that restore the right case and work in progress without retyping."
+  },
+  {
+    "id": "P34",
+    "title": "Adapt to the role",
+    "group": "Agency",
+    "rule": "Organize each role’s starting point around its commitments and permitted decisions. Identify who can act on matters outside its authority, including AI suggestions.",
+    "test": "Open the same case as its author, approver, and recipient. Check the expected task, available actions, and route for seeking help in each role.",
+    "measure": "Percentage of role scenarios in which the person finds the next permitted action unaided."
+  },
+  {
+    "id": "P35",
+    "title": "Allow people to challenge decisions",
+    "group": "Agency",
+    "rule": "Link each decision to its rationale, a way to challenge it, and a person authorized to review it. Let people submit evidence and track the response.",
+    "test": "Challenge a decision based on an AI suggestion. Check that a person can examine the evidence, revise the decision, and explain the outcome.",
+    "measure": "Percentage of challenges due in the period that received a reasoned human response on time."
+  },
+  {
+    "id": "P36",
+    "title": "Observe work as it happens",
+    "group": "Continuous improvement",
+    "rule": "With their agreement, observe people carrying out a task from start to finish. Add necessary notes, calls, and repeated data entry outside the applications to the workflow map.",
+    "test": "Compare the planned path with one routine case and one difficult case. Ask the people involved to confirm any steps missing from the map.",
+    "measure": "Average steps outside the planned workflow per observed case."
+  },
+  {
+    "id": "P37",
+    "title": "Measure variation",
+    "group": "Continuous improvement",
+    "rule": "Keep case-level durations and group comparable requests and periods. Show the median, 90th percentile, and case count for each group.",
+    "test": "Add a few long cases to a test group. Check the results against the sorted durations and confirm that other groups retain their results.",
+    "measure": "Hours between the median and the 90th percentile of turnaround time by request type and period."
+  },
+  {
+    "id": "P38",
+    "title": "Test on a small scale",
+    "group": "Continuous improvement",
+    "rule": "Try a change on a limited set of cases. Define the expected outcome, a stopping threshold, and a way back to the previous method before the trial.",
+    "test": "Simulate crossing the stopping threshold. Restore the previous workflow and check that owners can still reach all cases already started.",
+    "measure": "Minutes from crossing the threshold to resuming work under the previous method."
+  },
+  {
+    "id": "P39",
+    "title": "Learn from deviations",
+    "group": "Continuous improvement",
+    "rule": "Trace recurring problems to the step where they arise. Test a possible cause, change the method, and watch for the same problem to return.",
+    "test": "Replay a case that triggered the issue and a similar case. Compare the frequency of the issue before and after the change at similar volumes.",
+    "measure": "Recurrences per 100 cases exposed to the condition under study."
+  },
+  {
+    "id": "P40",
+    "title": "Improve with the people involved",
+    "group": "Continuous improvement",
+    "rule": "Ask the people who prepare, perform, and receive the work to evaluate each change. Record its impact on each role and what happened to their suggestions.",
+    "test": "Have all three groups try the workflow. Check whether a step removed from one role has shifted to another and share the decision with those who raised the issue.",
+    "measure": "Change in minutes of work per case for each role between the baseline and the trial."
+  }
+]

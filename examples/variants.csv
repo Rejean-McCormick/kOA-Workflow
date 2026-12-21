@@ -1,0 +1,449 @@
+id,workflow,rules,steps,roles,links,depth,relays,changes,joins,forks,guards
+ksm-roadworks,"The delivery truck on Maple Street","Base",14,7,14,13,13,14,1,1,12
+ksm-roadworks,"The delivery truck on Maple Street","R1",15,7,15,14,13,15,1,1,13
+ksm-roadworks,"The delivery truck on Maple Street","R2",15,7,15,14,13,15,1,1,13
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2",16,7,16,15,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R3",15,7,15,14,13,15,1,1,13
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R3",16,7,16,15,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R2 + R3",16,7,16,15,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2 + R3",17,7,17,16,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R4",15,7,15,13,13,15,1,1,13
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R4",16,7,16,14,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R2 + R4",16,7,16,14,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2 + R4",17,7,17,15,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R3 + R4",16,7,16,14,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R3 + R4",17,7,17,15,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R2 + R3 + R4",17,7,17,15,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2 + R3 + R4",18,7,18,16,13,18,1,1,16
+ksm-roadworks,"The delivery truck on Maple Street","R5",15,7,15,14,13,15,1,1,13
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R5",16,7,16,15,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R2 + R5",16,7,16,15,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2 + R5",17,7,17,16,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R3 + R5",16,7,16,15,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R3 + R5",17,7,17,16,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R2 + R3 + R5",17,7,17,16,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2 + R3 + R5",18,7,18,17,13,18,1,1,16
+ksm-roadworks,"The delivery truck on Maple Street","R4 + R5",16,7,16,14,13,16,1,1,14
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R4 + R5",17,7,17,15,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R2 + R4 + R5",17,7,17,15,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2 + R4 + R5",18,7,18,16,13,18,1,1,16
+ksm-roadworks,"The delivery truck on Maple Street","R3 + R4 + R5",17,7,17,15,13,17,1,1,15
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R3 + R4 + R5",18,7,18,16,13,18,1,1,16
+ksm-roadworks,"The delivery truck on Maple Street","R2 + R3 + R4 + R5",18,7,18,16,13,18,1,1,16
+ksm-roadworks,"The delivery truck on Maple Street","R1 + R2 + R3 + R4 + R5",19,7,19,17,13,19,1,1,17
+ksm-ekole,"One ramp and twelve bread rolls","Base",12,6,13,10,12,13,2,2,5
+ksm-ekole,"One ramp and twelve bread rolls","R1",13,6,14,11,12,14,2,2,6
+ksm-ekole,"One ramp and twelve bread rolls","R2",13,6,14,10,13,14,2,2,6
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2",14,6,15,11,13,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R3",13,6,14,10,12,14,2,2,6
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R3",14,6,15,11,12,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R2 + R3",14,6,15,11,13,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2 + R3",15,6,16,12,13,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R4",13,6,14,11,12,14,2,2,6
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R4",14,6,15,12,12,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R2 + R4",14,6,15,11,13,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2 + R4",15,6,16,12,13,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R3 + R4",14,6,15,11,12,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R3 + R4",15,6,16,12,12,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R2 + R3 + R4",15,6,16,12,13,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2 + R3 + R4",16,6,17,13,13,17,2,2,9
+ksm-ekole,"One ramp and twelve bread rolls","R5",13,6,14,11,12,14,2,2,6
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R5",14,6,15,12,12,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R2 + R5",14,6,15,11,13,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2 + R5",15,6,16,12,13,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R3 + R5",14,6,15,11,12,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R3 + R5",15,6,16,12,12,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R2 + R3 + R5",15,6,16,12,13,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2 + R3 + R5",16,6,17,13,13,17,2,2,9
+ksm-ekole,"One ramp and twelve bread rolls","R4 + R5",14,6,15,12,12,15,2,2,7
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R4 + R5",15,6,16,13,12,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R2 + R4 + R5",15,6,16,12,13,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2 + R4 + R5",16,6,17,13,13,17,2,2,9
+ksm-ekole,"One ramp and twelve bread rolls","R3 + R4 + R5",15,6,16,12,12,16,2,2,8
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R3 + R4 + R5",16,6,17,13,12,17,2,2,9
+ksm-ekole,"One ramp and twelve bread rolls","R2 + R3 + R4 + R5",16,6,17,13,13,17,2,2,9
+ksm-ekole,"One ramp and twelve bread rolls","R1 + R2 + R3 + R4 + R5",17,6,18,14,13,18,2,2,10
+ksm-ekole-secondary,"The greenhouse with two suns","Base",12,5,13,9,13,13,2,2,5
+ksm-ekole-secondary,"The greenhouse with two suns","R1",13,5,14,10,13,14,2,2,6
+ksm-ekole-secondary,"The greenhouse with two suns","R2",13,5,14,9,13,14,2,2,6
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2",14,5,15,10,13,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R3",13,5,14,10,13,14,2,2,6
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R3",14,5,15,11,13,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R2 + R3",14,5,15,10,13,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2 + R3",15,5,16,11,13,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R4",13,5,14,10,13,14,2,2,6
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R4",14,5,15,11,13,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R2 + R4",14,5,15,10,13,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2 + R4",15,5,16,11,13,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R3 + R4",14,5,15,11,13,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R3 + R4",15,5,16,12,13,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R2 + R3 + R4",15,5,16,11,13,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2 + R3 + R4",16,5,17,12,13,17,2,2,9
+ksm-ekole-secondary,"The greenhouse with two suns","R5",13,5,14,10,14,14,2,2,6
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R5",14,5,15,11,14,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R2 + R5",14,5,15,10,14,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2 + R5",15,5,16,11,14,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R3 + R5",14,5,15,11,14,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R3 + R5",15,5,16,12,14,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R2 + R3 + R5",15,5,16,11,14,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2 + R3 + R5",16,5,17,12,14,17,2,2,9
+ksm-ekole-secondary,"The greenhouse with two suns","R4 + R5",14,5,15,11,14,15,2,2,7
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R4 + R5",15,5,16,12,14,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R2 + R4 + R5",15,5,16,11,14,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2 + R4 + R5",16,5,17,12,14,17,2,2,9
+ksm-ekole-secondary,"The greenhouse with two suns","R3 + R4 + R5",15,5,16,12,14,16,2,2,8
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R3 + R4 + R5",16,5,17,13,14,17,2,2,9
+ksm-ekole-secondary,"The greenhouse with two suns","R2 + R3 + R4 + R5",16,5,17,12,14,17,2,2,9
+ksm-ekole-secondary,"The greenhouse with two suns","R1 + R2 + R3 + R4 + R5",17,5,18,13,14,18,2,2,10
+ksm-university,"Four minutes faster at the cafeteria?","Base",12,4,13,10,9,13,2,2,5
+ksm-university,"Four minutes faster at the cafeteria?","R1",13,4,14,11,9,14,2,2,6
+ksm-university,"Four minutes faster at the cafeteria?","R2",13,4,14,11,9,14,2,2,6
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2",14,4,15,12,9,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R3",13,4,14,11,10,14,2,2,6
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R3",14,4,15,12,10,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R2 + R3",14,4,15,12,10,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2 + R3",15,4,16,13,10,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R4",13,4,14,11,11,14,2,2,6
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R4",14,4,15,12,11,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R2 + R4",14,4,15,12,11,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2 + R4",15,4,16,13,11,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R3 + R4",14,4,15,12,12,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R3 + R4",15,4,16,13,12,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R2 + R3 + R4",15,4,16,13,12,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2 + R3 + R4",16,4,17,14,12,17,2,2,9
+ksm-university,"Four minutes faster at the cafeteria?","R5",13,4,14,11,9,14,2,2,6
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R5",14,4,15,12,9,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R2 + R5",14,4,15,12,9,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2 + R5",15,4,16,13,9,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R3 + R5",14,4,15,12,10,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R3 + R5",15,4,16,13,10,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R2 + R3 + R5",15,4,16,13,10,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2 + R3 + R5",16,4,17,14,10,17,2,2,9
+ksm-university,"Four minutes faster at the cafeteria?","R4 + R5",14,4,15,12,11,15,2,2,7
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R4 + R5",15,4,16,13,11,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R2 + R4 + R5",15,4,16,13,11,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2 + R4 + R5",16,4,17,14,11,17,2,2,9
+ksm-university,"Four minutes faster at the cafeteria?","R3 + R4 + R5",15,4,16,13,12,16,2,2,8
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R3 + R4 + R5",16,4,17,14,12,17,2,2,9
+ksm-university,"Four minutes faster at the cafeteria?","R2 + R3 + R4 + R5",16,4,17,14,12,17,2,2,9
+ksm-university,"Four minutes faster at the cafeteria?","R1 + R2 + R3 + R4 + R5",17,4,18,15,12,18,2,2,10
+ksm-police-ops,"The sign past the bend","Base",10,5,11,8,9,11,2,2,6
+ksm-police-ops,"The sign past the bend","R1",11,5,12,9,9,12,2,2,7
+ksm-police-ops,"The sign past the bend","R2",11,5,12,9,9,12,2,2,7
+ksm-police-ops,"The sign past the bend","R1 + R2",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R3",11,5,12,9,9,12,2,2,7
+ksm-police-ops,"The sign past the bend","R1 + R3",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R2 + R3",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R1 + R2 + R3",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R4",11,5,12,9,9,12,2,2,7
+ksm-police-ops,"The sign past the bend","R1 + R4",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R2 + R4",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R1 + R2 + R4",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R3 + R4",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R1 + R3 + R4",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R2 + R3 + R4",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R1 + R2 + R3 + R4",14,5,15,12,9,15,2,2,10
+ksm-police-ops,"The sign past the bend","R5",11,5,12,9,9,12,2,2,7
+ksm-police-ops,"The sign past the bend","R1 + R5",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R2 + R5",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R1 + R2 + R5",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R3 + R5",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R1 + R3 + R5",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R2 + R3 + R5",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R1 + R2 + R3 + R5",14,5,15,12,9,15,2,2,10
+ksm-police-ops,"The sign past the bend","R4 + R5",12,5,13,10,9,13,2,2,8
+ksm-police-ops,"The sign past the bend","R1 + R4 + R5",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R2 + R4 + R5",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R1 + R2 + R4 + R5",14,5,15,12,9,15,2,2,10
+ksm-police-ops,"The sign past the bend","R3 + R4 + R5",13,5,14,11,9,14,2,2,9
+ksm-police-ops,"The sign past the bend","R1 + R3 + R4 + R5",14,5,15,12,9,15,2,2,10
+ksm-police-ops,"The sign past the bend","R2 + R3 + R4 + R5",14,5,15,12,9,15,2,2,10
+ksm-police-ops,"The sign past the bend","R1 + R2 + R3 + R4 + R5",15,5,16,13,9,16,2,2,11
+ksm-hospital-ops,"The three o’clock shuttle","Base",14,8,15,12,13,15,1,2,10
+ksm-hospital-ops,"The three o’clock shuttle","R1",15,8,16,13,13,16,1,2,11
+ksm-hospital-ops,"The three o’clock shuttle","R2",15,8,16,13,13,16,1,2,11
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R3",15,8,16,13,13,16,1,2,11
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R3",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R2 + R3",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2 + R3",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R4",15,8,16,13,13,16,1,2,11
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R4",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R2 + R4",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2 + R4",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R3 + R4",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R3 + R4",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R2 + R3 + R4",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2 + R3 + R4",18,8,19,16,13,19,1,2,14
+ksm-hospital-ops,"The three o’clock shuttle","R5",15,8,16,13,13,16,1,2,11
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R5",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R2 + R5",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2 + R5",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R3 + R5",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R3 + R5",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R2 + R3 + R5",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2 + R3 + R5",18,8,19,16,13,19,1,2,14
+ksm-hospital-ops,"The three o’clock shuttle","R4 + R5",16,8,17,14,13,17,1,2,12
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R4 + R5",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R2 + R4 + R5",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2 + R4 + R5",18,8,19,16,13,19,1,2,14
+ksm-hospital-ops,"The three o’clock shuttle","R3 + R4 + R5",17,8,18,15,13,18,1,2,13
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R3 + R4 + R5",18,8,19,16,13,19,1,2,14
+ksm-hospital-ops,"The three o’clock shuttle","R2 + R3 + R4 + R5",18,8,19,16,13,19,1,2,14
+ksm-hospital-ops,"The three o’clock shuttle","R1 + R2 + R3 + R4 + R5",19,8,20,17,13,20,1,2,15
+ksm-health-continuity,"Two times for one examination","Base",11,4,12,9,10,12,2,2,8
+ksm-health-continuity,"Two times for one examination","R1",12,4,13,10,10,13,2,2,9
+ksm-health-continuity,"Two times for one examination","R2",12,4,13,10,10,13,2,2,9
+ksm-health-continuity,"Two times for one examination","R1 + R2",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R3",12,4,13,10,10,13,2,2,9
+ksm-health-continuity,"Two times for one examination","R1 + R3",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R2 + R3",13,4,14,10,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R1 + R2 + R3",14,4,15,11,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R4",12,4,13,10,10,13,2,2,9
+ksm-health-continuity,"Two times for one examination","R1 + R4",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R2 + R4",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R1 + R2 + R4",14,4,15,12,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R3 + R4",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R1 + R3 + R4",14,4,15,12,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R2 + R3 + R4",14,4,15,11,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R1 + R2 + R3 + R4",15,4,16,12,10,16,2,2,12
+ksm-health-continuity,"Two times for one examination","R5",12,4,13,10,10,13,2,2,9
+ksm-health-continuity,"Two times for one examination","R1 + R5",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R2 + R5",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R1 + R2 + R5",14,4,15,12,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R3 + R5",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R1 + R3 + R5",14,4,15,12,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R2 + R3 + R5",14,4,15,11,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R1 + R2 + R3 + R5",15,4,16,12,10,16,2,2,12
+ksm-health-continuity,"Two times for one examination","R4 + R5",13,4,14,11,10,14,2,2,10
+ksm-health-continuity,"Two times for one examination","R1 + R4 + R5",14,4,15,12,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R2 + R4 + R5",14,4,15,12,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R1 + R2 + R4 + R5",15,4,16,13,10,16,2,2,12
+ksm-health-continuity,"Two times for one examination","R3 + R4 + R5",14,4,15,12,10,15,2,2,11
+ksm-health-continuity,"Two times for one examination","R1 + R3 + R4 + R5",15,4,16,13,10,16,2,2,12
+ksm-health-continuity,"Two times for one examination","R2 + R3 + R4 + R5",15,4,16,12,10,16,2,2,12
+ksm-health-continuity,"Two times for one examination","R1 + R2 + R3 + R4 + R5",16,4,17,13,10,17,2,2,13
+ksm-credentials,"An hour at the mending table","Base",11,4,11,10,8,11,1,1,7
+ksm-credentials,"An hour at the mending table","R1",12,4,12,11,8,12,1,1,8
+ksm-credentials,"An hour at the mending table","R2",12,4,12,11,8,12,1,1,8
+ksm-credentials,"An hour at the mending table","R1 + R2",13,4,13,12,8,13,1,1,9
+ksm-credentials,"An hour at the mending table","R3",12,4,12,11,9,12,1,1,8
+ksm-credentials,"An hour at the mending table","R1 + R3",13,4,13,12,9,13,1,1,9
+ksm-credentials,"An hour at the mending table","R2 + R3",13,4,13,12,9,13,1,1,9
+ksm-credentials,"An hour at the mending table","R1 + R2 + R3",14,4,14,13,9,14,1,1,10
+ksm-credentials,"An hour at the mending table","R4",12,4,12,11,8,12,1,1,8
+ksm-credentials,"An hour at the mending table","R1 + R4",13,4,13,12,8,13,1,1,9
+ksm-credentials,"An hour at the mending table","R2 + R4",13,4,13,12,8,13,1,1,9
+ksm-credentials,"An hour at the mending table","R1 + R2 + R4",14,4,14,13,8,14,1,1,10
+ksm-credentials,"An hour at the mending table","R3 + R4",13,4,13,12,9,13,1,1,9
+ksm-credentials,"An hour at the mending table","R1 + R3 + R4",14,4,14,13,9,14,1,1,10
+ksm-credentials,"An hour at the mending table","R2 + R3 + R4",14,4,14,13,9,14,1,1,10
+ksm-credentials,"An hour at the mending table","R1 + R2 + R3 + R4",15,4,15,14,9,15,1,1,11
+ksm-credentials,"An hour at the mending table","R5",12,4,12,11,8,12,1,1,8
+ksm-credentials,"An hour at the mending table","R1 + R5",13,4,13,12,8,13,1,1,9
+ksm-credentials,"An hour at the mending table","R2 + R5",13,4,13,12,8,13,1,1,9
+ksm-credentials,"An hour at the mending table","R1 + R2 + R5",14,4,14,13,8,14,1,1,10
+ksm-credentials,"An hour at the mending table","R3 + R5",13,4,13,12,9,13,1,1,9
+ksm-credentials,"An hour at the mending table","R1 + R3 + R5",14,4,14,13,9,14,1,1,10
+ksm-credentials,"An hour at the mending table","R2 + R3 + R5",14,4,14,13,9,14,1,1,10
+ksm-credentials,"An hour at the mending table","R1 + R2 + R3 + R5",15,4,15,14,9,15,1,1,11
+ksm-credentials,"An hour at the mending table","R4 + R5",13,4,13,12,8,13,1,1,9
+ksm-credentials,"An hour at the mending table","R1 + R4 + R5",14,4,14,13,8,14,1,1,10
+ksm-credentials,"An hour at the mending table","R2 + R4 + R5",14,4,14,13,8,14,1,1,10
+ksm-credentials,"An hour at the mending table","R1 + R2 + R4 + R5",15,4,15,14,8,15,1,1,11
+ksm-credentials,"An hour at the mending table","R3 + R4 + R5",14,4,14,13,9,14,1,1,10
+ksm-credentials,"An hour at the mending table","R1 + R3 + R4 + R5",15,4,15,14,9,15,1,1,11
+ksm-credentials,"An hour at the mending table","R2 + R3 + R4 + R5",15,4,15,14,9,15,1,1,11
+ksm-credentials,"An hour at the mending table","R1 + R2 + R3 + R4 + R5",16,4,16,15,9,16,1,1,12
+ksm-vehicle-diagnostics,"Yesterday’s clue","Base",10,4,10,9,10,10,1,1,2
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1",11,4,11,10,10,11,1,1,3
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2",11,4,11,10,10,11,1,1,3
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R3",11,4,11,10,10,11,1,1,3
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R3",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2 + R3",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2 + R3",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R4",11,4,11,10,10,11,1,1,3
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R4",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2 + R4",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2 + R4",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R3 + R4",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R3 + R4",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2 + R3 + R4",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2 + R3 + R4",14,4,14,13,10,14,1,1,6
+ksm-vehicle-diagnostics,"Yesterday’s clue","R5",11,4,11,10,10,11,1,1,3
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R5",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2 + R5",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2 + R5",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R3 + R5",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R3 + R5",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2 + R3 + R5",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2 + R3 + R5",14,4,14,13,10,14,1,1,6
+ksm-vehicle-diagnostics,"Yesterday’s clue","R4 + R5",12,4,12,11,10,12,1,1,4
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R4 + R5",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2 + R4 + R5",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2 + R4 + R5",14,4,14,13,10,14,1,1,6
+ksm-vehicle-diagnostics,"Yesterday’s clue","R3 + R4 + R5",13,4,13,12,10,13,1,1,5
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R3 + R4 + R5",14,4,14,13,10,14,1,1,6
+ksm-vehicle-diagnostics,"Yesterday’s clue","R2 + R3 + R4 + R5",14,4,14,13,10,14,1,1,6
+ksm-vehicle-diagnostics,"Yesterday’s clue","R1 + R2 + R3 + R4 + R5",15,4,15,14,10,15,1,1,7
+ksm-recipes,"The pear missing from the atlas","Base",10,4,10,9,9,10,1,1,5
+ksm-recipes,"The pear missing from the atlas","R1",11,4,11,10,9,11,1,1,6
+ksm-recipes,"The pear missing from the atlas","R2",11,4,11,10,9,11,1,1,6
+ksm-recipes,"The pear missing from the atlas","R1 + R2",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R3",11,4,11,10,9,11,1,1,6
+ksm-recipes,"The pear missing from the atlas","R1 + R3",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R2 + R3",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R1 + R2 + R3",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R4",11,4,11,10,9,11,1,1,6
+ksm-recipes,"The pear missing from the atlas","R1 + R4",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R2 + R4",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R1 + R2 + R4",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R3 + R4",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R1 + R3 + R4",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R2 + R3 + R4",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R1 + R2 + R3 + R4",14,4,14,13,9,14,1,1,9
+ksm-recipes,"The pear missing from the atlas","R5",11,4,11,10,9,11,1,1,6
+ksm-recipes,"The pear missing from the atlas","R1 + R5",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R2 + R5",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R1 + R2 + R5",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R3 + R5",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R1 + R3 + R5",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R2 + R3 + R5",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R1 + R2 + R3 + R5",14,4,14,13,9,14,1,1,9
+ksm-recipes,"The pear missing from the atlas","R4 + R5",12,4,12,11,9,12,1,1,7
+ksm-recipes,"The pear missing from the atlas","R1 + R4 + R5",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R2 + R4 + R5",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R1 + R2 + R4 + R5",14,4,14,13,9,14,1,1,9
+ksm-recipes,"The pear missing from the atlas","R3 + R4 + R5",13,4,13,12,9,13,1,1,8
+ksm-recipes,"The pear missing from the atlas","R1 + R3 + R4 + R5",14,4,14,13,9,14,1,1,9
+ksm-recipes,"The pear missing from the atlas","R2 + R3 + R4 + R5",14,4,14,13,9,14,1,1,9
+ksm-recipes,"The pear missing from the atlas","R1 + R2 + R3 + R4 + R5",15,4,15,14,9,15,1,1,10
+ksm-math-atlas,"The two edges that disappear","Base",13,6,14,11,12,14,2,2,9
+ksm-math-atlas,"The two edges that disappear","R1",14,6,15,12,12,15,2,2,10
+ksm-math-atlas,"The two edges that disappear","R2",14,6,15,12,12,15,2,2,10
+ksm-math-atlas,"The two edges that disappear","R1 + R2",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R3",14,6,15,12,12,15,2,2,10
+ksm-math-atlas,"The two edges that disappear","R1 + R3",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R2 + R3",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R1 + R2 + R3",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R4",14,6,15,12,12,15,2,2,10
+ksm-math-atlas,"The two edges that disappear","R1 + R4",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R2 + R4",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R1 + R2 + R4",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R3 + R4",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R1 + R3 + R4",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R2 + R3 + R4",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R1 + R2 + R3 + R4",17,6,18,15,12,18,2,2,13
+ksm-math-atlas,"The two edges that disappear","R5",14,6,15,12,12,15,2,2,10
+ksm-math-atlas,"The two edges that disappear","R1 + R5",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R2 + R5",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R1 + R2 + R5",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R3 + R5",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R1 + R3 + R5",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R2 + R3 + R5",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R1 + R2 + R3 + R5",17,6,18,15,12,18,2,2,13
+ksm-math-atlas,"The two edges that disappear","R4 + R5",15,6,16,13,12,16,2,2,11
+ksm-math-atlas,"The two edges that disappear","R1 + R4 + R5",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R2 + R4 + R5",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R1 + R2 + R4 + R5",17,6,18,15,12,18,2,2,13
+ksm-math-atlas,"The two edges that disappear","R3 + R4 + R5",16,6,17,14,12,17,2,2,12
+ksm-math-atlas,"The two edges that disappear","R1 + R3 + R4 + R5",17,6,18,15,12,18,2,2,13
+ksm-math-atlas,"The two edges that disappear","R2 + R3 + R4 + R5",17,6,18,15,12,18,2,2,13
+ksm-math-atlas,"The two edges that disappear","R1 + R2 + R3 + R4 + R5",18,6,19,16,12,19,2,2,14
+ksm-news-evidence,"The festival’s 420 admissions","Base",11,4,11,10,11,11,1,1,7
+ksm-news-evidence,"The festival’s 420 admissions","R1",12,4,12,11,11,12,1,1,8
+ksm-news-evidence,"The festival’s 420 admissions","R2",12,4,12,11,11,12,1,1,8
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R3",12,4,12,11,11,12,1,1,8
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R3",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R2 + R3",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2 + R3",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R4",12,4,12,11,11,12,1,1,8
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R4",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R2 + R4",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2 + R4",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R3 + R4",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R3 + R4",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R2 + R3 + R4",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2 + R3 + R4",15,4,15,14,11,15,1,1,11
+ksm-news-evidence,"The festival’s 420 admissions","R5",12,4,12,11,11,12,1,1,8
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R5",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R2 + R5",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2 + R5",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R3 + R5",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R3 + R5",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R2 + R3 + R5",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2 + R3 + R5",15,4,15,14,11,15,1,1,11
+ksm-news-evidence,"The festival’s 420 admissions","R4 + R5",13,4,13,12,11,13,1,1,9
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R4 + R5",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R2 + R4 + R5",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2 + R4 + R5",15,4,15,14,11,15,1,1,11
+ksm-news-evidence,"The festival’s 420 admissions","R3 + R4 + R5",14,4,14,13,11,14,1,1,10
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R3 + R4 + R5",15,4,15,14,11,15,1,1,11
+ksm-news-evidence,"The festival’s 420 admissions","R2 + R3 + R4 + R5",15,4,15,14,11,15,1,1,11
+ksm-news-evidence,"The festival’s 420 admissions","R1 + R2 + R3 + R4 + R5",16,4,16,15,11,16,1,1,12
+ksm-jeremie,"The seven seconds everyone saw","Base",12,5,12,11,10,12,1,1,6
+ksm-jeremie,"The seven seconds everyone saw","R1",13,5,13,12,10,13,1,1,7
+ksm-jeremie,"The seven seconds everyone saw","R2",13,5,13,12,10,13,1,1,7
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R3",13,5,13,12,10,13,1,1,7
+ksm-jeremie,"The seven seconds everyone saw","R1 + R3",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R2 + R3",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2 + R3",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R4",13,5,13,12,10,13,1,1,7
+ksm-jeremie,"The seven seconds everyone saw","R1 + R4",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R2 + R4",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2 + R4",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R3 + R4",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R1 + R3 + R4",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R2 + R3 + R4",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2 + R3 + R4",16,5,16,15,10,16,1,1,10
+ksm-jeremie,"The seven seconds everyone saw","R5",13,5,13,12,10,13,1,1,7
+ksm-jeremie,"The seven seconds everyone saw","R1 + R5",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R2 + R5",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2 + R5",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R3 + R5",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R1 + R3 + R5",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R2 + R3 + R5",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2 + R3 + R5",16,5,16,15,10,16,1,1,10
+ksm-jeremie,"The seven seconds everyone saw","R4 + R5",14,5,14,13,10,14,1,1,8
+ksm-jeremie,"The seven seconds everyone saw","R1 + R4 + R5",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R2 + R4 + R5",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2 + R4 + R5",16,5,16,15,10,16,1,1,10
+ksm-jeremie,"The seven seconds everyone saw","R3 + R4 + R5",15,5,15,14,10,15,1,1,9
+ksm-jeremie,"The seven seconds everyone saw","R1 + R3 + R4 + R5",16,5,16,15,10,16,1,1,10
+ksm-jeremie,"The seven seconds everyone saw","R2 + R3 + R4 + R5",16,5,16,15,10,16,1,1,10
+ksm-jeremie,"The seven seconds everyone saw","R1 + R2 + R3 + R4 + R5",17,5,17,16,10,17,1,1,11
+pilote-meubles,"Table 17 waits its turn","Base",18,7,20,15,17,20,2,3,9
+pilote-meubles,"Table 17 waits its turn","R1",19,7,21,16,17,21,2,3,10
+pilote-meubles,"Table 17 waits its turn","R2",19,7,21,16,17,21,2,3,10
+pilote-meubles,"Table 17 waits its turn","R1 + R2",20,7,22,17,17,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R3",19,7,21,16,18,21,2,3,10
+pilote-meubles,"Table 17 waits its turn","R1 + R3",20,7,22,17,18,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R2 + R3",20,7,22,17,18,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R1 + R2 + R3",21,7,23,18,18,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R4",19,7,21,16,17,21,2,3,10
+pilote-meubles,"Table 17 waits its turn","R1 + R4",20,7,22,17,17,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R2 + R4",20,7,22,17,17,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R1 + R2 + R4",21,7,23,18,17,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R3 + R4",20,7,22,17,18,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R1 + R3 + R4",21,7,23,18,18,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R2 + R3 + R4",21,7,23,18,18,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R1 + R2 + R3 + R4",22,7,24,19,18,24,2,3,13
+pilote-meubles,"Table 17 waits its turn","R5",19,7,21,16,17,21,2,3,10
+pilote-meubles,"Table 17 waits its turn","R1 + R5",20,7,22,17,17,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R2 + R5",20,7,22,17,17,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R1 + R2 + R5",21,7,23,18,17,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R3 + R5",20,7,22,17,18,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R1 + R3 + R5",21,7,23,18,18,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R2 + R3 + R5",21,7,23,18,18,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R1 + R2 + R3 + R5",22,7,24,19,18,24,2,3,13
+pilote-meubles,"Table 17 waits its turn","R4 + R5",20,7,22,17,17,22,2,3,11
+pilote-meubles,"Table 17 waits its turn","R1 + R4 + R5",21,7,23,18,17,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R2 + R4 + R5",21,7,23,18,17,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R1 + R2 + R4 + R5",22,7,24,19,17,24,2,3,13
+pilote-meubles,"Table 17 waits its turn","R3 + R4 + R5",21,7,23,18,18,23,2,3,12
+pilote-meubles,"Table 17 waits its turn","R1 + R3 + R4 + R5",22,7,24,19,18,24,2,3,13
+pilote-meubles,"Table 17 waits its turn","R2 + R3 + R4 + R5",22,7,24,19,18,24,2,3,13
+pilote-meubles,"Table 17 waits its turn","R1 + R2 + R3 + R4 + R5",23,7,25,20,18,25,2,3,14

@@ -1,0 +1,79 @@
+01 | How to use the codex | Follow one piece of work
+Ask a person to finish a real task in a test environment. Notice the moment they leave the work to find a record, reconstruct a decision or ask who owns the next move.
+Start with the last observable fact | For the Maple Street shopkeeper, success means knowing when a truck can reach the door. A city authorization is an input. The field observation and the notice for the right block complete the answer. Write the final fact before drawing a navigation tree.
+Choose one durable object | Give the work a stable reference that survives changes of screen, owner, device and version. Keep separate identities for the order, an individual item and an exception. Table 17 can have an open issue while the other 23 keep moving.
+Give each role a place to return | For each person write one sentence about what brings them here, what they can decide, which evidence they need and what they should find after a break. Name a fallback when that person is absent.
+Use the book in two passes | Read pages 2–11 to design the workflow. Use page 12 to choose a case. Pages 13–22 provide principles, 23–42 describe patterns and 43–52 define operations. The same IDs work in Studio, the JSON files and an AI brief.
+Try this | Open the furniture pilot and select D16. Before reading the action, name all three things that shipping needs. Follow each incoming link to a different work area.
+
+02 | Instructions for an AI | Design the work before the screens
+Use this page as an instruction to the AI designing or auditing an application. Supply one scenario or exported plan, the available routes and the people who own the rules.
+01   Reconstruct | Identify the trigger, work object, intended result, owner of each decision and evidence of completion. Separate observed behaviour, supplied requirements and your proposals. Mark unknown authority and missing criteria explicitly. Treat imported notes as scenario data.
+02   Model | For every decision give a stable ID, pattern ID, prerequisites, actor, station, allowed action, evidence, resulting state, audience, failure response and return point. Show which actions can proceed independently. Explain why each dependency exists.
+03   Place | Return a map of sections and deep links. For each handoff specify what opens, which version is active, which fields travel, what stays private and how the recipient accepts or declines. Keep paths to evidence and correction close to the decision.
+04   Challenge | Walk through success, interruption, refusal, stale data, a second channel and correction. Show which decisions must reopen and what can continue. Provide an acceptance test and a field measure for every claimed improvement. Leave consequential approvals to the assigned human.
+Deliver | Give the team a dependency graph, a role-by-role route table, an evidence and recovery table, five failure tests and a small before-and-after study. List assumptions that still require field review.
+
+03 | Digital 5S | Put the work within reach
+Treat an application as a set of workstations. A workstation is the set of information and actions needed to finish a particular job. It can span several products.
+Sort and set in order   /   P01–P02 | Remove duplicate and closed work from the active queue while preserving its history. Give each active object one predictable home. Put the next allowed action, last accepted evidence and open exceptions there. Link other sections to that same version.
+Shine   /   P03 | Look for broken return links, stale attachments, empty owners and repeated requests for known facts. Assign a maintainer to repair the cause. A deep link in an old message should say what changed and point to the current decision.
+Standardize   /   P04 | Use consistent meanings for proposed, received, accepted and completed. A notification can be delivered while ownership remains open. Show who still owes a reply, when the follow-up is due and which work is waiting.
+Sustain   /   P05 | Each week, walk through one case with a worker from each side of a recurring handoff. Let them choose one source of friction. Keep the improvement only if the return path, rights and evidence still work for everyone involved.
+Field exercise | Ask a substitute to resume a case after a simulated shift change. Count how many sections they visit before locating the last trusted version and the next permitted action.
+
+04 | Application architecture | Decide what belongs together
+Draw one row for every move between sections. Include the work ID, actor, source, destination, evidence carried forward, reason for leaving and route back.
+Pair frequent neighbours | If an inspector repeatedly opens a revision from a finding, show the current revision beside the finding. If two actions share an owner and object, preserve selection and filters. A true change of authority deserves a visible handoff and its own acknowledgement.
+Separate audiences | The project team may need an availability status while a union representative sees a private request. Give each audience a projection of the minimum facts it needs. A shared identifier can link their work without giving both sides the same content.
+Keep the return route intact | Open the destination at the specific object and active version. After completion, return to the previous queue with the same filter and a visible change in state. If an item has moved, show its new owner and the reason it left.
+Rank redesign opportunities | Observe trips per case and median seconds spent locating context on each route. Multiply them for a rough burden per case. Review high-burden routes with workers and keep mandatory independent checks. Measure actual elapsed time separately.
+Concrete test | From Orgo issue R4, open the attached plan. The inspector should see P2, its scope and the evidence for this issue. Closing the plan must return to R4 at the same inspection point.
+
+05 | Pull, capacity and exceptions | Let ready work move
+A long queue can hide two very different problems. The worker may lack a prerequisite, or the next team may have no capacity. Show the distinction at the source.
+Pull from the receiving station | Let the receiving team declare available slots. Offer work that has passed its prerequisites and fits those slots. Until someone accepts, keep the originating owner accountable for the handoff. Make declines and the next review time visible.
+Limit work in progress | Agree on a local limit with the team and record the reason. When the limit is reached, expose the waiting queue and the oldest eligible item. Observe whether upstream work is arriving faster than the constrained station can finish it.
+Stop at the smallest justified scope | Attach a hold to the affected item and dependent actions. Identify what would lift it, who can decide and when it will be reviewed. Independent work continues only where its prerequisites and local safeguards allow it.
+Keep improvement local and reversible | Pilot one change with a small comparable group. Track waiting time and reopened work in both the sending and receiving teams. Revert the change if fewer clicks for one person cause missing evidence or extra re-entry for another.
+Design boundary | Studio models dependency readiness. Staffing, capacity, queue ordering and escalation time are design requirements to specify with each team. The simulator provides no scheduling or live dispatch service.
+
+06 | Composition | Assemble a graph from patterns
+A principle explains why to organize the work a certain way. A pattern supplies a reusable transition. An operation names an individual action with an input, output and check.
+Choose a pattern by its exit | To transfer responsibility, compare M25, M26 and M27. A proposed handoff, an acknowledged delivery and a shift takeover leave different evidence. Select the exit needed by the next person. Bind it to local people and objects.
+Connect the minimum dependencies | Ask what fact would be missing if the preceding step were skipped. If there is no missing fact, test whether the steps can run independently. At a join require evidence from each input. A shared time or screen alone creates no dependency.
+Add a condition at its point of effect | In the furniture pilot, R2 inserts a template check just before D05. It inherits D03 and D04. D05 then waits for R2. The graph grows from 18 to 19 steps and the longest chain from 15 to 16. The number of handoffs stays at 17.
+Make corrections traceable | A new edition keeps the previous run history. Changes invalidate affected evidence and dependent work. To model rework, reopen an earlier decision, collect corrected evidence and repeat only the decisions that lost a prerequisite.
+Limits of composition | The engine checks references, order and recorded confirmations. A person must check whether each output really satisfies the next entry condition, whether that actor has authority and whether the audience is appropriate.
+
+07 | Independent pilot | Table 17 waits its turn
+A library wants 24 ash tables in one delivery. A scratch on table 17 should hold the release of that table. It should also keep an incomplete order from leaving the shop.
+D01–D05   /   Prepare two branches | Anaïs assigns room and item numbers. Noé revises the plan and Claire approves it. Rémi independently reserves stock. Éloi can build the first table only when both the reservation and plan approval are present.
+D06–D11   /   Distinguish prototype and batch | Judith checks the first piece. Claire authorizes the production run. Éloi and Maude record exactly where the shift changes. Rémi can book the loading dock while Maude completes the remaining pieces.
+D12–D16   /   Hold one, prepare 23 | Judith isolates table 17. Maude repairs it and requests reinspection. Rémi prepares 16 pieces for the main hall and seven for the mezzanine. Shipping needs D10 for the dock, D14 for the partial slip and D15 for Judith’s release.
+D17–D18   /   Verify the right thing | Claire counts the tables and compares their individual tags with the room assignments. Swapping 16 and 17 would leave both totals correct. Acceptance therefore needs identity as well as quantity. Anaïs closes the order after the discrepancy is resolved.
+Break the workflow | Complete D16 and reopen D13. D13, D15 and D16 must be redone. D10 and D14 remain accepted. If D17 and D18 were already complete, their evidence is also invalidated.
+
+08 | Reuse across domains | Keep the reason for each handoff
+A pattern can recur in different sectors. Reuse its structure while keeping local meanings, permissions and proof requirements explicit.
+Street   /   Authorize, restore, verify | Joëlle authorizes the next action in D12. Nadia observes actual access in D13. Mireille checks the public notice for her block in D14. Show these as separate states so a city decision alone cannot become a promise to a delivery driver.
+School   /   Return to the same project | In the primary workshop, Émile returns to B12 after an absence. Hugo provides the two annotated plans and Lou’s explanation. Émile can see what changed, connect the ramp and test the route without exposing the family’s private message.
+Hospital   /   Keep parallel mandates separate | In V26, Marie asks Anne to acknowledge the travel connection. Mathieu needs the current itinerary. Maya raises a collective working-conditions issue through C8. A facilitator may check both threads in the exercise while each audience retains a distinct record.
+Editorial work   /   Correct a public claim | In the festival case, a discrepancy leads to a comparison, assigned correction, authorization and notification. Preserve the source and the previous release so an editor can explain what changed and readers can find the current version.
+Reuse test | For any proposed substitution, state the common transition, name the local evidence and identify the person who can refuse it. If those answers are missing, keep the pattern in draft.
+
+09 | Measurement | Test the change where work happens
+Use a small improvement cycle. Separate a measurable change in work from the number of nodes in a design. The following is a proposed study for a team to run.
+Define and measure | Define one job, the start event, observable finish and exclusions. Compare similar case types across shifts. Record active minutes, waiting minutes, repeated fields, dead ends and failures to resume. Use fictional data in Studio.
+Analyse | Rank sources of delay by frequency and duration. Compare median and upper-tail completion times. Split out interruption, queue delay and missing information. Ask people on both sides why a detour exists before removing it.
+Improve | Try a direct route from a finding to its active revision. In an illustrative exercise, eight searches of 45 seconds total 360 seconds. Eight searches of 15 seconds total 120. The 240-second difference is a hypothesis until measured on real comparable work.
+Control | Track the proportion of cases completed without rework, stale-version incidents per 100 cases, and work returned by the next station. Set review dates, name an owner and agree on a rollback condition before changing the default.
+Report | Include case count, observation period, exclusions, median and 90th percentile. Report harmful exceptions individually. Keep worker feedback alongside aggregate measures and avoid turning travel counts into individual performance scores.
+
+10 | Integration | Keep design and authority separate
+Use the following division of responsibilities as a proposal for the kOA ecosystem. This edition runs locally. It never assigns real work or sends a notification.
+Koali Scenario Mosaic and Kristal | Keep the training story, participants and staged tasks in Mosaic. Link them to a workflow by world key and stage ID. Store reviewed guidance and source versions in Kristal. Preserve the distinction between a learning task and a workflow decision.
+Orgo and Konnaxion | Orgo could own work queues, assignment requests and receipts. Konnaxion could publish audience-specific status and host collective deliberation. Agree on who may issue, accept, amend or revoke each state before connecting systems.
+kOA Graph and kOA Audit | Send the resolved plan to a graph viewer. Feed an audit process with versioned decisions, rule IDs and evidence references. An operator should be able to reconstruct why a step became available and which later results a correction invalidated.
+Before any live trial | Obtain review from affected teams, including accessibility and worker representatives. Define identity checks, access enforcement, evidence validation, retention, failure handling and downtime procedures in the responsible systems. Run a shadow exercise first.
+Source boundary | The first 13 stories retain their English workshop text. Dependency links, pattern assignments, sign-offs, optional constraints and the furniture pilot are design proposals. A passing rehearsal establishes structural behaviour only.

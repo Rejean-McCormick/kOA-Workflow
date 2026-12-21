@@ -1,0 +1,119 @@
+{
+  "format": "koa.workflow/1.0",
+  "id": "pilote-meubles",
+  "editions": [
+    {
+      "spec": {
+        "rules": [],
+        "inserts": [],
+        "custom": null
+      },
+      "events": [
+        {
+          "type": "accept",
+          "id": "D01",
+          "actor": "Anaïs",
+          "note": "Sample · B24 purchase order and 24 numbers assigned by room",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D02",
+          "actor": "Noé",
+          "note": "Sample · Plan B linked to A with a chair marking the reader’s position",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D03",
+          "actor": "Rémi",
+          "note": "Sample · 24 tops reserved from F8, including table 01",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D04",
+          "actor": "Claire",
+          "note": "Sample · Claire’s approval of B for both rooms",
+          "confirmed": true
+        },
+        {
+          "type": "accept",
+          "id": "D05",
+          "actor": "Éloi",
+          "note": "Sample · Photo of table 01 linked to plan B and lot F8",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D06",
+          "actor": "Judith",
+          "note": "Sample · Judith’s checks of the opening and finish on 01",
+          "confirmed": true
+        },
+        {
+          "type": "accept",
+          "id": "D07",
+          "actor": "Claire",
+          "note": "Sample · Claire’s acceptance of 01 and authorization for 02–24",
+          "confirmed": true
+        },
+        {
+          "type": "accept",
+          "id": "D08",
+          "actor": "Éloi",
+          "note": "Sample · Éloi’s record through 12 and handoff offer to Maude",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D09",
+          "actor": "Maude",
+          "note": "Sample · Maude’s acknowledgement for 13–24 under B",
+          "confirmed": true
+        },
+        {
+          "type": "accept",
+          "id": "D10",
+          "actor": "Rémi",
+          "note": "Sample · Dock confirmed for day 10 from 8 to 9 am",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D11",
+          "actor": "Maude",
+          "note": "Sample · Tags 13–24 linked to their assigned rooms",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D12",
+          "actor": "Judith",
+          "note": "Sample · Photo of table 17 on hold and list of 23 cleared tables",
+          "confirmed": true
+        },
+        {
+          "type": "accept",
+          "id": "D13",
+          "actor": "Maude",
+          "note": "Sample · Two views of table 17 and a reinspection request",
+          "confirmed": false
+        },
+        {
+          "type": "accept",
+          "id": "D14",
+          "actor": "Rémi",
+          "note": "Sample · Draft slip for 16 and 7 packages excluding 17",
+          "confirmed": false
+        },
+        {
+          "type": "block",
+          "id": "D15",
+          "actor": "Judith",
+          "note": "The truck is here. Table 17 still needs a signed reinspection."
+        }
+      ]
+    }
+  ]
+}

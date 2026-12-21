@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+coverage/
+build/
+scratch/
+*.log
+*.bundle
+*.zip
+*.local.json
+/kOA-*-session.json
+/kOA-*-plan.json

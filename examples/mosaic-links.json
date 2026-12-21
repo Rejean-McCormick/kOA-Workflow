@@ -1,0 +1,1710 @@
+{
+  "format": "koa.mosaic-links/1.0",
+  "source": "Rejean-McCormick/Koali-Scenario-Mosaic@cedb255aa7d4f0361ccfd788705bf400f0b3c2cb",
+  "relation": "Shared stage only. No one-to-one task match is assumed.",
+  "worlds": [
+    {
+      "world_key": "ksm-roadworks",
+      "href": "kOA-Workflow-Studio.html#ksm-roadworks",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-roadworks/T0",
+          "tasks": [
+            "ksm-roadworks-t0-task-01",
+            "ksm-roadworks-t0-task-02",
+            "ksm-roadworks-t0-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Mireille",
+              "pattern": "M01",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Joëlle",
+              "pattern": "M25",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-roadworks/T1",
+          "tasks": [
+            "ksm-roadworks-t1-task-01",
+            "ksm-roadworks-t1-task-02",
+            "ksm-roadworks-t1-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Martin",
+              "pattern": "M13",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Nadia",
+              "pattern": "M17",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-roadworks/T2",
+          "tasks": [
+            "ksm-roadworks-t2-task-01",
+            "ksm-roadworks-t2-task-02",
+            "ksm-roadworks-t2-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Martin",
+              "pattern": "M40",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Inès",
+              "pattern": "M16",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D06"
+            },
+            {
+              "id": "D07",
+              "owner": "Nadia",
+              "pattern": "M31",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D07"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-roadworks/T3",
+          "tasks": [
+            "ksm-roadworks-t3-task-01",
+            "ksm-roadworks-t3-task-02",
+            "ksm-roadworks-t3-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D08",
+              "owner": "Sonia",
+              "pattern": "M27",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D08"
+            },
+            {
+              "id": "D09",
+              "owner": "Joëlle",
+              "pattern": "M47",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D09"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-roadworks/T4",
+          "tasks": [
+            "ksm-roadworks-t4-task-01",
+            "ksm-roadworks-t4-task-02",
+            "ksm-roadworks-t4-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D10",
+              "owner": "Luc",
+              "pattern": "M32",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D10"
+            },
+            {
+              "id": "D11",
+              "owner": "Luc",
+              "pattern": "M36",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D11"
+            },
+            {
+              "id": "D12",
+              "owner": "Joëlle",
+              "pattern": "M35",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D12"
+            }
+          ]
+        },
+        {
+          "key": "T5",
+          "href": "kOA-Workflow-Studio.html#ksm-roadworks/T5",
+          "tasks": [
+            "ksm-roadworks-t5-task-01",
+            "ksm-roadworks-t5-task-02",
+            "ksm-roadworks-t5-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D13",
+              "owner": "Nadia",
+              "pattern": "M50",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D13"
+            },
+            {
+              "id": "D14",
+              "owner": "Mireille",
+              "pattern": "M54",
+              "href": "kOA-Workflow-Studio.html#ksm-roadworks/D14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-ekole",
+      "href": "kOA-Workflow-Studio.html#ksm-ekole",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole/T0",
+          "tasks": [
+            "ksm-ekole-t0-task-01",
+            "ksm-ekole-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Julie",
+              "pattern": "M15",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Hugo",
+              "pattern": "M13",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole/T1",
+          "tasks": [
+            "ksm-ekole-t1-task-01",
+            "ksm-ekole-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Émile",
+              "pattern": "M18",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Amira",
+              "pattern": "M11",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D04"
+            },
+            {
+              "id": "D05",
+              "owner": "Lou",
+              "pattern": "M22",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D05"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole/T2",
+          "tasks": [
+            "ksm-ekole-t2-task-01",
+            "ksm-ekole-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D06",
+              "owner": "Sophie",
+              "pattern": "M26",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D06"
+            },
+            {
+              "id": "D07",
+              "owner": "Julie",
+              "pattern": "M39",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Lou",
+              "pattern": "M40",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D08"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole/T3",
+          "tasks": [
+            "ksm-ekole-t3-task-01",
+            "ksm-ekole-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Hugo",
+              "pattern": "M24",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Émile",
+              "pattern": "M42",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D10"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole/T4",
+          "tasks": [
+            "ksm-ekole-t4-task-01",
+            "ksm-ekole-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D11",
+              "owner": "Lou",
+              "pattern": "M56",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D11"
+            },
+            {
+              "id": "D12",
+              "owner": "Julie",
+              "pattern": "M57",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole/D12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-ekole-secondary",
+      "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/T0",
+          "tasks": [
+            "ksm-ekole-secondary-t0-task-01",
+            "ksm-ekole-secondary-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Rosalie",
+              "pattern": "M12",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Nathan",
+              "pattern": "M09",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/T1",
+          "tasks": [
+            "ksm-ekole-secondary-t1-task-01",
+            "ksm-ekole-secondary-t1-task-02",
+            "ksm-ekole-secondary-t1-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Elias",
+              "pattern": "M13",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "André",
+              "pattern": "M17",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/T2",
+          "tasks": [
+            "ksm-ekole-secondary-t2-task-01",
+            "ksm-ekole-secondary-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Laurence",
+              "pattern": "M39",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Elias",
+              "pattern": "M14",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/T3",
+          "tasks": [
+            "ksm-ekole-secondary-t3-task-01",
+            "ksm-ekole-secondary-t3-task-02",
+            "ksm-ekole-secondary-t3-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Nathan",
+              "pattern": "M41",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Rosalie",
+              "pattern": "M18",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/T4",
+          "tasks": [
+            "ksm-ekole-secondary-t4-task-01",
+            "ksm-ekole-secondary-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Elias",
+              "pattern": "M31",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Laurence",
+              "pattern": "M12",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D10"
+            }
+          ]
+        },
+        {
+          "key": "T5",
+          "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/T5",
+          "tasks": [
+            "ksm-ekole-secondary-t5-task-01",
+            "ksm-ekole-secondary-t5-task-02",
+            "ksm-ekole-secondary-t5-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D11",
+              "owner": "André",
+              "pattern": "M35",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D11"
+            },
+            {
+              "id": "D12",
+              "owner": "Elias",
+              "pattern": "M57",
+              "href": "kOA-Workflow-Studio.html#ksm-ekole-secondary/D12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-university",
+      "href": "kOA-Workflow-Studio.html#ksm-university",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-university/T0",
+          "tasks": [
+            "ksm-university-t0-task-01",
+            "ksm-university-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Olivier",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Lina",
+              "pattern": "M10",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-university/T1",
+          "tasks": [
+            "ksm-university-t1-task-01",
+            "ksm-university-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Lina",
+              "pattern": "M18",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Jo",
+              "pattern": "M33",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-university/T2",
+          "tasks": [
+            "ksm-university-t2-task-01",
+            "ksm-university-t2-task-02",
+            "ksm-university-t2-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Jo",
+              "pattern": "M11",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Lina",
+              "pattern": "M26",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D06"
+            },
+            {
+              "id": "D07",
+              "owner": "Olivier",
+              "pattern": "M08",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D07"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-university/T3",
+          "tasks": [
+            "ksm-university-t3-task-01",
+            "ksm-university-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D08",
+              "owner": "Lina",
+              "pattern": "M39",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D08"
+            },
+            {
+              "id": "D09",
+              "owner": "Lina",
+              "pattern": "M46",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D09"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-university/T4",
+          "tasks": [
+            "ksm-university-t4-task-01",
+            "ksm-university-t4-task-02",
+            "ksm-university-t4-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D10",
+              "owner": "Fatima",
+              "pattern": "M43",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D10"
+            },
+            {
+              "id": "D11",
+              "owner": "Fatima",
+              "pattern": "M57",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D11"
+            },
+            {
+              "id": "D12",
+              "owner": "Jo",
+              "pattern": "M30",
+              "href": "kOA-Workflow-Studio.html#ksm-university/D12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-police-ops",
+      "href": "kOA-Workflow-Studio.html#ksm-police-ops",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-police-ops/T0",
+          "tasks": [
+            "ksm-police-ops-t0-task-01",
+            "ksm-police-ops-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Lina",
+              "pattern": "M01",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Alex",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-police-ops/T1",
+          "tasks": [
+            "ksm-police-ops-t1-task-01",
+            "ksm-police-ops-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Alex",
+              "pattern": "M09",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Éric",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-police-ops/T2",
+          "tasks": [
+            "ksm-police-ops-t2-task-01",
+            "ksm-police-ops-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Alex",
+              "pattern": "M02",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Inès",
+              "pattern": "M03",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-police-ops/T3",
+          "tasks": [
+            "ksm-police-ops-t3-task-01",
+            "ksm-police-ops-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Alex",
+              "pattern": "M24",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Sophie",
+              "pattern": "M53",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-police-ops/T4",
+          "tasks": [
+            "ksm-police-ops-t4-task-01",
+            "ksm-police-ops-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Alex",
+              "pattern": "M42",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Lina",
+              "pattern": "M46",
+              "href": "kOA-Workflow-Studio.html#ksm-police-ops/D10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-hospital-ops",
+      "href": "kOA-Workflow-Studio.html#ksm-hospital-ops",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/T0",
+          "tasks": [
+            "ksm-hospital-ops-t0-task-01",
+            "ksm-hospital-ops-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Mathieu",
+              "pattern": "M01",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Anne",
+              "pattern": "M12",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/T1",
+          "tasks": [
+            "ksm-hospital-ops-t1-task-01",
+            "ksm-hospital-ops-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Paul",
+              "pattern": "M23",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Élise",
+              "pattern": "M37",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/T2",
+          "tasks": [
+            "ksm-hospital-ops-t2-task-01",
+            "ksm-hospital-ops-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Jo",
+              "pattern": "M31",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Marie",
+              "pattern": "M28",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/T3",
+          "tasks": [
+            "ksm-hospital-ops-t3-task-01",
+            "ksm-hospital-ops-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Marie",
+              "pattern": "M29",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Marie",
+              "pattern": "M25",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/T4",
+          "tasks": [
+            "ksm-hospital-ops-t4-task-01",
+            "ksm-hospital-ops-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Anne",
+              "pattern": "M10",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Élise",
+              "pattern": "M37",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D10"
+            },
+            {
+              "id": "D11",
+              "owner": "Maya",
+              "pattern": "M44",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D11"
+            }
+          ]
+        },
+        {
+          "key": "T5",
+          "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/T5",
+          "tasks": [
+            "ksm-hospital-ops-t5-task-01",
+            "ksm-hospital-ops-t5-task-02",
+            "ksm-hospital-ops-t5-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D12",
+              "owner": "Hugo",
+              "pattern": "M33",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D12"
+            },
+            {
+              "id": "D13",
+              "owner": "Jo",
+              "pattern": "M17",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D13"
+            },
+            {
+              "id": "D14",
+              "owner": "Mathieu",
+              "pattern": "M59",
+              "href": "kOA-Workflow-Studio.html#ksm-hospital-ops/D14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-health-continuity",
+      "href": "kOA-Workflow-Studio.html#ksm-health-continuity",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-health-continuity/T0",
+          "tasks": [
+            "ksm-health-continuity-t0-task-01",
+            "ksm-health-continuity-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Louis",
+              "pattern": "M04",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "David",
+              "pattern": "M28",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-health-continuity/T1",
+          "tasks": [
+            "ksm-health-continuity-t1-task-01",
+            "ksm-health-continuity-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Camille",
+              "pattern": "M17",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Sarah",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-health-continuity/T2",
+          "tasks": [
+            "ksm-health-continuity-t2-task-01",
+            "ksm-health-continuity-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Camille",
+              "pattern": "M40",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Louis",
+              "pattern": "M25",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-health-continuity/T3",
+          "tasks": [
+            "ksm-health-continuity-t3-task-01",
+            "ksm-health-continuity-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Sarah",
+              "pattern": "M39",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "David",
+              "pattern": "M43",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-health-continuity/T4",
+          "tasks": [
+            "ksm-health-continuity-t4-task-01",
+            "ksm-health-continuity-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Sarah",
+              "pattern": "M14",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Louis",
+              "pattern": "M45",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D10"
+            },
+            {
+              "id": "D11",
+              "owner": "Camille",
+              "pattern": "M26",
+              "href": "kOA-Workflow-Studio.html#ksm-health-continuity/D11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-credentials",
+      "href": "kOA-Workflow-Studio.html#ksm-credentials",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-credentials/T0",
+          "tasks": [
+            "ksm-credentials-t0-task-01",
+            "ksm-credentials-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Camille",
+              "pattern": "M09",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Camille",
+              "pattern": "M14",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-credentials/T1",
+          "tasks": [
+            "ksm-credentials-t1-task-01",
+            "ksm-credentials-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Nadia",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Camille",
+              "pattern": "M07",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-credentials/T2",
+          "tasks": [
+            "ksm-credentials-t2-task-01",
+            "ksm-credentials-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Luc",
+              "pattern": "M12",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Camille",
+              "pattern": "M49",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-credentials/T3",
+          "tasks": [
+            "ksm-credentials-t3-task-01",
+            "ksm-credentials-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Luc",
+              "pattern": "M18",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Camille",
+              "pattern": "M11",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-credentials/T4",
+          "tasks": [
+            "ksm-credentials-t4-task-01",
+            "ksm-credentials-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Camille",
+              "pattern": "M47",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Éloi",
+              "pattern": "M27",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D10"
+            },
+            {
+              "id": "D11",
+              "owner": "Luc",
+              "pattern": "M23",
+              "href": "kOA-Workflow-Studio.html#ksm-credentials/D11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-vehicle-diagnostics",
+      "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/T0",
+          "tasks": [
+            "ksm-vehicle-diagnostics-t0-task-01",
+            "ksm-vehicle-diagnostics-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Patrick",
+              "pattern": "M03",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Éric",
+              "pattern": "M13",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/T1",
+          "tasks": [
+            "ksm-vehicle-diagnostics-t1-task-01",
+            "ksm-vehicle-diagnostics-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Sonia",
+              "pattern": "M41",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Éric",
+              "pattern": "M06",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/T2",
+          "tasks": [
+            "ksm-vehicle-diagnostics-t2-task-01",
+            "ksm-vehicle-diagnostics-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Sonia",
+              "pattern": "M23",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Éric",
+              "pattern": "M43",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/T3",
+          "tasks": [
+            "ksm-vehicle-diagnostics-t3-task-01",
+            "ksm-vehicle-diagnostics-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Kim",
+              "pattern": "M33",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Éric",
+              "pattern": "M52",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/T4",
+          "tasks": [
+            "ksm-vehicle-diagnostics-t4-task-01",
+            "ksm-vehicle-diagnostics-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Sonia",
+              "pattern": "M20",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Kim",
+              "pattern": "M60",
+              "href": "kOA-Workflow-Studio.html#ksm-vehicle-diagnostics/D10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-recipes",
+      "href": "kOA-Workflow-Studio.html#ksm-recipes",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-recipes/T0",
+          "tasks": [
+            "ksm-recipes-t0-task-01",
+            "ksm-recipes-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Louise",
+              "pattern": "M16",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Marc",
+              "pattern": "M13",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-recipes/T1",
+          "tasks": [
+            "ksm-recipes-t1-task-01",
+            "ksm-recipes-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Louise",
+              "pattern": "M24",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Camille",
+              "pattern": "M15",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-recipes/T2",
+          "tasks": [
+            "ksm-recipes-t2-task-01",
+            "ksm-recipes-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Louise",
+              "pattern": "M18",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Marc",
+              "pattern": "M39",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-recipes/T3",
+          "tasks": [
+            "ksm-recipes-t3-task-01",
+            "ksm-recipes-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Camille",
+              "pattern": "M55",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Louise",
+              "pattern": "M07",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-recipes/T4",
+          "tasks": [
+            "ksm-recipes-t4-task-01",
+            "ksm-recipes-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Ana",
+              "pattern": "M06",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Louise",
+              "pattern": "M58",
+              "href": "kOA-Workflow-Studio.html#ksm-recipes/D10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-math-atlas",
+      "href": "kOA-Workflow-Studio.html#ksm-math-atlas",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-math-atlas/T0",
+          "tasks": [
+            "ksm-math-atlas-t0-task-01",
+            "ksm-math-atlas-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Julien",
+              "pattern": "M48",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Julien",
+              "pattern": "M03",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-math-atlas/T1",
+          "tasks": [
+            "ksm-math-atlas-t1-task-01",
+            "ksm-math-atlas-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Léa",
+              "pattern": "M17",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Noah",
+              "pattern": "M40",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-math-atlas/T2",
+          "tasks": [
+            "ksm-math-atlas-t2-task-01",
+            "ksm-math-atlas-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Elias",
+              "pattern": "M32",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Julien",
+              "pattern": "M42",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-math-atlas/T3",
+          "tasks": [
+            "ksm-math-atlas-t3-task-01",
+            "ksm-math-atlas-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Maya",
+              "pattern": "M33",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Léa",
+              "pattern": "M46",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-math-atlas/T4",
+          "tasks": [
+            "ksm-math-atlas-t4-task-01",
+            "ksm-math-atlas-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Sophie",
+              "pattern": "M32",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Sophie",
+              "pattern": "M57",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D10"
+            }
+          ]
+        },
+        {
+          "key": "T5",
+          "href": "kOA-Workflow-Studio.html#ksm-math-atlas/T5",
+          "tasks": [
+            "ksm-math-atlas-t5-task-01",
+            "ksm-math-atlas-t5-task-02",
+            "ksm-math-atlas-t5-task-03"
+          ],
+          "decisions": [
+            {
+              "id": "D11",
+              "owner": "Maya",
+              "pattern": "M48",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D11"
+            },
+            {
+              "id": "D12",
+              "owner": "Julien",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D12"
+            },
+            {
+              "id": "D13",
+              "owner": "Noah",
+              "pattern": "M54",
+              "href": "kOA-Workflow-Studio.html#ksm-math-atlas/D13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-news-evidence",
+      "href": "kOA-Workflow-Studio.html#ksm-news-evidence",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-news-evidence/T0",
+          "tasks": [
+            "ksm-news-evidence-t0-task-01",
+            "ksm-news-evidence-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Anne",
+              "pattern": "M48",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Émilie",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-news-evidence/T1",
+          "tasks": [
+            "ksm-news-evidence-t1-task-01",
+            "ksm-news-evidence-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Émilie",
+              "pattern": "M18",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Simon",
+              "pattern": "M35",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-news-evidence/T2",
+          "tasks": [
+            "ksm-news-evidence-t2-task-01",
+            "ksm-news-evidence-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Marc",
+              "pattern": "M40",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Anne",
+              "pattern": "M23",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D06"
+            },
+            {
+              "id": "D07",
+              "owner": "Simon",
+              "pattern": "M11",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D07"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-news-evidence/T3",
+          "tasks": [
+            "ksm-news-evidence-t3-task-01",
+            "ksm-news-evidence-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D08",
+              "owner": "Émilie",
+              "pattern": "M42",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D08"
+            },
+            {
+              "id": "D09",
+              "owner": "Simon",
+              "pattern": "M35",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D09"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-news-evidence/T4",
+          "tasks": [
+            "ksm-news-evidence-t4-task-01",
+            "ksm-news-evidence-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D10",
+              "owner": "Émilie",
+              "pattern": "M47",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D10"
+            },
+            {
+              "id": "D11",
+              "owner": "Marc",
+              "pattern": "M54",
+              "href": "kOA-Workflow-Studio.html#ksm-news-evidence/D11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-jeremie",
+      "href": "kOA-Workflow-Studio.html#ksm-jeremie",
+      "checkpoints": [
+        {
+          "key": "T0",
+          "href": "kOA-Workflow-Studio.html#ksm-jeremie/T0",
+          "tasks": [
+            "ksm-jeremie-t0-task-01",
+            "ksm-jeremie-t0-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D01",
+              "owner": "Aïda Éloïse",
+              "pattern": "M17",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D01"
+            },
+            {
+              "id": "D02",
+              "owner": "Alex",
+              "pattern": "M02",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D02"
+            }
+          ]
+        },
+        {
+          "key": "T1",
+          "href": "kOA-Workflow-Studio.html#ksm-jeremie/T1",
+          "tasks": [
+            "ksm-jeremie-t1-task-01",
+            "ksm-jeremie-t1-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D03",
+              "owner": "Alex",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D03"
+            },
+            {
+              "id": "D04",
+              "owner": "Nadia",
+              "pattern": "M03",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D04"
+            }
+          ]
+        },
+        {
+          "key": "T2",
+          "href": "kOA-Workflow-Studio.html#ksm-jeremie/T2",
+          "tasks": [
+            "ksm-jeremie-t2-task-01",
+            "ksm-jeremie-t2-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D05",
+              "owner": "Alex",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D05"
+            },
+            {
+              "id": "D06",
+              "owner": "Jérémie Lemoine",
+              "pattern": "M26",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D06"
+            }
+          ]
+        },
+        {
+          "key": "T3",
+          "href": "kOA-Workflow-Studio.html#ksm-jeremie/T3",
+          "tasks": [
+            "ksm-jeremie-t3-task-01",
+            "ksm-jeremie-t3-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D07",
+              "owner": "Nadia",
+              "pattern": "M13",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D07"
+            },
+            {
+              "id": "D08",
+              "owner": "Jérémie Lemoine",
+              "pattern": "M07",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D08"
+            }
+          ]
+        },
+        {
+          "key": "T4",
+          "href": "kOA-Workflow-Studio.html#ksm-jeremie/T4",
+          "tasks": [
+            "ksm-jeremie-t4-task-01",
+            "ksm-jeremie-t4-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D09",
+              "owner": "Alex",
+              "pattern": "M47",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D09"
+            },
+            {
+              "id": "D10",
+              "owner": "Nadia",
+              "pattern": "M59",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D10"
+            }
+          ]
+        },
+        {
+          "key": "T5",
+          "href": "kOA-Workflow-Studio.html#ksm-jeremie/T5",
+          "tasks": [
+            "ksm-jeremie-t5-task-01",
+            "ksm-jeremie-t5-task-02"
+          ],
+          "decisions": [
+            {
+              "id": "D11",
+              "owner": "Aïda Éloïse",
+              "pattern": "M38",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D11"
+            },
+            {
+              "id": "D12",
+              "owner": "Émilie",
+              "pattern": "M48",
+              "href": "kOA-Workflow-Studio.html#ksm-jeremie/D12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

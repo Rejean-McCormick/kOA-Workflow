@@ -1,0 +1,285 @@
+[
+  {
+    "id": "delivery",
+    "title": "Fulfil a custom order",
+    "hook": "A customer requests a batch with specific acceptance criteria.",
+    "finish": "The customer accepts the delivered batch and every exception has an owner.",
+    "rows": [
+      [
+        "M01",
+        "Order desk",
+        "Requests"
+      ],
+      [
+        "M03",
+        "Order desk",
+        "Scope"
+      ],
+      [
+        "M08",
+        "Customer",
+        "Acceptance checks"
+      ],
+      [
+        "M10",
+        "Planner",
+        "Capacity",
+        [
+          2
+        ]
+      ],
+      [
+        "M20",
+        "Maker",
+        "First piece",
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        "M32",
+        "Inspector",
+        "First piece review"
+      ],
+      [
+        "M35",
+        "Customer",
+        "Release to production"
+      ],
+      [
+        "M21",
+        "Maker",
+        "Batch"
+      ],
+      [
+        "M53",
+        "Dispatch",
+        "Delivery"
+      ],
+      [
+        "M36",
+        "Customer",
+        "Receipt"
+      ]
+    ]
+  },
+  {
+    "id": "publish",
+    "title": "Publish a verified update",
+    "hook": "A claim needs to be checked and shared with an identified audience.",
+    "finish": "The intended audience can open the approved release and trace the claim.",
+    "rows": [
+      [
+        "M03",
+        "Editor",
+        "Commission"
+      ],
+      [
+        "M09",
+        "Researcher",
+        "Source file"
+      ],
+      [
+        "M38",
+        "Fact checker",
+        "Source comparison"
+      ],
+      [
+        "M24",
+        "Writer",
+        "Reader preview"
+      ],
+      [
+        "M32",
+        "Editor",
+        "Editorial review"
+      ],
+      [
+        "M35",
+        "Publisher",
+        "Approval"
+      ],
+      [
+        "M48",
+        "Publisher",
+        "Channels"
+      ],
+      [
+        "M55",
+        "Editor",
+        "Audience feedback"
+      ]
+    ]
+  },
+  {
+    "id": "repair",
+    "title": "Restore a service",
+    "hook": "Someone reports a service interruption.",
+    "finish": "A user can complete the interrupted task and the team has assigned remaining follow-up.",
+    "rows": [
+      [
+        "M01",
+        "Service desk",
+        "Reports"
+      ],
+      [
+        "M17",
+        "Operator",
+        "Observations"
+      ],
+      [
+        "M40",
+        "Operator",
+        "Incidents"
+      ],
+      [
+        "M47",
+        "Communications",
+        "Service notice"
+      ],
+      [
+        "M42",
+        "Repair team",
+        "Change record",
+        [
+          3
+        ]
+      ],
+      [
+        "M32",
+        "Tester",
+        "Retest"
+      ],
+      [
+        "M35",
+        "Service owner",
+        "Restart decision",
+        [
+          4,
+          6
+        ]
+      ],
+      [
+        "M50",
+        "Operator",
+        "Service status"
+      ],
+      [
+        "M59",
+        "Service desk",
+        "Follow-up"
+      ]
+    ]
+  },
+  {
+    "id": "learning",
+    "title": "Teach and review a task",
+    "hook": "A learner wants to demonstrate a new skill with a practical example.",
+    "finish": "The learner can explain the method, apply it and find feedback on their work.",
+    "rows": [
+      [
+        "M03",
+        "Teacher",
+        "Assignment"
+      ],
+      [
+        "M08",
+        "Teacher",
+        "Success criteria"
+      ],
+      [
+        "M15",
+        "Facilitator",
+        "Practice station",
+        [
+          1
+        ]
+      ],
+      [
+        "M56",
+        "Teacher",
+        "Demonstration",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "M19",
+        "Learner",
+        "Practice"
+      ],
+      [
+        "M22",
+        "Learner",
+        "Evidence"
+      ],
+      [
+        "M57",
+        "Teacher",
+        "Feedback"
+      ],
+      [
+        "M55",
+        "Teacher",
+        "Learner response"
+      ]
+    ]
+  },
+  {
+    "id": "appeal",
+    "title": "Review a contested decision",
+    "hook": "A person disputes an outcome and supplies a reason.",
+    "finish": "The person receives the reasoned response and the record preserves the original decision.",
+    "rows": [
+      [
+        "M46",
+        "Case manager",
+        "Challenge"
+      ],
+      [
+        "M26",
+        "Case manager",
+        "Acknowledgement"
+      ],
+      [
+        "M09",
+        "Archivist",
+        "Original record",
+        [
+          1
+        ]
+      ],
+      [
+        "M38",
+        "Independent reviewer",
+        "Source review",
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        "M43",
+        "Independent reviewer",
+        "Review findings"
+      ],
+      [
+        "M32",
+        "Review chair",
+        "Reasoning check"
+      ],
+      [
+        "M52",
+        "Case manager",
+        "Response"
+      ],
+      [
+        "M58",
+        "Archivist",
+        "Retention"
+      ]
+    ]
+  }
+]

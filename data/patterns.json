@@ -1,0 +1,1284 @@
+[
+  {
+    "id": "M01",
+    "title": "Capture a request",
+    "family": 1,
+    "entry": "Someone describes a need by phone, by email or in person.",
+    "action": "Restate the outcome they want and record how to reach them.",
+    "proof": "The intake record links the original message to the requested outcome and reply channel.",
+    "exit": "The request gets a tracking number and enters the triage queue.",
+    "recovery": "If the outcome is unclear, ask for an example of what would solve the problem.",
+    "layout": "Open the intake form beside the message and reuse the contact details already provided.",
+    "operations": [
+      "O02",
+      "O47",
+      "O23"
+    ],
+    "principles": [
+      "P06",
+      "P14",
+      "P33"
+    ]
+  },
+  {
+    "id": "M02",
+    "title": "Classify the situation",
+    "family": 1,
+    "entry": "A new request needs to reach the right team.",
+    "action": "Identify the fact that distinguishes the likely categories and choose the service that handles it.",
+    "proof": "A detail from the request supports the category and routing choice.",
+    "exit": "The request appears in the selected team’s queue.",
+    "recovery": "If two categories fit, ask the one question that distinguishes them.",
+    "layout": "Show an example for each category and filter the service list as the selection changes.",
+    "operations": [
+      "O04",
+      "O19",
+      "O79"
+    ],
+    "principles": [
+      "P01",
+      "P31",
+      "P32"
+    ]
+  },
+  {
+    "id": "M03",
+    "title": "Set the scope",
+    "family": 1,
+    "entry": "People expect different outcomes from the same assignment.",
+    "action": "Agree on the deliverable, the limits of the work and who will accept the result.",
+    "proof": "The sponsor confirms in writing what the assignment includes and excludes.",
+    "exit": "The team can estimate the work against an agreed scope.",
+    "recovery": "If an addition is still under discussion, record it as a separate change request.",
+    "layout": "Place inclusions and exclusions side by side above the estimate.",
+    "operations": [
+      "O05",
+      "O10",
+      "O65"
+    ],
+    "principles": [
+      "P06",
+      "P22",
+      "P27"
+    ]
+  },
+  {
+    "id": "M04",
+    "title": "Identify the case",
+    "family": 1,
+    "entry": "A new document arrives with an incomplete reference.",
+    "action": "Search for possible matches and compare two permitted identifiers, such as a number and a date.",
+    "proof": "Both identifiers match a single case.",
+    "exit": "The document joins the correct case and retains its original reference.",
+    "recovery": "If two cases still match, hold the document separately and request another identifier.",
+    "layout": "Show the relevant identifiers in search results and open the document in an adjacent pane.",
+    "operations": [
+      "O11",
+      "O07",
+      "O03"
+    ],
+    "principles": [
+      "P17",
+      "P24",
+      "P27"
+    ]
+  },
+  {
+    "id": "M05",
+    "title": "Set the priority",
+    "family": 1,
+    "entry": "Several ready requests compete for the next available slot.",
+    "action": "Compare deadlines and the impact of delay, then rank requests within the team’s work limit.",
+    "proof": "Each request shows the reason for its rank and a date to review it.",
+    "exit": "The team knows which case to start when capacity opens up.",
+    "recovery": "If requests tie, apply the agreed tie breaker and record the reason.",
+    "layout": "Show rank, impact and due date in the queue alongside the number of open slots.",
+    "operations": [
+      "O04",
+      "O07",
+      "O06"
+    ],
+    "principles": [
+      "P08",
+      "P12",
+      "P18"
+    ]
+  },
+  {
+    "id": "M06",
+    "title": "Compare options",
+    "family": 1,
+    "entry": "Several solutions could meet the need within the agreed scope.",
+    "action": "Assess them against the same criteria and identify the trade-off that matters most.",
+    "proof": "A comparison table lists known results and assumptions for each option.",
+    "exit": "A recommendation and its rationale are ready for the decision maker.",
+    "recovery": "If an assumption could reverse the choice, test it before recommending an option.",
+    "layout": "Give each option a column and keep the criteria visible while the reader scrolls.",
+    "operations": [
+      "O10",
+      "O07",
+      "O08"
+    ],
+    "principles": [
+      "P06",
+      "P28",
+      "P31"
+    ]
+  },
+  {
+    "id": "M07",
+    "title": "Obtain consent",
+    "family": 1,
+    "entry": "A specific action requires the affected person’s agreement.",
+    "action": "Explain the consequences, present the choices and ask for an explicit answer.",
+    "proof": "The dated response identifies the person, the proposed action and the terms they reviewed.",
+    "exit": "Only the actions the person agreed to may proceed.",
+    "recovery": "If the person declines or gives no answer, pause the action and offer other ways forward.",
+    "layout": "Show the terms above unselected choices and keep a withdrawal option with the recorded consent.",
+    "operations": [
+      "O68",
+      "O01",
+      "O09",
+      "O30"
+    ],
+    "principles": [
+      "P25",
+      "P28",
+      "P33"
+    ]
+  },
+  {
+    "id": "M08",
+    "title": "Define completion criteria",
+    "family": 1,
+    "entry": "People agree on the desired outcome but disagree on when the work is complete.",
+    "action": "Turn each expectation into an observable check and name who will perform it.",
+    "proof": "An accepted example and a rejected example illustrate the boundary for each criterion.",
+    "exit": "The agreed checklist follows the work through acceptance.",
+    "recovery": "If reviewers disagree on an example, clarify the criterion and try the example again.",
+    "layout": "Link each criterion to the relevant part of the deliverable and a place to attach evidence.",
+    "operations": [
+      "O10",
+      "O24",
+      "O74"
+    ],
+    "principles": [
+      "P04",
+      "P06",
+      "P19"
+    ]
+  },
+  {
+    "id": "M09",
+    "title": "Assemble the case file",
+    "family": 2,
+    "entry": "An assignment specifies the documents needed to start work.",
+    "action": "Gather the documents, group them by use and link each one to its source.",
+    "proof": "Every required item has a readable copy, a source and a date.",
+    "exit": "The person doing the work can open a complete case file.",
+    "recovery": "If a document is missing or out of date, request a replacement from its source.",
+    "layout": "Put upload and preview controls on the same row as each required document.",
+    "operations": [
+      "O11",
+      "O12",
+      "O13",
+      "O41"
+    ],
+    "principles": [
+      "P02",
+      "P14",
+      "P26"
+    ]
+  },
+  {
+    "id": "M10",
+    "title": "Reserve capacity",
+    "family": 2,
+    "entry": "A ready task needs a person, a location or equipment for a known period.",
+    "action": "Check availability and reserve the scarcest resource in a shared slot before the deadline.",
+    "proof": "The calendar confirms the duration, resources and booking number.",
+    "exit": "The reservation appears on the calendars of everyone involved.",
+    "recovery": "If the scarcest resource is unavailable in time, propose two alternative dates.",
+    "layout": "Overlay availability calendars and open the booking form from the selected time range.",
+    "operations": [
+      "O07",
+      "O14",
+      "O65"
+    ],
+    "principles": [
+      "P09",
+      "P11",
+      "P12"
+    ]
+  },
+  {
+    "id": "M11",
+    "title": "Assign responsibility",
+    "family": 2,
+    "entry": "A defined task needs a qualified person to see it through.",
+    "action": "Check skills and workload, then offer the task with its due date.",
+    "proof": "The assignee accepts the task and confirms the expected outcome.",
+    "exit": "The task shows its owner and appears in that person’s worklist.",
+    "recovery": "If the person declines, return the task to the assignment queue with the reason.",
+    "layout": "Show availability in the owner selector next to the due date.",
+    "operations": [
+      "O03",
+      "O15",
+      "O34"
+    ],
+    "principles": [
+      "P09",
+      "P22",
+      "P23"
+    ]
+  },
+  {
+    "id": "M12",
+    "title": "Plan the steps",
+    "family": 2,
+    "entry": "An accepted assignment has several dependent steps.",
+    "action": "Work back from the delivery date and separate working time from waiting time.",
+    "proof": "Each step has a duration, an owner and a condition for starting.",
+    "exit": "Teams can see which steps are ready and which depend on another result.",
+    "recovery": "If a dependency delays delivery, review the sequence with the affected teams.",
+    "layout": "Connect dependent steps on the calendar and let users open the reason for each link.",
+    "operations": [
+      "O05",
+      "O16",
+      "O38"
+    ],
+    "principles": [
+      "P07",
+      "P11",
+      "P15"
+    ]
+  },
+  {
+    "id": "M13",
+    "title": "Check prerequisites",
+    "family": 2,
+    "entry": "A request to start work reaches a checkpoint.",
+    "action": "Check the evidence for each requirement and refuse clearance if any requirement is unmet.",
+    "proof": "The record shows evidence for each satisfied condition and a reason for any refusal.",
+    "exit": "Work can begin or the request returns to the person who can complete it.",
+    "recovery": "If evidence is ambiguous, ask the issuer to confirm it before work starts.",
+    "layout": "Pair each requirement with its evidence and place the return control beside the failed check.",
+    "operations": [
+      "O41",
+      "O35",
+      "O79"
+    ],
+    "principles": [
+      "P16",
+      "P17",
+      "P19"
+    ]
+  },
+  {
+    "id": "M14",
+    "title": "Restrict visibility",
+    "family": 2,
+    "entry": "People with different duties need to use the same case file.",
+    "action": "Choose the fields each role needs, set access rights and test each view.",
+    "proof": "A test for each role confirms that required fields are visible and restricted fields stay hidden.",
+    "exit": "Each person can open only the information their task requires.",
+    "recovery": "If a restricted field appears, revoke the permission that exposed it and repeat the test.",
+    "layout": "Pair the permissions table with a preview that follows the selected role.",
+    "operations": [
+      "O19",
+      "O18",
+      "O80"
+    ],
+    "principles": [
+      "P21",
+      "P24",
+      "P34"
+    ]
+  },
+  {
+    "id": "M15",
+    "title": "Prepare the workspace",
+    "family": 2,
+    "entry": "A frequent task requires visits to several menus to gather the right tools.",
+    "action": "Replace broken shortcuts and arrange the remaining tools in order of use.",
+    "proof": "A trial run confirms every required tool is available from the work area.",
+    "exit": "The workspace is ready for its first live task.",
+    "recovery": "If a link fails, assign the repair to the tool owner and repeat the failed step after the fix.",
+    "layout": "Keep the case ID and frequent commands near the input area across tools.",
+    "operations": [
+      "O13",
+      "O17",
+      "O80"
+    ],
+    "principles": [
+      "P02",
+      "P03",
+      "P10"
+    ]
+  },
+  {
+    "id": "M16",
+    "title": "Create a baseline version",
+    "family": 2,
+    "entry": "A team needs a stable copy of approved content that may still change.",
+    "action": "Verify approval, preserve a dated copy and share a stable link.",
+    "proof": "The register links the version to its author, approval date and next scheduled review.",
+    "exit": "Everyone opens the same baseline version.",
+    "recovery": "If two versions share a label, confirm the correct one and repair conflicting links.",
+    "layout": "Show the active version in the header and open its history from the version number.",
+    "operations": [
+      "O41",
+      "O20",
+      "O60"
+    ],
+    "principles": [
+      "P05",
+      "P26",
+      "P27"
+    ]
+  },
+  {
+    "id": "M17",
+    "title": "Record observations",
+    "family": 3,
+    "entry": "A decision depends on facts that someone must gather in the field.",
+    "action": "Observe the situation, take the relevant measurements and record the conditions.",
+    "proof": "Each reading has a unit, a timestamp and a source.",
+    "exit": "The team can interpret the observations in context.",
+    "recovery": "If a value looks unlikely, preserve the original reading and repeat the measurement.",
+    "layout": "Put the unit inside the measurement field and attach a photo or note to the same reading.",
+    "operations": [
+      "O21",
+      "O22",
+      "O23",
+      "O48"
+    ],
+    "principles": [
+      "P19",
+      "P26",
+      "P36"
+    ]
+  },
+  {
+    "id": "M18",
+    "title": "Develop a proposal",
+    "family": 3,
+    "entry": "Someone needs a costed solution to a confirmed need.",
+    "action": "Estimate resources, describe the proposed outcome and explain the assumptions behind the estimate.",
+    "proof": "The listed quantities and unit costs reproduce the quoted total.",
+    "exit": "The proposal is ready for review with its limits and expiry date.",
+    "recovery": "If a cost is unknown, give a range and identify the figure that needs confirmation.",
+    "layout": "Link the cost table to the summary so amounts carry over automatically.",
+    "operations": [
+      "O25",
+      "O75",
+      "O24"
+    ],
+    "principles": [
+      "P06",
+      "P14",
+      "P28"
+    ]
+  },
+  {
+    "id": "M19",
+    "title": "Follow an instruction",
+    "family": 3,
+    "entry": "An authorized task has a current instruction and a result that can be checked.",
+    "action": "Read the active step, perform it and check its effect before moving on.",
+    "proof": "The observed result matches the checkpoint in the instruction.",
+    "exit": "The next step opens and the completed action stays on record.",
+    "recovery": "If the result differs, stop the sequence and report the last action taken.",
+    "layout": "Keep the instruction, illustration and verification control together in one pane.",
+    "operations": [
+      "O37",
+      "O26",
+      "O41"
+    ],
+    "principles": [
+      "P04",
+      "P16",
+      "P19"
+    ]
+  },
+  {
+    "id": "M20",
+    "title": "Produce a first example",
+    "family": 3,
+    "entry": "A new method will produce a series of similar items.",
+    "action": "Make one example and test it under the intended conditions of use.",
+    "proof": "Test results show that the first item meets the criteria for the series.",
+    "exit": "The validated example becomes the reference for subsequent items.",
+    "recovery": "If it falls short, adjust one setting and make another example for comparison.",
+    "layout": "Display the settings beside the result and let the team reuse them for the series.",
+    "operations": [
+      "O27",
+      "O80",
+      "O74"
+    ],
+    "principles": [
+      "P13",
+      "P19",
+      "P38"
+    ]
+  },
+  {
+    "id": "M21",
+    "title": "Process a batch",
+    "family": 3,
+    "entry": "Several ready items share the same settings and an approved example.",
+    "action": "Group a small batch, process it and inspect a sample using the agreed rule.",
+    "proof": "The batch record lists quantities processed, items inspected and any defects found.",
+    "exit": "A conforming batch moves to the next step with its identifier.",
+    "recovery": "If the check fails, hold the batch and trace items made since the last successful check.",
+    "layout": "Keep the batch count visible and open the inspection form from each sampled item.",
+    "operations": [
+      "O29",
+      "O26",
+      "O28",
+      "O42"
+    ],
+    "principles": [
+      "P08",
+      "P13",
+      "P16"
+    ]
+  },
+  {
+    "id": "M22",
+    "title": "Document the work",
+    "family": 3,
+    "entry": "An intervention has just changed a case, an object or a result.",
+    "action": "Describe the action, attach its evidence and annotate the part that changed.",
+    "proof": "A dated entry identifies who made the change, what changed and which item it affected.",
+    "exit": "Another person can reconstruct the intervention from the case file.",
+    "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+    "layout": "Open the activity log beside the item and carry its reference into each new entry.",
+    "operations": [
+      "O30",
+      "O12",
+      "O73"
+    ],
+    "principles": [
+      "P14",
+      "P26",
+      "P33"
+    ]
+  },
+  {
+    "id": "M23",
+    "title": "Match records",
+    "family": 3,
+    "entry": "Two sources describe the same transactions but report different totals.",
+    "action": "Match rows by identifier, compare amounts and account for differences.",
+    "proof": "The reconciliation links each difference to a supporting record or a verified correction.",
+    "exit": "The totals agree after the documented adjustments.",
+    "recovery": "Route unmatched rows to a review queue and assign someone to retrieve each original record.",
+    "layout": "Align matching rows and let users filter differences while both totals remain visible.",
+    "operations": [
+      "O31",
+      "O07",
+      "O56"
+    ],
+    "principles": [
+      "P03",
+      "P17",
+      "P27"
+    ]
+  },
+  {
+    "id": "M24",
+    "title": "Adapt the result to its audience",
+    "family": 3,
+    "entry": "People with specific needs must be able to understand an approved result.",
+    "action": "Select useful details, adapt the language and check which facts the audience can see.",
+    "proof": "The audience preview preserves essential facts and hides restricted information.",
+    "exit": "An adapted version is ready for the chosen channel.",
+    "recovery": "If simplification changes the meaning, restore the precise term and explain it.",
+    "layout": "Connect the audience selector to the preview and mark changes in the source text.",
+    "operations": [
+      "O19",
+      "O32",
+      "O41"
+    ],
+    "principles": [
+      "P24",
+      "P30",
+      "P34"
+    ]
+  },
+  {
+    "id": "M25",
+    "title": "Transfer a case",
+    "family": 4,
+    "entry": "An active case needs a new owner before closure.",
+    "action": "Send the current status, next action and due date to the proposed owner.",
+    "proof": "The recipient accepts the case and confirms the next action.",
+    "exit": "The case changes owners and appears in the new owner’s queue.",
+    "recovery": "Until someone accepts, the current owner keeps the case and seeks another recipient.",
+    "layout": "Bring the summary, relevant documents and acceptance control together in the transfer view.",
+    "operations": [
+      "O15",
+      "O33",
+      "O34"
+    ],
+    "principles": [
+      "P22",
+      "P23",
+      "P33"
+    ]
+  },
+  {
+    "id": "M26",
+    "title": "Acknowledge receipt",
+    "family": 4,
+    "entry": "A submission has arrived and its sender expects confirmation.",
+    "action": "Identify the submission, check the attachments and acknowledge receipt with a response date.",
+    "proof": "The dated acknowledgement lists the submission reference and the files received.",
+    "exit": "The sender has a tracking number while the team processes the submission.",
+    "recovery": "If an attachment is unreadable, name it in the acknowledgement and request another copy.",
+    "layout": "Fill the acknowledgement from the intake log and include the tracking link.",
+    "operations": [
+      "O02",
+      "O03",
+      "O65"
+    ],
+    "principles": [
+      "P15",
+      "P18",
+      "P23"
+    ]
+  },
+  {
+    "id": "M27",
+    "title": "Take over a shift",
+    "family": 4,
+    "entry": "A shift change leaves work in progress and alerts to monitor.",
+    "action": "Review recent events together and ask the incoming person to confirm the first planned action.",
+    "proof": "The handover note names the incoming person and the alerts they have taken over.",
+    "exit": "The incoming person monitors active work until the next handover.",
+    "recovery": "If the replacement is absent, notify the on-call lead and maintain the agreed coverage.",
+    "layout": "Group open tasks by due time and pin active alerts above the shift log.",
+    "operations": [
+      "O36",
+      "O37",
+      "O40",
+      "O65"
+    ],
+    "principles": [
+      "P20",
+      "P22",
+      "P23"
+    ]
+  },
+  {
+    "id": "M28",
+    "title": "Consult an expert",
+    "family": 4,
+    "entry": "A specific question exceeds the case owner’s expertise.",
+    "action": "Narrow the question and share only the relevant evidence with a qualified person.",
+    "proof": "The dated opinion names its author, the evidence considered and the limits of the conclusion.",
+    "exit": "The case owner can use the expert’s advice in the decision.",
+    "recovery": "If the opinion depends on a missing fact, obtain it and send the focused question again.",
+    "layout": "Link the question to the relevant passage and show the reply beside it in the case file.",
+    "operations": [
+      "O05",
+      "O37",
+      "O30"
+    ],
+    "principles": [
+      "P21",
+      "P24",
+      "P33"
+    ]
+  },
+  {
+    "id": "M29",
+    "title": "Coordinate teams",
+    "family": 4,
+    "entry": "Several teams depend on a shared milestone or resource.",
+    "action": "Agree on handovers and record commitments in a shared calendar.",
+    "proof": "Each team confirms what it will provide, to whom and by which date.",
+    "exit": "The teams’ calendars show the same handover dates.",
+    "recovery": "If a delay affects other work, review dates with the teams that depend on it.",
+    "layout": "Link calendars through shared milestones and reveal affected tasks before a date changes.",
+    "operations": [
+      "O38",
+      "O16",
+      "O39"
+    ],
+    "principles": [
+      "P07",
+      "P11",
+      "P14"
+    ]
+  },
+  {
+    "id": "M30",
+    "title": "Merge parallel work",
+    "family": 4,
+    "entry": "Several contributors have worked independently from a common version.",
+    "action": "Compare each contribution with the baseline, resolve conflicts and combine the changes.",
+    "proof": "The merge record links every retained change to its original contribution.",
+    "exit": "One combined version is ready for contributor review.",
+    "recovery": "If two changes conflict, preserve both alternatives and refer the disputed point for a decision.",
+    "layout": "Place the baseline between the alternatives and offer a merge choice beside each difference.",
+    "operations": [
+      "O29",
+      "O07",
+      "O56",
+      "O20"
+    ],
+    "principles": [
+      "P14",
+      "P27",
+      "P29"
+    ]
+  },
+  {
+    "id": "M31",
+    "title": "Resume after an interruption",
+    "family": 4,
+    "entry": "An interrupted task has a saved checkpoint.",
+    "action": "Review the last confirmed action and check what changed during the interruption.",
+    "proof": "The history shows the last confirmed effect and the first unfinished action.",
+    "exit": "Work resumes at the first unfinished step without repeating a completed action.",
+    "recovery": "If the last action may have taken effect, check the receiving system before trying again.",
+    "layout": "Reopen the workspace at the saved position and highlight changes made since then.",
+    "operations": [
+      "O37",
+      "O41",
+      "O40"
+    ],
+    "principles": [
+      "P17",
+      "P20",
+      "P33"
+    ]
+  },
+  {
+    "id": "M32",
+    "title": "Check against criteria",
+    "family": 5,
+    "entry": "A result and its checklist are ready for inspection.",
+    "action": "Inspect the result one criterion at a time and record an observation for each finding.",
+    "proof": "Every finding in the completed checklist points to verifiable evidence in the result.",
+    "exit": "Conforming work moves to a decision and specific defects go back for correction.",
+    "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+    "layout": "Scroll the result to the passage linked to the selected checklist item.",
+    "operations": [
+      "O42",
+      "O41",
+      "O30"
+    ],
+    "principles": [
+      "P04",
+      "P17",
+      "P19"
+    ]
+  },
+  {
+    "id": "M33",
+    "title": "Obtain a second review",
+    "family": 5,
+    "entry": "A control requires a second independent check.",
+    "action": "Give the same version to another qualified reviewer and compare findings after their review.",
+    "proof": "Two dated opinions concern the same version and a countersignature confirms agreement.",
+    "exit": "The decision record includes the outcome of both checks.",
+    "recovery": "If opinions differ, retain both assessments and refer the disagreement to an adjudicator.",
+    "layout": "Hide the first opinion during the second review, then show both checklists side by side.",
+    "operations": [
+      "O15",
+      "O42",
+      "O43"
+    ],
+    "principles": [
+      "P21",
+      "P26",
+      "P28"
+    ]
+  },
+  {
+    "id": "M34",
+    "title": "Resolve a disagreement",
+    "family": 5,
+    "entry": "Two conflicting opinions prevent the team from proceeding.",
+    "action": "Hear both sides, compare their arguments with the agreed scope and decide the disputed point.",
+    "proof": "The written ruling identifies the deciding criterion, the arguments considered and who decided.",
+    "exit": "Both parties know what happens next and how to request a review.",
+    "recovery": "If the issue exceeds the adjudicator’s authority, send both opinions to the authorized decision maker.",
+    "layout": "Place both positions beside the same excerpt from the mandate in the decision view.",
+    "operations": [
+      "O67",
+      "O07",
+      "O44",
+      "O30"
+    ],
+    "principles": [
+      "P21",
+      "P28",
+      "P35"
+    ]
+  },
+  {
+    "id": "M35",
+    "title": "Authorize a step",
+    "family": 5,
+    "entry": "The next step requires clearance from an authorized person.",
+    "action": "Check the prerequisites, approve the submitted version and specify the limits of the authorization.",
+    "proof": "The register identifies who authorized which step, for which version and for how long.",
+    "exit": "The designated team can proceed within the approved limits.",
+    "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+    "layout": "Place approval below the completed checks and carry over the version number reviewed.",
+    "operations": [
+      "O41",
+      "O45",
+      "O18"
+    ],
+    "principles": [
+      "P21",
+      "P22",
+      "P28"
+    ]
+  },
+  {
+    "id": "M36",
+    "title": "Accept a delivery",
+    "family": 5,
+    "entry": "A recipient has a deliverable and agreed acceptance criteria.",
+    "action": "Inspect the deliverable with the recipient and record acceptance or outstanding concerns.",
+    "proof": "A dated report identifies the delivery and assigns an owner to each outstanding concern.",
+    "exit": "The recipient can use accepted items while each outstanding concern gets a separate follow-up.",
+    "recovery": "If a defect prevents acceptance, explain the refusal and agree on a date for another review.",
+    "layout": "Open a concern from the relevant criterion and carry it into the follow-up list.",
+    "operations": [
+      "O42",
+      "O46",
+      "O30"
+    ],
+    "principles": [
+      "P06",
+      "P23",
+      "P28"
+    ]
+  },
+  {
+    "id": "M37",
+    "title": "Confirm understanding",
+    "family": 5,
+    "entry": "Someone is about to follow a new instruction for the first time.",
+    "action": "Explain the action and ask the person to describe what they would do in a specific situation.",
+    "proof": "Their explanation includes the first action, the expected result and when to ask for help.",
+    "exit": "The person can start the task with an agreed checkpoint.",
+    "recovery": "If they misunderstand a step, demonstrate it and try a different example.",
+    "layout": "Keep the example beside the instruction and attach the person’s answer to the relevant step.",
+    "operations": [
+      "O68",
+      "O47",
+      "O65"
+    ],
+    "principles": [
+      "P19",
+      "P23",
+      "P34"
+    ]
+  },
+  {
+    "id": "M38",
+    "title": "Verify the source",
+    "family": 5,
+    "entry": "A claim that may influence a decision relies on a secondhand reference.",
+    "action": "Trace the claim to its original source and check the passage, date and context.",
+    "proof": "The link, version and cited passage identify the exact supporting evidence.",
+    "exit": "The verified fact can inform the decision within the limits of its source.",
+    "recovery": "If the source cannot be found, mark the claim as uncertain and seek independent confirmation.",
+    "layout": "Open the original excerpt from the citation without leaving the decision view.",
+    "operations": [
+      "O11",
+      "O48",
+      "O41"
+    ],
+    "principles": [
+      "P17",
+      "P26",
+      "P30"
+    ]
+  },
+  {
+    "id": "M39",
+    "title": "Put a case on hold",
+    "family": 6,
+    "entry": "A case depends on an external event before work can continue.",
+    "action": "Name the condition for resuming, schedule a reminder and assign follow-up.",
+    "proof": "The hold record shows a reason, an owner and the next review date.",
+    "exit": "The case stays in the work count and returns to the active queue on reply or at the review date.",
+    "recovery": "If the date passes without a reply, send a reminder and reassess the deadline.",
+    "layout": "Link the hold control to the follow-up calendar and show elapsed time in a separate waiting queue.",
+    "operations": [
+      "O49",
+      "O16",
+      "O66"
+    ],
+    "principles": [
+      "P08",
+      "P15",
+      "P22"
+    ]
+  },
+  {
+    "id": "M40",
+    "title": "Report an anomaly",
+    "family": 6,
+    "entry": "An action produces an unexpected effect that could recur.",
+    "action": "Pause the affected action, describe the gap and specify the check required to restart.",
+    "proof": "A dated report includes the step, the observed result and evidence of the discrepancy.",
+    "exit": "The investigator receives the report and can see which work has stopped.",
+    "recovery": "If the issue is intermittent, record the circumstances and preserve evidence from the first incident.",
+    "layout": "Open the report at the active step and copy in the settings from the latest attempt.",
+    "operations": [
+      "O21",
+      "O49",
+      "O50"
+    ],
+    "principles": [
+      "P16",
+      "P18",
+      "P19"
+    ]
+  },
+  {
+    "id": "M41",
+    "title": "Isolate an item",
+    "family": 6,
+    "entry": "A suspect item could be mixed in with items ready for use.",
+    "action": "Identify the item, block its use and keep its link to the original batch.",
+    "proof": "A selection test confirms the isolated item is unavailable for routine operations.",
+    "exit": "The review queue shows the item and the reason for isolation.",
+    "recovery": "If other items may be affected, extend the hold to the batch and trace earlier uses.",
+    "layout": "Flag the item in the batch list and open the reason for isolation from the same row.",
+    "operations": [
+      "O03",
+      "O51",
+      "O30"
+    ],
+    "principles": [
+      "P16",
+      "P17",
+      "P18"
+    ]
+  },
+  {
+    "id": "M42",
+    "title": "Correct and resubmit",
+    "family": 6,
+    "entry": "A version comes back with specific issues to correct.",
+    "action": "Fix the reported issues, repeat the affected checks and submit a new version.",
+    "proof": "Each comment links to a visible change and the result of the repeated check.",
+    "exit": "The reviewer receives the corrected version and a summary of changes.",
+    "recovery": "If a correction introduces a new defect, restore the previous version and isolate the faulty change.",
+    "layout": "Anchor comments to the corrected passage and offer a comparison before submission.",
+    "operations": [
+      "O52",
+      "O41",
+      "O20",
+      "O53"
+    ],
+    "principles": [
+      "P19",
+      "P27",
+      "P29"
+    ]
+  },
+  {
+    "id": "M43",
+    "title": "Revisit a decision",
+    "family": 6,
+    "entry": "A new fact calls an earlier decision into question.",
+    "action": "Compare the new fact with the original rationale and explain why the decision stands or changes.",
+    "proof": "The review notice links both decisions, their reasons and their effective dates.",
+    "exit": "Those affected know which decision applies and when it takes effect.",
+    "recovery": "If past effects are uncertain, identify the cases involved before changing them.",
+    "layout": "Link the notice to the initial decision and show consequences in the same history.",
+    "operations": [
+      "O07",
+      "O54",
+      "O30",
+      "O58"
+    ],
+    "principles": [
+      "P28",
+      "P29",
+      "P35"
+    ]
+  },
+  {
+    "id": "M44",
+    "title": "Escalate a blocker",
+    "family": 6,
+    "entry": "A team has exhausted its options and a deadline is at risk.",
+    "action": "Ask someone with authority to resolve the issue, test the remedy and revise the schedule.",
+    "proof": "The decision names the person removing the obstacle and a trial confirms work can resume.",
+    "exit": "The team has a verified way forward and a new delivery date.",
+    "recovery": "If the response deadline passes, send the attempts and their results to the next level.",
+    "layout": "Keep prior attempts, the requested decision and the deadline in one issue record.",
+    "operations": [
+      "O55",
+      "O44",
+      "O76",
+      "O78"
+    ],
+    "principles": [
+      "P12",
+      "P15",
+      "P22"
+    ]
+  },
+  {
+    "id": "M45",
+    "title": "Reconcile offline work",
+    "family": 6,
+    "entry": "A device reconnects after changes both locally and in the shared copy.",
+    "action": "Synchronize the copies, compare conflicting fields and confirm each merge choice.",
+    "proof": "The log links each local change to a retained value or a documented reason for rejection.",
+    "exit": "The device and shared record display the same confirmed version.",
+    "recovery": "If the connection drops again, keep unconfirmed changes and resume from the last acknowledgement.",
+    "layout": "Place local and remote values side by side and collapse fields that already match.",
+    "operations": [
+      "O39",
+      "O07",
+      "O56",
+      "O65"
+    ],
+    "principles": [
+      "P20",
+      "P27",
+      "P29"
+    ]
+  },
+  {
+    "id": "M46",
+    "title": "Handle a challenge",
+    "family": 6,
+    "entry": "Someone requests a review of a decision that affects them.",
+    "action": "Record their objection, hear their reasons and assign an independent reviewer.",
+    "proof": "A written response addresses every objection and identifies the facts behind the conclusion.",
+    "exit": "The person receives the reviewed decision and the remaining options for appeal.",
+    "recovery": "If the reviewer took part in the original decision, reassign the review.",
+    "layout": "Open the challenge from the decision record and pair each objection with its response.",
+    "operations": [
+      "O57",
+      "O67",
+      "O54",
+      "O63"
+    ],
+    "principles": [
+      "P21",
+      "P28",
+      "P35"
+    ]
+  },
+  {
+    "id": "M47",
+    "title": "Notify affected people",
+    "family": 7,
+    "entry": "A confirmed change affects specific people’s duties or schedules.",
+    "action": "Identify the affected groups and send each one the effective date and required action.",
+    "proof": "The delivery log links each group to its notice and flags failed deliveries.",
+    "exit": "Each group has received its notice or has an assigned follow-up.",
+    "recovery": "If a notice bounces, verify the contact details and use another approved channel.",
+    "layout": "Show a preview for each group and open follow-up tasks from the delivery log.",
+    "operations": [
+      "O19",
+      "O75",
+      "O58",
+      "O66"
+    ],
+    "principles": [
+      "P23",
+      "P24",
+      "P34"
+    ]
+  },
+  {
+    "id": "M48",
+    "title": "Publish a version",
+    "family": 7,
+    "entry": "An approved version is ready to replace the one on a publishing channel.",
+    "action": "Check the preview, publish the version and test the link from the audience’s view.",
+    "proof": "The public link opens the approved version and all its resources load.",
+    "exit": "The publication register shows the current version and when it went live.",
+    "recovery": "If publication is incomplete, restore the most recent approved version that remains valid.",
+    "layout": "Group the preview, changes since the live version and the publish control in one view.",
+    "operations": [
+      "O20",
+      "O41",
+      "O59",
+      "O80"
+    ],
+    "principles": [
+      "P27",
+      "P29",
+      "P30"
+    ]
+  },
+  {
+    "id": "M49",
+    "title": "Grant access to a result",
+    "family": 7,
+    "entry": "A result is ready for an identified recipient in a restricted workspace.",
+    "action": "Grant the necessary rights for the agreed period, test access and share the link.",
+    "proof": "A test using the intended role confirms that the link opens only the authorized result.",
+    "exit": "The recipient can use the result for the agreed purpose.",
+    "recovery": "If access fails, check the account and expiry date before adjusting permissions.",
+    "layout": "Put role, duration and the access test in the result’s sharing window.",
+    "operations": [
+      "O03",
+      "O18",
+      "O80",
+      "O60"
+    ],
+    "principles": [
+      "P23",
+      "P24",
+      "P34"
+    ]
+  },
+  {
+    "id": "M50",
+    "title": "Restore service",
+    "family": 7,
+    "entry": "An interruption has made a service unavailable and a recovery option is ready.",
+    "action": "Restore the service, try a common task and check the operations left pending.",
+    "proof": "An end-to-end test succeeds and the pending operations are accounted for without duplicates.",
+    "exit": "Users receive a recovery notice with any remaining limits.",
+    "recovery": "If the test fails, reactivate the fallback procedure and preserve the pending queue.",
+    "layout": "Show test results and the pending queue beside service status before sending the recovery notice.",
+    "operations": [
+      "O61",
+      "O80",
+      "O41",
+      "O58"
+    ],
+    "principles": [
+      "P19",
+      "P20",
+      "P23"
+    ]
+  },
+  {
+    "id": "M51",
+    "title": "Withdraw a publication",
+    "family": 7,
+    "entry": "A scheduled review finds a published version is outdated or its access period has ended.",
+    "action": "Find each distribution channel, withdraw the version and revoke its sharing links.",
+    "proof": "A test on every known channel confirms each old link has stopped serving the content.",
+    "exit": "The register shows where removal succeeded and which reference to use now.",
+    "recovery": "If a copy remains available elsewhere, notify its owner and follow up until removal is confirmed.",
+    "layout": "Link the version to its distribution channels and record the test result beside each channel.",
+    "operations": [
+      "O11",
+      "O62",
+      "O77",
+      "O41"
+    ],
+    "principles": [
+      "P05",
+      "P24",
+      "P30"
+    ]
+  },
+  {
+    "id": "M52",
+    "title": "Respond to a request",
+    "family": 7,
+    "entry": "The information needed to resolve a recorded request has arrived.",
+    "action": "Answer each question and explain the next useful action.",
+    "proof": "The saved reply includes the request number and covers each question raised.",
+    "exit": "The person knows what to do next and how to resume the same conversation.",
+    "recovery": "If a question remains open, name who will answer it and when.",
+    "layout": "Keep the request visible while drafting and insert references directly from the case file.",
+    "operations": [
+      "O37",
+      "O75",
+      "O63"
+    ],
+    "principles": [
+      "P06",
+      "P23",
+      "P33"
+    ]
+  },
+  {
+    "id": "M53",
+    "title": "Confirm delivery",
+    "family": 7,
+    "entry": "An identified shipment or package is ready to be handed over.",
+    "action": "Complete the handover and obtain confirmation of what the recipient actually received.",
+    "proof": "A dated receipt links the shipment reference, recipient and items delivered.",
+    "exit": "Delivery status reflects the quantities received and any outstanding balance.",
+    "recovery": "For a partial delivery, open a follow-up for the missing items only.",
+    "layout": "Match the receipt to the dispatch list and calculate the balance from confirmed quantities.",
+    "operations": [
+      "O64",
+      "O65",
+      "O30"
+    ],
+    "principles": [
+      "P18",
+      "P23",
+      "P26"
+    ]
+  },
+  {
+    "id": "M54",
+    "title": "Check outcomes",
+    "family": 8,
+    "entry": "A change to a process has been in place long enough to assess its effect on turnaround time.",
+    "action": "Compare turnaround times before and after the change for similar cases and workloads.",
+    "proof": "The record shows case counts, median times and 90th percentiles for each period and any context changes.",
+    "exit": "The team can decide whether to extend the trial, adjust the measure or reverse the change.",
+    "recovery": "If the periods differ too much, select a comparable group or extend the observation period.",
+    "layout": "Plot both series on the same scale and link unusual changes to events in the log.",
+    "operations": [
+      "O22",
+      "O66",
+      "O07",
+      "O69"
+    ],
+    "principles": [
+      "P06",
+      "P36",
+      "P37"
+    ]
+  },
+  {
+    "id": "M55",
+    "title": "Gather feedback",
+    "family": 8,
+    "entry": "Someone has just finished an activity the team wants to understand better.",
+    "action": "Ask to record feedback, listen to a specific experience and have the person verify your summary.",
+    "proof": "The confirmed note ties a difficulty or success to an action and its context.",
+    "exit": "The team can use the observation within the limits the person agreed to.",
+    "recovery": "If the person declines recording, continue without retaining their account.",
+    "layout": "Open feedback from the relevant step and show the summary before saving it.",
+    "operations": [
+      "O01",
+      "O67",
+      "O47",
+      "O30"
+    ],
+    "principles": [
+      "P25",
+      "P36",
+      "P40"
+    ]
+  },
+  {
+    "id": "M56",
+    "title": "Explain a procedure",
+    "family": 8,
+    "entry": "Someone wants to learn an unfamiliar task.",
+    "action": "Demonstrate the first action and its effect, then let the person try the procedure on an example.",
+    "proof": "They complete the example and can locate the checkpoint for each step.",
+    "exit": "The person can repeat the procedure using the built-in guide.",
+    "recovery": "If they hesitate, return to the first uncertain step and try a simpler example.",
+    "layout": "Open guidance beside the relevant control and reveal the next step after each attempt.",
+    "operations": [
+      "O68",
+      "O26",
+      "O41"
+    ],
+    "principles": [
+      "P31",
+      "P32",
+      "P34"
+    ]
+  },
+  {
+    "id": "M57",
+    "title": "Evaluate work",
+    "family": 8,
+    "entry": "Completed work is ready for assessment against published criteria.",
+    "action": "Choose representative passages, assess them and explain both strengths and gaps.",
+    "proof": "Each finding points to a published criterion and an example from the work.",
+    "exit": "The person receives a specific suggestion for improvement and can request a review.",
+    "recovery": "If a passage has several plausible meanings, ask for clarification before drawing a conclusion.",
+    "layout": "Anchor each comment in the work and show it beside the associated assessment criterion.",
+    "operations": [
+      "O28",
+      "O69",
+      "O73",
+      "O63"
+    ],
+    "principles": [
+      "P04",
+      "P35",
+      "P39"
+    ]
+  },
+  {
+    "id": "M58",
+    "title": "Preserve evidence",
+    "family": 8,
+    "entry": "The records supporting a decision must remain available for a defined period.",
+    "action": "Index the records by decision, preserve their sources and test retrieval after archiving.",
+    "proof": "An authorized person can retrieve the right version using the decision number alone.",
+    "exit": "The intended roles can access the evidence until the scheduled retention review.",
+    "recovery": "If a record is unreadable or misfiled, retrieve the original and repeat the search test.",
+    "layout": "Link the evidence index to the decision and display access rights and retention in the archive entry.",
+    "operations": [
+      "O13",
+      "O48",
+      "O70",
+      "O80"
+    ],
+    "principles": [
+      "P02",
+      "P24",
+      "P26"
+    ]
+  },
+  {
+    "id": "M59",
+    "title": "Close the case",
+    "family": 8,
+    "entry": "The work is complete and the case appears ready to leave the active queue.",
+    "action": "Check completion criteria, confirm delivery and assign any continuing follow-up.",
+    "proof": "The closing record links satisfied criteria to the receipt and any follow-up accepted by its owner.",
+    "exit": "The closed case remains searchable by number and each follow-up has its own due date.",
+    "recovery": "If an obligation has no owner, keep the case open until someone accepts responsibility.",
+    "layout": "Group evidence of completion and open follow-ups immediately above the closure control.",
+    "operations": [
+      "O41",
+      "O65",
+      "O71"
+    ],
+    "principles": [
+      "P05",
+      "P22",
+      "P23"
+    ]
+  },
+  {
+    "id": "M60",
+    "title": "Improve the method",
+    "family": 8,
+    "entry": "Recurring errors point to a difficulty in the current method.",
+    "action": "With the team’s consent, observe the task together and try one change on a few cases.",
+    "proof": "The trial compares errors and time spent before and after the change.",
+    "exit": "The team adopts the proven method and sets a date to check its effects.",
+    "recovery": "If the change shifts the problem to another team, restore the prior method and redesign the trial together.",
+    "layout": "Link each error to the affected step and show trial results beside the proposed method.",
+    "operations": [
+      "O21",
+      "O24",
+      "O80",
+      "O72"
+    ],
+    "principles": [
+      "P38",
+      "P39",
+      "P40"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+✔ Catalog covers 8 families, 60 patterns, 40 principles and 80 operations without dangling links (26.986994ms)
+✔ 14 case files match their actors, stages, 170 evidence records, 56 stress tests and 70 rules (59.812948ms)
+✔ All 448 distinct compositions reach completion and enforce every join and dependency (2603.89964ms)
+ℹ 448 dependency graphs, 6560 acceptances, 672 joins checked one prerequisite early.
+✔ Reopening each baseline and fully constrained step clears exactly its dependent work (88.031885ms)
+ℹ 410 reopenings checked against an independent traversal.
+✔ Each of the 70 rule additions and removals preserves evidence outside the affected branch (93.334624ms)
+✔ Insert and remove a custom checkpoint immediately before the D05 join (8.01001ms)
+✔ Rules and custom inserts at one anchor form an ordered chain after both original inputs (2.810042ms)
+✔ Custom parallel work survives pauses, branch edits, rework and a JSON history round trip (6.131985ms)
+✔ Invalid custom graphs reject cycles, missing IDs, duplicate IDs and malformed links (2.450438ms)
+✔ Invalid configurations cannot assign an unknown owner, bypass a join or add unknown rules (2.42455ms)
+✔ Actor ownership, evidence and explicit checkpoint confirmation are mandatory on replay (5.47905ms)
+✔ Imported history is validated from its first edition, including size and format limits (1.625483ms)
+✔ Five outcomes each generate eight functional draft configurations (30.226658ms)
+✔ The loading dock example holds release while the other 23 tables are packed (0.892887ms)
+✔ The offline application rebuilds byte for byte (529.914437ms)
+✔ GitHub description fits and all local documentation links resolve (8.092033ms)
+✔ Wiki navigation covers all pages in portable and owner-specific exports (8.89951ms)
+✔ All 14 wiki exercises refer to the correct rule and anchor (1.81094ms)
+✔ CLI regenerates the checked-in examples and validates saved sessions (1720.323122ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3515.274358
