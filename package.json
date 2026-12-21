@@ -1,8 +1,8 @@
 {
   "name": "koa-workflow",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "kOA-Workflow is an offline studio and AI-ready guide for designing how work moves across roles and applications. Combine 60 reusable patterns, trace handoffs and test interruptions across 14 scenarios and 448 configurations. Export workflows as JSON, Markdown or PDF.",
+  "description": "kOA-Workflow is an offline simulator and AI design guide for work across roles and applications. Explore 100 workflows in 10 sectors, follow handoffs and rehearse interruptions. Includes a bilingual English and French role index, 14 workshops, 60 reusable patterns and JSON, Markdown and print exports.",
   "type": "commonjs",
   "main": "src/engine.js",
   "engines": {
@@ -10,9 +10,9 @@
   },
   "scripts": {
     "build": "node tools/build.js",
-    "test": "node --test tests/engine.test.js tests/repository.test.js",
+    "test": "node --test tests/engine.test.js tests/repository.test.js tests/roles.test.js",
     "cli": "node tools/cli.js",
     "wiki": "node tools/wiki.js",
-    "check": "npm test && node --check src/app.js && node --check src/engine.js"
+    "check": "npm test && node --check src/app.js && node --check src/engine.js && node --check src/directory.js && node --check src/roles.js"
   }
 }

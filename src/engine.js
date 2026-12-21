@@ -3,7 +3,8 @@
 function createWorkflow(data) {
   const index = a=>Object.fromEntries(a.map(x=>[x.id,x]));
   const patterns=index(data.patterns), principles=index(data.principles), operations=index(data.operations);
-  const cases=index(data.cases);
+  const cases=index([...data.cases,...(data.roleCases||[])]);
+  const conditions=id=>cases[id].profile?[cases[id].condition]:data.rules[id];
   const check=(ok,msg)=>{if(!ok)throw new Error(msg)};
   const named=(obj,id)=>typeof id==='string'&&Object.hasOwn(obj,id)?obj[id]:null;
   const str=(s,n=700)=>typeof s==='string'&&s.trim().length>0&&s.length<=n;
@@ -59,7 +60,7 @@ function createWorkflow(data) {
     check(shape(spec,'rules inserts custom')&&validSet(spec.rules,5)&&arr(spec.inserts,35),'Invalid configuration.');
     const free=id==='custom', c=free?fromScratch(spec.custom):named(cases,id);
     check(c&&(free||spec.custom===null),'Unknown scenario or incompatible draft.');
-    const available=free?[]:data.rules[id], rules=available.filter(x=>spec.rules.includes(x.id));
+    const available=free?[]:conditions(id), rules=available.filter(x=>spec.rules.includes(x.id));
     check(rules.length===spec.rules.length,'Unknown constraint for this workflow.');
     const steps=[], actors=c.roles.map(r=>r.name), anchors=c.steps.map(s=>s.id);
     for(const x of spec.inserts){
@@ -67,7 +68,7 @@ function createWorkflow(data) {
       manual(x);
     }
     for(const original of c.steps){
-      const s=free?{...original}:{...original,...data.mapping[id][original.id],source:'reference'};
+      const s=free?{...original}:c.profile?{...original,source:'role'}:{...original,...data.mapping[id][original.id],source:'reference'};
       check(named(patterns,s.pattern)&&actors.includes(s.actor)&&str(s.proof)&&typeof s.guard==='boolean','Incomplete step '+s.id);
       let needs=s.needs;
       const chain=rules.filter(r=>r.before===s.id).map(r=>({...r,when:r.title,question:r.trigger,alternative:'',guard:true,source:'constraint'}))
@@ -152,12 +153,12 @@ function createWorkflow(data) {
     return {...book,editions:[...book.editions.slice(0,-1),{...end,events:[...end.events,e]}]};
   }
   function variants(id){
-    const rules=data.rules[id];
+    const rules=conditions(id);
     return Array.from({length:1<<rules.length},(_,mask)=>rules.filter((_,i)=>mask&(1<<i)).map(r=>r.id));
   }
   function documentOf(g){
     const used=[...new Set(g.steps.map(s=>s.pattern))].map(k=>patterns[k]);
-    return {format:'koa.plan/1.0',edition:g.edition||1,id:g.c.id,title:g.c.title,domain:g.c.domain,trigger:g.c.hook,start:g.c.start,finish:g.c.finish,measure:g.c.measure,discussion:g.c.discussion,systems:g.c.systems,roles:g.c.roles,stages:g.c.stages,tests:g.c.tests,steps:g.steps,edges:g.edges,levels:g.rank,stats:g.stats,
+    return {...(g.c.profile?{profile:g.c.profile}:{}),format:'koa.plan/1.0',edition:g.edition||1,id:g.c.id,title:g.c.title,domain:g.c.domain,trigger:g.c.hook,start:g.c.start,finish:g.c.finish,measure:g.c.measure,discussion:g.c.discussion,systems:g.c.systems,roles:g.c.roles,stages:g.c.stages,tests:g.c.tests,steps:g.steps,edges:g.edges,levels:g.rank,stats:g.stats,
       patterns:used,principles:[...new Set(used.flatMap(m=>m.principles))].map(k=>principles[k]),
       operations:[...new Set(used.flatMap(m=>m.operations))].map(k=>operations[k])};
   }

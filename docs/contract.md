@@ -1,4 +1,4 @@
-# Workflow contracts · 1.0
+# Workflow contracts · 1.1
 
 ## Origin and boundary
 
@@ -8,7 +8,15 @@ Native tasks and workshop decisions share a stage. A native task may contribute 
 
 The pattern assignments, dependencies, evidence requirements, checkpoints, optional rules, starter recipes and site layout suggestions are authoring proposals. They do not certify a procedure. A reference workshop can have a closing debrief that waits for multiple threads. The dependency is a condition for completing the exercise. It grants no right to read a separate case or hold up unrelated real services.
 
-## Source model
+## Role exercises
+
+The [role files](../data/roles) use W001–W100 as stable IDs. Each contains a role, sector, audience, title, trigger, purpose, completion condition, measure, scope, steps and one optional interruption. The French fields describe the role, group and mission. The audience is a single editorial category. It grants no access rights.
+
+Each step defines its actor, station, pattern, evidence, prerequisites and confirmation flag. The exception adds a recovery action before the decision identified by `before`. [The loader](../src/roles.js) derives the people, entry points, return routes and three display stages. [The engine](../src/engine.js) compiles the new role cases and the original workshops separately from the underlying sources. Role task IDs belong to the exercise. The `origins` entries link to original workshop actors and decisions, with the type of correspondence preserved. See the [crosswalk](koali-roles.md).
+
+The CLI command `roles` lists the 100 entries. `list` and `matrix` keep the original workshop scope. Both collections support `plan` and `session`. For a direct browser link use a hash such as `#W031/D02` appended to the local HTML path.
+
+## Workshop source model
 
 | Field | Meaning |
 | --- | --- |

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "W015",
+    "code": "41221",
+    "label": "Enseignants / enseignantes au préscolaire et au primaire",
+    "people": 64000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/41221-enseignants-enseignantes-au-prescolaire-et-au-primaire"
+  },
+  {
+    "id": "W016",
+    "code": "41220",
+    "label": "Enseignants / enseignantes au secondaire",
+    "people": 46000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/41220-enseignants-enseignantes-au-secondaire"
+  },
+  {
+    "id": "W017",
+    "code": "42202",
+    "label": "Éducateurs / éducatrices de la petite enfance",
+    "people": 105000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/42202-aide-de-garderie-educative"
+  },
+  {
+    "id": "W019",
+    "code": "41200",
+    "label": "Professeurs / professeures et chargés / chargées de cours universitaires",
+    "people": 17000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/41200-professeurs-professeures-et-charges-chargees-de-cours-universitaires"
+  },
+  {
+    "id": "W021",
+    "code": "31301",
+    "label": "Infirmiers / infirmières",
+    "people": 75000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/31301-infirmiers-infirmieres"
+  },
+  {
+    "id": "W022",
+    "code": "31102",
+    "label": "Médecins omnipraticiens / omnipraticiennes et médecins de famille",
+    "people": 16000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/31102-medecins-omnipraticiens-omnipraticiennes-et-medecins-de-famille"
+  },
+  {
+    "id": "W023",
+    "code": "31100",
+    "label": "Spécialistes en médecine clinique et de laboratoire",
+    "people": 7000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/31100-specialistes-en-medecine-clinique-et-de-laboratoire"
+  },
+  {
+    "id": "W024",
+    "code": "33102",
+    "label": "Aides-infirmiers / aides-infirmières, aides-soignants / aides-soignantes et préposés / préposées aux bénéficiaires",
+    "people": 93000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/33102-aides-infirmiers-aides-infirmieres-aides-soignants-aides-soignantes-et-preposes-preposees-aux-beneficiaires"
+  },
+  {
+    "id": "W027",
+    "code": "31120",
+    "label": "Pharmaciens / pharmaciennes",
+    "people": 10000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/31120-pharmaciens-pharmaciennes"
+  },
+  {
+    "id": "W028",
+    "code": "41300",
+    "label": "Travailleurs sociaux / travailleuses sociales",
+    "people": 19000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/41300-travailleurs-sociaux-travailleuses-sociales"
+  },
+  {
+    "id": "W029",
+    "code": "44101",
+    "label": "Aides familiaux résidentiels / aides familiales résidentielles et aides de maintien à domicile",
+    "people": 13000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/44101-aides-familiaux-residentiels-aides-familiales-residentielles-et-aides-de-maintien-a-domicile"
+  },
+  {
+    "id": "W037",
+    "code": "42100",
+    "label": "Policiers / policières",
+    "people": 16000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/42100-policiers-policieres"
+  },
+  {
+    "id": "W038",
+    "code": "42101",
+    "label": "Pompiers / pompières",
+    "people": 6000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/42101-pompiers-pompieres"
+  },
+  {
+    "id": "W039",
+    "code": "41101",
+    "label": "Avocats / avocates et notaires",
+    "people": 28000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/41101-avocats-avocates-et-notaires"
+  },
+  {
+    "id": "W040",
+    "code": "41100",
+    "label": "Juges",
+    "people": 1000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/41100-juges"
+  },
+  {
+    "id": "W042",
+    "code": "64100",
+    "label": "Vendeurs / vendeuses et décorateurs-étalagistes / décoratrices-étalagistes - commerce de détail",
+    "people": 133000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/64100-conseiller-vendeur-conseillere-vendeuse-commerce-de-detail"
+  },
+  {
+    "id": "W043",
+    "code": "65100",
+    "label": "Caissiers / caissières",
+    "people": 95000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/65100-caissiers-caissieres"
+  },
+  {
+    "id": "W046",
+    "code": "65200",
+    "label": "Serveurs / serveuses d'aliments et de boissons",
+    "people": 21000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/65200-serveur-serveuse-service-des-aliments-et-boissons"
+  },
+  {
+    "id": "W047",
+    "code": "63200",
+    "label": "Cuisiniers / cuisinières",
+    "people": 54000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/63200-cuisiniers-cuisinieres"
+  },
+  {
+    "id": "W048",
+    "code": "64314",
+    "label": "Réceptionnistes d'hôtel",
+    "people": 3000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/64314-receptionnistes-dhotel"
+  },
+  {
+    "id": "W049",
+    "code": "65310",
+    "label": "Préposés / préposées à l'entretien ménager et au nettoyage",
+    "people": 69000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/65310-preposes-preposees-a-lentretien-menager-et-au-nettoyage"
+  },
+  {
+    "id": "W051",
+    "code": "13110",
+    "label": "Adjoints administratifs / adjointes administratives",
+    "people": 97000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/13110-adjoints-administratifs-adjointes-administratives"
+  },
+  {
+    "id": "W052",
+    "code": "14101",
+    "label": "Réceptionnistes",
+    "people": 24000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/14101-receptionnistes"
+  },
+  {
+    "id": "W053",
+    "code": "12200",
+    "label": "Techniciens / techniciennes en comptabilité et teneurs / teneuses de livres",
+    "people": 35000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/12200-techniciens-techniciennes-en-comptabilite-et-teneurs-teneuses-de-livres"
+  },
+  {
+    "id": "W054",
+    "code": "11100",
+    "label": "Vérificateurs / vérificatrices et comptables",
+    "people": 50000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/11100-chef-comptable"
+  },
+  {
+    "id": "W055",
+    "code": "13102",
+    "label": "Commis à la paye",
+    "people": 7000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/13102-commis-a-la-paye"
+  },
+  {
+    "id": "W056",
+    "code": "11200",
+    "label": "Professionnels / professionnelles en ressources humaines",
+    "people": 32000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/11200-professionnels-professionnelles-en-ressources-humaines"
+  },
+  {
+    "id": "W060",
+    "code": "12102",
+    "label": "Agents / agentes en approvisionnement et aux achats",
+    "people": 16000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/12102-agents-agentes-en-approvisionnement-et-aux-achats"
+  },
+  {
+    "id": "W063",
+    "code": "21300",
+    "label": "Ingénieurs civils / ingénieures civiles",
+    "people": 16000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/21300-ingenieurs-civils-ingenieures-civiles"
+  },
+  {
+    "id": "W065",
+    "code": "75110",
+    "label": "Aides et manœuvres en construction",
+    "people": 36000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/75110-aides-et-manoeuvres-en-construction"
+  },
+  {
+    "id": "W066",
+    "code": "72310",
+    "label": "Charpentiers-menuisiers / charpentières-menuisières",
+    "people": 48000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/72310-charpentiers-menuisiers-charpentieres-menuisieres"
+  },
+  {
+    "id": "W067",
+    "code": "72200",
+    "label": "Électriciens / électriciennes",
+    "people": 20000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/72200-electriciens-electriciennes"
+  },
+  {
+    "id": "W068",
+    "code": "72300",
+    "label": "Plombiers / plombières",
+    "people": 10000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/72300-plombiers-plombieres"
+  },
+  {
+    "id": "W071",
+    "code": "73300",
+    "label": "Conducteurs / conductrices de camions de transport",
+    "people": 108000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/73300-conducteurs-conductrices-de-camions-de-transport"
+  },
+  {
+    "id": "W072",
+    "code": "75201",
+    "label": "Chauffeurs-livreurs / chaffeuses-livreuses - livraison et de messagerie",
+    "people": 17000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/75201-chauffeurs-livreurs-chaffeuses-livreuses-livraison-et-de-messagerie"
+  },
+  {
+    "id": "W073",
+    "code": "73301",
+    "label": "Conducteurs / conductrices et opérateurs / opératrices de transports en commun",
+    "people": 26000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/73301-conducteurs-conductrices-et-operateurs-operatrices-de-transports-en-commun"
+  },
+  {
+    "id": "W075",
+    "code": "75101",
+    "label": "Manutentionnaires",
+    "people": 53000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/75101-ouvrier-ouvriere-d-entrepot-manutention"
+  },
+  {
+    "id": "W076",
+    "code": "14400",
+    "label": "Expéditeurs / expéditrices et réceptionnaires",
+    "people": 34000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/14400-expediteurs-expeditrices-et-receptionnaires"
+  },
+  {
+    "id": "W077",
+    "code": "72410",
+    "label": "Mécaniciens / mécaniciennes et réparateurs / réparatrices de véhicules motorisés",
+    "people": 42000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/72410-mecaniciens-mecaniciennes-et-reparateurs-reparatrices-de-vehicules-motorises"
+  },
+  {
+    "id": "W087",
+    "code": "51100",
+    "label": "Bibliothécaires",
+    "people": 1500,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/51100-bibliothecaires"
+  },
+  {
+    "id": "W093",
+    "code": "72311",
+    "label": "Ébénistes",
+    "people": 2500,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/72311-ebenistes"
+  },
+  {
+    "id": "W094",
+    "code": "21232",
+    "label": "Développeurs/développeuses et programmeurs/programmeuses de logiciels",
+    "people": 21000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/choix-carriere/emplois-avenir/explorer-emplois-avenir/21232-developpeurs-developpeuses-et-programmeurs-programmeuses-de-logiciels"
+  },
+  {
+    "id": "W095",
+    "code": "22221",
+    "label": "Agents / agentes de soutien aux utilisateurs",
+    "people": 16000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/22221-technicien-technicienne-de-bureau-de-depannage"
+  },
+  {
+    "id": "W100",
+    "code": "63101",
+    "label": "Courtiers immobiliers / courtières immobilières",
+    "people": 16000,
+    "year": 2024,
+    "source": "https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions/63101-courtiers-immobiliers-courtieres-immobilieres"
+  }
+]

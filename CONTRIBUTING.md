@@ -8,6 +8,8 @@ Start with a case that exposes a problem. Tell the story in one sentence, name t
 | --- | --- |
 | Reusable design rule or action | `data/principles.json` or `data/operations.json` |
 | Pattern, input requirements or recovery | `data/patterns.json` |
+| Role exercises and employment sources | `data/roles/W*.json`, `data/quebec-2024.json` and `src/roles.js` |
+| Role index and printable atlas | `tools/role-index.py`, `tools/atlas.py` and `src/directory.js` |
 | Reference decision, actor or link | `data/cases.json` and `data/mapping.json` |
 | Furniture pilot | `data/furniture.json` and `data/furniture-map.json` |
 | Optional case conditions | `data/rules.json` |

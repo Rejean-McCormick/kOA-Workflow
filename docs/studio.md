@@ -1,12 +1,20 @@
 # kOA Workflow Studio
 
-English edition 1.0 · A local design and rehearsal tool for organizing work across applications.
+English edition 1.1 with a bilingual directory · A local design and rehearsal tool for organizing work across applications.
 
 Open [kOA-Workflow-Studio.html](../kOA-Workflow-Studio.html) in a recent desktop browser. The file is self-contained. All data and fonts are included. You can use it offline without a server or a build step. The browser runs every role as a facilitator. Use fictional information only.
 
-## A two-minute trial
+## Explore 100 role workflows
 
-1. Choose **Try the shipping delay** in the furniture pilot. D16 waits for the dock booking, packing list and signed reinspection. D10 and D14 are already accepted.
+Choose **Index français** to switch the [role index](roles.md) and mission summaries. The detailed simulations use English. Search by role, task, application, ID or pattern. Pick **12 to try first** to sample different kinds of handoff, or **Koali links** to explore roles from the original workshops and related functions. The employment filter uses figures for whole occupational groups in Québec.
+
+Open **Brief** to see the trigger, expected result, privacy limits and measure. **Open** takes you to the current rehearsal. **Rehearse the interruption** activates R1 and opens the affected checkpoint. The change can reopen work that depends on the checkpoint. Use **Layout** to compare the stations and **History** to trace the consequences.
+
+Each role has one condition. **W039** follows a lawyer coordinating two versions of a letter. Try R1 before D06 and check for a tracked comment on the copy the recipient will see. **W062** tests the handoff to a new site crew when the relief lead is called away.
+
+## A two-minute workshop trial
+
+1. Select **100 roles → 14 workshops → 14 · Table 17 waits its turn**. Choose **Try the shipping delay** in the furniture pilot. D16 waits for the dock booking, packing list and signed reinspection. D10 and D14 are already accepted.
 2. Open D15, record how the hold was resolved, then use sample evidence and explicitly sign off as Judith. D16 becomes available. Accept the shipment step in the simulation.
 3. Reopen D13 and state what changed. D15 and D16 lose permission to proceed. The parallel packing record D14 and dock booking D10 survive. Open **History** to see why.
 4. Enable **The camera is on loan**. R4 enters before the repair. Compare the two designs under **Layout**. Inspect what Rémi needs from Judith and what should appear at the receiving station.
@@ -25,6 +33,8 @@ Open [kOA-Workflow-Studio.html](../kOA-Workflow-Studio.html) in a recent desktop
 
 | File or folder | Purpose |
 | --- | --- |
+| [kOA-Workflow-100.pdf](../kOA-Workflow-100.pdf) | Bilingual directory, 100 exercises and linked employment sources |
+| [data/roles](../data/roles) | Standalone English role workflows with French directory fields |
 | [Workflow-Codex.pdf](../Workflow-Codex.pdf) | 52-page design manual and indexed field reference |
 | [Workflow-Codex.md](../Workflow-Codex.md) | The same method and dictionaries as plain AI instructions |
 | [handouts](../handouts) | 14 baseline workshop PDFs, including conditions and debriefs |
@@ -49,7 +59,9 @@ Supply the Markdown codex and a workflow plan or exported AI brief. Use the foll
 The HTML build, CLI and engine tests use only Node.js built-ins. Tested with Node.js 24. From the repository root run
 
 ```sh
-node --test tests/engine.test.js
+npm run check
+node tools/cli.js roles
+node tools/cli.js plan W039 R1
 node tools/build.js kOA-Workflow-Studio.html
 node tools/cli.js list
 node tools/cli.js rules 14
@@ -63,9 +75,11 @@ node tools/cli.js mosaic
 
 CLI commands print their results to standard output. Redirect to a new file to keep a variant. Sessions and starter drafts open in Studio. Plans are analysis exports. For a reproducible historical run, retain the same release of the dictionaries and case files as the session.
 
-Optional publication tools use Python 3 with ReportLab for the codex and Node with Playwright and Chromium for the handouts. Set `CHROME_BIN` if supplying your own browser.
+Optional publication tools use Python 3 with ReportLab for both PDF books and Node with Playwright and Chromium for the handouts. Set `CHROME_BIN` if supplying your own browser.
 
 ```sh
+python3 tools/role-index.py
+python3 tools/atlas.py
 python3 tools/codex.py .
 node tools/handouts.js kOA-Workflow-Studio.html handouts
 ```

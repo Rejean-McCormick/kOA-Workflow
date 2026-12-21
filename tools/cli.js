@@ -6,7 +6,7 @@ const print=v=>process.stdout.write(JSON.stringify(v,null,2)+'\n');
 const csv=s=>'"'+String(s).replaceAll('"','""')+'"';
 const spec=rules=>({rules,inserts:[],custom:null});
 function active(id){
- const c=data.cases.find(x=>x.id===id||x.number===Number(id));
+ const c=data.roleCases.find(x=>x.id===id?.toUpperCase())||data.cases.find(x=>x.id===id||x.number===Number(id));
  if(!c)throw Error('Unknown workflow. Run list for the available IDs.');
  return c.id;
 }
@@ -28,7 +28,8 @@ function run(){
        }))
      }))
    });
-   case 'rules':return print(data.rules[active(subject)]);
+   case 'rules':return print(engine.compile(active(subject),spec([])).available);
+   case 'roles':return print(data.roleCases.map(({id,title,profile:p})=>({id,role:p.role,roleFr:p.roleFr,title,missionFr:p.missionFr,group:p.group,audience:p.audience,starter:p.starter,origins:p.origins})));
    case 'plan':return print(engine.documentOf(engine.compile(active(subject),spec(args))));
    case 'session':{
      const b=engine.fresh(active(subject));b.editions[0].spec.rules=args;
@@ -50,7 +51,7 @@ function run(){
      }
      break;
    }
-   default:throw Error('Use list, mosaic, rules <ID>, plan <ID> [R1 R2 ...], session <ID> [R1 R2 ...], draft <starter> [private shift review], replay <file.json> or matrix.');
+   default:throw Error('Use list, roles, mosaic, rules <ID>, plan <ID> [R1 R2 ...], session <ID> [R1 R2 ...], draft <starter> [private shift review], replay <file.json> or matrix.');
  }
 }
 try{run()}catch(e){console.error(e.message);process.exitCode=1}

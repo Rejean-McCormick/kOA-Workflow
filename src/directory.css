@@ -1,0 +1,27 @@
+
+.directory{margin-top:20px}
+.banner{background:linear-gradient(110deg,#173e44,#16594f);border-radius:18px;padding:27px 30px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.banner h1{color:white;font-size:clamp(30px,3.6vw,47px)}
+.banner p{margin:11px 0 0;color:#daf1ec;font-size:16px;max-width:670px}
+.banner .tag{color:var(--green);font-size:12px}
+.banner .actions{justify-content:end}
+.filters{display:grid;grid-template-columns:1.8fr 1fr auto;gap:14px;align-items:center;margin:15px 0 12px}
+.filters input[type=search],.filters select{height:44px;margin:0;padding:10px 14px}
+.chips button{border-radius:20px;padding:7px 14px}
+.rolegrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rolecard{background:white;display:flex;flex-direction:column;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 2px 3px #142e360e}
+.rolecard:hover{border-color:#5f9e8b}
+.rolecard .row:first-child{min-height:26px}
+.rolecard .tag{font-size:10.6px;letter-spacing:.065em}
+.rolecard h3{font-size:21px;line-height:1.2;letter-spacing:-.03em;margin:0}
+.rolecard p{margin:5px 0;color:#405d60}
+.rolecard .row:last-child{padding-top:10px;border-top:1px solid #e6ebe7}
+.rolecard .pill{white-space:nowrap}
+.openrole{padding:7px 12px;background:#eaf5ee;color:#006854;border:none}
+.openrole:hover{background:#dcf68d}
+.dirpager{min-height:42px;margin:9px 0}
+.dirpager button{padding:7px 12px}
+.scope-note{color:#38535a;font-size:14px;padding:10px 0;margin:0}
+@media(max-width:1030px){.rolegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.banner{padding:22px}.banner .actions{min-width:155px}}
+@media(max-width:730px){.banner{display:block;padding:18px}.banner .actions{margin-top:12px;justify-content:start}.filters{grid-template-columns:1fr auto;gap:10px}.filters input{grid-column:span 2}.rolegrid{grid-template-columns:1fr;gap:10px}.rolecard{gap:6px;padding:14px}.chips button{font-size:12px;padding:6px 10px}.directory{margin-top:12px}nav button{font-size:12px;padding:8px 5px}nav{overflow-x:auto}.filters select{min-width:0}.rolecard .row{flex-wrap:wrap}}
+@media(max-width:380px){nav button{font-size:11px;padding:7px 3px}.head nav{gap:0}.head .brand span{display:none}}
