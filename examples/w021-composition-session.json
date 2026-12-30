@@ -1,0 +1,216 @@
+{
+  "format": "koa.workflow/1.0",
+  "id": "custom",
+  "editions": [
+    {
+      "spec": {
+        "rules": [],
+        "inserts": [],
+        "custom": {
+          "title": "Handoff reuse · W021",
+          "hook": "Start K81-DEMO @ amendment-v2 within A @ amendment-v2.",
+          "finish": "The designated receiver acknowledges the current version, open work and next action; outgoing ownership persists until acceptance.",
+          "steps": [
+            {
+              "id": "L01",
+              "pattern": "M03",
+              "actor": "Outgoing nurse",
+              "place": "Orgo · Shift board · K81-DEMO → Scope register",
+              "needs": [],
+              "action": "Set the scope for K81-DEMO @ amendment-v2. Keep section versions separate: A @ amendment-v2.",
+              "proof": "Commission, work item, scope and explicit section-review rule.",
+              "guard": true,
+              "entry": "People expect different outcomes from the same assignment.",
+              "result": "The team can estimate the work against an agreed scope.",
+              "recovery": "If an addition is still under discussion, record it as a separate change request.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L02",
+              "pattern": "M22",
+              "actor": "Outgoing nurse",
+              "place": "Orgo · Shift board · K81-DEMO → Shift offer",
+              "needs": [
+                "L01"
+              ],
+              "action": "Record open work and the version for each scope item. A: Visit record review",
+              "proof": "Dated offer listing last accepted evidence, open work, holds and A @ amendment-v2.",
+              "guard": false,
+              "entry": "An intervention has just changed a case, an object or a result.",
+              "result": "Offer sent; Outgoing nurse retains responsibility until acceptance.",
+              "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L03",
+              "pattern": "M11",
+              "actor": "Outgoing nurse",
+              "place": "Orgo · Staffing · K81-DEMO → Coverage register",
+              "needs": [
+                "L02"
+              ],
+              "action": "Verify the designated incoming lead and permitted recovery candidate.",
+              "proof": "Explicit incoming designation DEMO-RECEIVER-MANDATE; standby DEMO-ALTERNATE-MANDATE.",
+              "guard": true,
+              "entry": "A defined task needs a qualified person to see it through.",
+              "result": "The task shows its owner and appears in that person’s worklist.",
+              "recovery": "If the person declines, return the task to the assignment queue with the reason.",
+              "visible": "Staffing roles only; no personal reasons on the shared board."
+            },
+            {
+              "id": "L04",
+              "pattern": "M32",
+              "actor": "Outgoing nurse",
+              "place": "Klinik · Restricted record · K81-DEMO → Last accepted record",
+              "needs": [
+                "L02"
+              ],
+              "action": "Compare the offer with the last accepted record and versions.",
+              "proof": "Verified cutoff, first open item and holds. A: Verified amendment reference / Fictional source revision reference",
+              "guard": true,
+              "entry": "A result and its checklist are ready for inspection.",
+              "result": "Conforming work moves to a decision and specific defects go back for correction.",
+              "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L05",
+              "pattern": "M29",
+              "actor": "Outgoing nurse",
+              "place": "Orgo · Shift board · K81-DEMO → Handoff review",
+              "needs": [
+                "L03",
+                "L04"
+              ],
+              "action": "Match coverage to the open work and retain the outgoing assignment.",
+              "proof": "Named receiver, verified cut-off and next reporting commitment.",
+              "guard": false,
+              "entry": "Several teams depend on a shared milestone or resource.",
+              "result": "The teams’ calendars show the same handover dates.",
+              "recovery": "If a delay affects other work, review dates with the teams that depend on it.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L06",
+              "pattern": "M27",
+              "actor": "Incoming nurse",
+              "place": "Orgo · Shift board · K81-DEMO → Accept shift",
+              "needs": [
+                "L05"
+              ],
+              "action": "Open K81-DEMO @ amendment-v2 and restate the first open item, versions, holds and next update before accepting.",
+              "proof": "Explicit receipt and acceptance for A @ amendment-v2.",
+              "guard": true,
+              "entry": "A shift change leaves work in progress and alerts to monitor.",
+              "result": "Accepted handoff transfers responsibility to the recorded receiver.",
+              "recovery": "If declined, return to Outgoing nurse at Orgo · Staffing · K81-DEMO → Refused handoff; no reassignment until the designated alternate accepts.",
+              "visible": "Assigned working roles only; review access in the real system."
+            }
+          ],
+          "composition": {
+            "format": "koa.compose/1.0",
+            "template": "handoff",
+            "title": "Handoff reuse · W021",
+            "outcome": "The designated receiver acknowledges the current version, open work and next action; outgoing ownership persists until acceptance.",
+            "workItem": "K81-DEMO",
+            "version": "amendment-v2",
+            "roles": {
+              "outgoing": "Outgoing nurse",
+              "incoming": "Incoming nurse",
+              "backup": "Designated relief nurse"
+            },
+            "channels": {
+              "operations": "Orgo · Shift board",
+              "plans": "Klinik · Restricted record",
+              "staffing": "Orgo · Staffing"
+            },
+            "scope": [
+              {
+                "id": "A",
+                "version": "amendment-v2",
+                "work": "Visit record review",
+                "evidence": {
+                  "progress": "Verified amendment reference",
+                  "plan": "Fictional source revision reference"
+                }
+              }
+            ],
+            "authority": {
+              "incoming": "DEMO-RECEIVER-MANDATE",
+              "backup": "DEMO-ALTERNATE-MANDATE"
+            },
+            "separateReview": true,
+            "interruptions": [
+              "handoff-refusal"
+            ]
+          }
+        }
+      },
+      "events": [
+        {
+          "type": "accept",
+          "id": "L01",
+          "actor": "Outgoing nurse",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Commission, work item, scope and explicit section-review rule."
+        },
+        {
+          "type": "accept",
+          "id": "L02",
+          "actor": "Outgoing nurse",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Dated offer listing last accepted evidence, open work, holds and A @ amendment-v2."
+        },
+        {
+          "type": "accept",
+          "id": "L03",
+          "actor": "Outgoing nurse",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Explicit incoming designation DEMO-RECEIVER-MANDATE; standby DEMO-ALTERNATE-MANDATE."
+        },
+        {
+          "type": "accept",
+          "id": "L04",
+          "actor": "Outgoing nurse",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Verified cutoff, first open item and holds. A: Verified amendment reference / Fictional source revision reference"
+        },
+        {
+          "type": "accept",
+          "id": "L05",
+          "actor": "Outgoing nurse",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Named receiver, verified cut-off and next reporting commitment."
+        },
+        {
+          "type": "block",
+          "id": "L06",
+          "actor": "Incoming nurse",
+          "confirmed": true,
+          "note": "Proposed receiver declines the fictional offer."
+        },
+        {
+          "type": "recover",
+          "id": "L06",
+          "actor": "Outgoing nurse",
+          "confirmed": true,
+          "note": "Explicit standby designation verified; outgoing ownership retained."
+        },
+        {
+          "type": "resume",
+          "id": "L06",
+          "actor": "Designated relief nurse",
+          "confirmed": true,
+          "note": "Alternate opens the same version and open work."
+        },
+        {
+          "type": "accept",
+          "id": "L06",
+          "actor": "Designated relief nurse",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Explicit receipt and acceptance for A @ amendment-v2."
+        }
+      ]
+    }
+  ]
+}

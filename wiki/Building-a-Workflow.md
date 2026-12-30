@@ -12,6 +12,14 @@ In **Studio**, open **Table 17 waits its turn**. This example starts with all fi
 
 **Compare 32 versions** shows all combinations of the five constraints. Selecting a row applies it. To add your own check, use **Insert a pattern**, pick an owner and set **Insert before** to an original decision. The new step inherits the incoming requirements. The original decision waits for it. Manual additions appear under **Extra steps** and remain in every comparison until you remove them.
 
+## Compose from explicit inputs
+
+Choose **Compose a workflow** in the role directory (or **Create → Compose from explicit inputs**). Select the street, W021 or W062 fictional example. Edit the JSON input with the intended outcome, named roles, channels, work item, scope and versions, evidence references, designations and selected interruptions. Generate and review the draft before opening it in Studio.
+
+Each generated step exposes its source decisions, work item, version and dependency reasons. Missing evidence is a review gap; a missing explicit designation blocks the corresponding authority checkpoint. Protected scope, dependencies, roles and checkpoints must be changed by recomposing the input; prose and station labels are editable before rehearsal. Keep the previous session before starting a new one.
+
+Open `examples/street-partial-session.json` through Files. A has a valid simulated notice while B lacks evidence; whole-street reopening waits. Open `examples/street-refusal-session.json` to see the outgoing owner retain assignment until a predesignated alternate confirms receipt. In `examples/street-correction-session.json`, a withdrawn finding creates a city-owned correction task and leaves independent evidence intact. The resident notice preview is a separate public field projection, not the full plan.
+
 ## Start a custom workflow
 
 Choose **Create**. For a starting point, select **Fulfil a custom order**, enable **Independent second review** and choose **Generate draft**. Open each proposed step to tailor its owner, station, evidence and recovery.

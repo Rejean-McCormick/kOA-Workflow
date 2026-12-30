@@ -25,3 +25,16 @@ Document the owner, date, case type, sample size, exclusions, baseline, proposed
 For software checks, run `npm run check`. The engine suite covers all 448 reference combinations, includes 672 attempts to proceed before a join was complete and checks 410 targeted reopenings. The 56 stress prompts are facilitator exercises and require separate review.
 
 Return to [Designing workstations](Designing-Workstations.md) or [Home](Home.md).
+
+
+<!-- orkestra-workflow-navigation-20261229:begin -->
+## 29 December 2026 — OrKestra navigation test scope
+
+The prepared bridge retained Workflow 1.2.1 source roles, patterns and engine. It passed 29 Workflow engine, role, composition, journey and embedded-controller tests plus five launcher navigation tests checking 309 models, all 100 W roles and 595 D links. The local standalone HTML was deterministically rebuilt from the reviewed snapshot. Tests use a Node DOM harness and local Python functions, not an actual Windows desktop/browser; verify the UI once after installing. They do not establish deployment, owner contract adoption, real assignment authority or production release acceptance.
+<!-- orkestra-workflow-navigation-20261229:end -->
+
+## 30 December 2026 — current local validation
+
+With Node.js 24, `npm test` passed all 34 tests. The suite includes two tests that check the five journeys for each role and replay all 500 through the existing engine.
+
+The Chromium smoke test opened the standalone Studio at `#W071/D03/orkestra`, selected D03 and showed **Return to OrKestra**. It also exercised the workshop and composition rehearsals. Run `node tools/composition-browser-smoke.js` from the project root with Playwright and Chromium. Set `CHROME_BIN` if supplying a local Chromium executable. These checks validate the local rehearsal and reference link. Owner authorization, native execution and production admission have separate gates.

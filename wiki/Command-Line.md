@@ -35,6 +35,19 @@ node tools/cli.js draft learning private shift review > teaching-session.json
 
 The five starter IDs are `delivery`, `publish`, `repair`, `learning` and `appeal`. Add any subset of `private`, `shift` and `review` to include a visibility check, a shift change or an independent review. Edit the proposed responsibilities in Studio.
 
+## Compose from explicit scenario inputs
+
+```sh
+node tools/cli.js compose examples/street-composition-input.json
+node tools/cli.js compose-plan examples/street-composition-input.json
+node tools/cli.js replay examples/street-correction-session.json
+node tools/cli.js public-notice examples/street-partial-session.json
+node tools/cli.js composition-groups
+node tools/composition-examples.js --check
+```
+
+The first command writes an importable generated-example session, the second a resolved graph with provenance. `public-notice` writes only the proposed public projection. The pattern groups count 595 baseline role decisions; generated examples remain outside the reference catalogue.
+
 ## Inspect a rehearsal
 
 ```sh

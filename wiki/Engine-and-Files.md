@@ -31,3 +31,10 @@ A session depends on its case and library version. Retain the matching project r
 After accepting the furniture shipment at D16, reopen D13. The system clears D13, D15 and D16. It would also clear D17 and D18 if already accepted. D10 and D14 have no dependency on D13 and retain their evidence.
 
 See [Simulation and recovery](Simulation-and-Recovery.md) for the exercise and [Command line](Command-Line.md) for automated replay.
+
+
+## Explicit-input generated examples
+
+Version 1.2 adds an optional composition input to a custom session. The protected graph is deterministically regenerated before replay. Its plan includes case and version, catalogue source references and dependency reasons. A recovery event is assigned to the pending task's named owner and requires explicit confirmation. A refused handoff and withdrawal of a published finding generate recovery tasks without erasing history. Generated sessions cannot be edited after rehearsal has begun; save a new input and draft instead. Legacy sessions remain supported.
+
+The public notice read model is separate from the full internal plan or session. Only the explicitly supplied public fields and display status are projected. This is not a production security boundary.

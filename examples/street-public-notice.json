@@ -1,0 +1,14 @@
+{
+  "format": "koa.public-notice/1.0",
+  "simulation": true,
+  "notices": [
+    {
+      "section": "A",
+      "noticeVersion": "A @ P2-A / notice 1",
+      "timing": "Monday, 4 pm (fictional)",
+      "access": "Section A open to vehicles and pedestrians after field confirmation.",
+      "feedback": "Konnaxion · My street → Feedback",
+      "status": "published in rehearsal"
+    }
+  ]
+}

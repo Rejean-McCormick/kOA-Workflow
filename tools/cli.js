@@ -35,10 +35,15 @@ function run(){
      const b=engine.fresh(active(subject));b.editions[0].spec.rules=args;
      engine.replay(b);return print(b);
    }
+   case 'compose':return print(engine.fresh('custom',engine.composeScenario(JSON.parse(fs.readFileSync(subject,'utf8')))));
+   case 'compose-plan':return print(engine.documentOf(engine.replay(engine.fresh('custom',engine.composeScenario(JSON.parse(fs.readFileSync(subject,'utf8')))))));
+   case 'composition-groups':return print(engine.compositionGroups());
+   case 'public-notice':return print(engine.publicNotice(engine.replay(JSON.parse(fs.readFileSync(subject,'utf8')))));
+   case 'session-plan':return print(engine.documentOf(engine.replay(JSON.parse(fs.readFileSync(subject,'utf8')))));
    case 'draft':return print(engine.fresh('custom',engine.compose(subject,args)));
    case 'replay':{
      const b=JSON.parse(fs.readFileSync(subject,'utf8')),g=engine.replay(b);
-     return print({edition:g.edition,workflow:g.c.title,complete:g.complete,accepted:g.done,ready:g.ready,status:Object.fromEntries(g.steps.map(s=>[s.id,engine.status(g,s.id)])),stats:g.stats});
+     return print({edition:g.edition,workflow:g.c.title,complete:g.complete,accepted:g.done,ready:g.ready,status:Object.fromEntries(g.steps.map(s=>[s.id,engine.status(g,s.id)])),stats:g.stats,...(g.c.generated?{handoffs:engine.handoffStatus(g),recoveries:g.recoveries,reviewGaps:g.c.generated.gaps}:{})});
    }
    case 'matrix':{
      const keys=['steps','roles','links','depth','relays','changes','joins','forks','guards'];
@@ -51,7 +56,7 @@ function run(){
      }
      break;
    }
-   default:throw Error('Use list, roles, mosaic, rules <ID>, plan <ID> [R1 R2 ...], session <ID> [R1 R2 ...], draft <starter> [private shift review], replay <file.json> or matrix.');
+   default:throw Error('Use list, roles, mosaic, rules <ID>, plan <ID> [R1 R2 ...], session <ID> [R1 R2 ...], draft <starter> [private shift review], replay <file.json> or matrix, compose <input.json>, compose-plan <input.json>, composition-groups, public-notice <session.json>, session-plan <session.json>.');
  }
 }
 try{run()}catch(e){console.error(e.message);process.exitCode=1}

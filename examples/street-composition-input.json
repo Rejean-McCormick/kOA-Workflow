@@ -1,0 +1,69 @@
+{
+  "format": "koa.compose/1.0",
+  "template": "street",
+  "title": "One street, two sections",
+  "outcome": "Residents confirm each approved notice; whole-street reopening waits for both sections. The shift has an accepted owner and the staffing concern has separate follow-up.",
+  "workItem": "CH-DEMO-17",
+  "version": "commission-v1",
+  "roles": {
+    "outgoing": "Alex · outgoing foreperson",
+    "incoming": "Morgan · proposed relief lead",
+    "backup": "Taylor · designated alternate",
+    "crew": "Section crew",
+    "engineer": "Plan engineer",
+    "inspector": "Section inspector",
+    "city": "Designated city official",
+    "resident": "Resident",
+    "union": "Union representative"
+  },
+  "channels": {
+    "operations": "Orgo",
+    "plans": "Orgo · Plan register",
+    "staffing": "Orgo · Staffing",
+    "public": "Konnaxion",
+    "union": "Private union channel"
+  },
+  "scope": [
+    {
+      "id": "A",
+      "version": "P2-A",
+      "work": "A12 progress and access check; confirm remaining tasks.",
+      "evidence": {
+        "progress": "A-PROGRESS-01",
+        "plan": "A-PLAN-P2",
+        "finding": "A-FINDING-01",
+        "access": "A-ACCESS-01"
+      },
+      "public": {
+        "timing": "Monday, 4 pm (fictional)",
+        "access": "Section A open to vehicles and pedestrians after field confirmation.",
+        "feedback": "Konnaxion · My street → Feedback"
+      }
+    },
+    {
+      "id": "B",
+      "version": "P1-B",
+      "work": "B12 waits for a separate progress submission.",
+      "evidence": {
+        "plan": "B-PLAN-P1"
+      },
+      "public": {
+        "timing": "Tuesday, 10 am (fictional)",
+        "access": "Section B open after its own field confirmation.",
+        "feedback": "Konnaxion · My street → Feedback"
+      }
+    }
+  ],
+  "authority": {
+    "incoming": "DEMO-COVERAGE-01",
+    "backup": "DEMO-COVERAGE-02",
+    "engineer": "DEMO-PLAN-MANDATE",
+    "inspector": "DEMO-INSPECTION-MANDATE",
+    "city": "DEMO-CITY-DESIGNATION"
+  },
+  "separateReview": true,
+  "interruptions": [
+    "handoff-refusal",
+    "finding-withdrawal"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "format": "koa.public-notice/1.0",
+  "simulation": true,
+  "notices": [
+    {
+      "section": "A",
+      "status": "correction pending — prior notice no longer valid"
+    }
+  ]
+}

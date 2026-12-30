@@ -1,0 +1,59 @@
+kOA-Workflow 1.2.1 consolidated verification
+
+
+> koa-workflow@1.2.1 check
+> npm test && node --check src/app.js && node --check src/engine.js && node --check src/directory.js && node --check src/roles.js && node --check src/composer.js && node --check src/composition-ui.js
+
+
+> koa-workflow@1.2.1 test
+> node --test tests/engine.test.js tests/repository.test.js tests/roles.test.js tests/composition.test.js tests/studio-runtime.test.js
+
+✔ Explicit inputs compose deterministic protected steps, scope and source-grounded dependency reasons (22.726229ms)
+✔ Partial scope review advances A only, and public projection excludes internal records (48.734216ms)
+✔ Withdrawing A invalidates only its dependents, creates correction, and blocks stale republication (47.539829ms)
+✔ When B was already published, withdrawing A preserves B and never leaks union notes (20.58388ms)
+✔ Refusal retains outgoing ownership until an authorized alternate explicitly accepts (19.063568ms)
+✔ Explicit designation gaps fail closed; invalid graph or actor edits are rejected (29.85113ms)
+✔ Same refusal mechanism is reusable for W021 and W062 without clinical or staffing disclosure (1.966264ms)
+✔ Generated artifacts rebuild byte-for-byte and remain CLI-readable (589.082994ms)
+✔ Catalog covers 8 families, 60 patterns, 40 principles and 80 operations without dangling links (10.225574ms)
+✔ 14 case files match their actors, stages, 170 evidence records, 56 stress tests and 70 rules (7.888457ms)
+✔ All 448 distinct compositions reach completion and enforce every join and dependency (1730.697152ms)
+ℹ 448 dependency graphs, 6560 acceptances, 672 joins checked one prerequisite early.
+✔ Reopening each baseline and fully constrained step clears exactly its dependent work (93.941464ms)
+ℹ 410 reopenings checked against an independent traversal.
+✔ Each of the 70 rule additions and removals preserves evidence outside the affected branch (72.295318ms)
+✔ Insert and remove a custom checkpoint immediately before the D05 join (4.059038ms)
+✔ Rules and custom inserts at one anchor form an ordered chain after both original inputs (1.288241ms)
+✔ Custom parallel work survives pauses, branch edits, rework and a JSON history round trip (3.84791ms)
+✔ Invalid custom graphs reject cycles, missing IDs, duplicate IDs and malformed links (1.615856ms)
+✔ Invalid configurations cannot assign an unknown owner, bypass a join or add unknown rules (1.825963ms)
+✔ Actor ownership, evidence and explicit checkpoint confirmation are mandatory on replay (3.205102ms)
+✔ Imported history is validated from its first edition, including size and format limits (1.729657ms)
+✔ Five outcomes each generate eight functional draft configurations (25.100197ms)
+✔ The loading dock example holds release while the other 23 tables are packed (2.946422ms)
+✔ The offline application rebuilds byte for byte (356.851152ms)
+✔ GitHub description fits and all local documentation links resolve (6.615012ms)
+✔ Wiki navigation covers all pages in portable and owner-specific exports (2.670415ms)
+✔ All 14 wiki exercises refer to the correct rule and anchor (0.734508ms)
+✔ CLI regenerates the checked-in examples and validates saved sessions (1132.787427ms)
+✔ 100 different lead roles, missions and triggers across 10 sectors (7.039502ms)
+✔ Every Koali participant has a trace to the original workshop and its decisions (3.251782ms)
+✔ Every role workflow completes with and without its optional disruption (177.134966ms)
+ℹ 1290 accepted steps, 158 joins, 1250 premature releases rejected across 200 runs.
+✔ Each disruption invalidates only its target and dependent decisions (50.850755ms)
+✔ Embedded Studio script renders baseline, generated workflow, public projection and recovery controllers (217.641988ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2287.417692
+
+Index check: Verified 100 roles, 44 Québec profiles and 73 workshop appearances.
+Composition artifacts: 11 verified byte for byte.
+Both owner utilities were compared byte for byte with both snapshots, not executed.
+The 16 PDF and 2 PNG resources omitted by the project snapshot were compared with the 1.1.0 baseline.
+No remote operations or real browser verification were performed.

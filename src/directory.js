@@ -20,9 +20,9 @@ function matchingCases(){
 }
 function directory(){
  return `<div class="directory">
- <section class="banner"><div><div class="tag">kOA-Workflow &nbsp; / &nbsp; 1.1 &nbsp; / &nbsp; ${tr('Role library','Bibliothèque de rôles')}</div>
- <h1>${tr('100 roles, 100 workflows','100 rôles, 100 parcours')}</h1>
- <p>${tr('Choose a role, follow the handoffs and see what changes when work is interrupted.','Choisissez un rôle, suivez les relais et simulez un imprévu. Les parcours détaillés sont en anglais.')}</p></div>
+ <section class="banner"><div><div class="tag">kOA-Workflow &nbsp; / &nbsp; 1.2.1 &nbsp; / &nbsp; ${tr('Role library','Bibliothèque de rôles')}</div>
+ <h1>${tr('100 roles, 500 journeys','100 rôles, 500 parcours')}</h1>
+ <p>${tr('Choose a role, follow the handoffs and see what changes when work is interrupted.','Choisissez un rôle, suivez les relais et simulez un imprévu. Chaque rôle propose cinq exercices.')}</p></div>
  <div class="actions">${btn('directoryLang',tr('Index français','English index'),'','bright')+btn('cases',tr('14 workshops ↗','14 ateliers ↗'),'','ghost')}</div></section>
  <div class="filters"><input type="search" id="findRole" aria-label="Role search" placeholder="${tr('Search roles, tasks or apps…','Rôle, tâche ou application…')}" value="${esc(dirQuery)}">
  <select id="roleGroup" aria-label="Sector">${opt('',tr('All 10 sectors','Les 10 secteurs'))+dirGroups.map(([a,b])=>opt(a,tr(a,b),dirGroup===a)).join('')}</select>
@@ -44,7 +44,7 @@ function roleResults(){
    return `<article class="rolecard"><div class="row"><span class="tag accent">${p.id} · ${esc(tr(p.group,p.groupFr))}</span>${label?pill(label,'guard'):''}</div>
    <div><h3>${esc(tr(p.role,p.roleFr))}</h3><p>${esc(tr(c.title,p.missionFr))}</p></div>
    <div class="row"><small>${c.steps.length} ${tr('steps','étapes')} · ${c.roles.length} ${tr('roles','rôles')}</small>
-   <div class="actions">${btn('profile',tr('Brief','Fiche'),c.id,'quiet')+btn('case',tr('Open →','Ouvrir →'),c.id,'openrole')}</div></div></article>`
+   <div class="actions">${btn('jBrowse',tr('5 journeys','5 parcours'),c.id,'openrole')+btn('profile',tr('Brief','Fiche'),c.id,'quiet')+btn('case',tr('Open →','Ouvrir →'),c.id,'openrole')}</div></div></article>`
  }).join('')}</div>`+(total>6?pager:'')+(total?'':`<div class="panel">${btn('directoryClear',tr('No matches · Clear filters','Aucun résultat · Effacer les filtres'))}</div>`)
 }
 function roleSources(c){

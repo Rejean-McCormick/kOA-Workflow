@@ -1,0 +1,650 @@
+{
+  "format": "koa.workflow/1.0",
+  "id": "custom",
+  "editions": [
+    {
+      "spec": {
+        "rules": [],
+        "inserts": [],
+        "custom": {
+          "title": "One street, two sections",
+          "hook": "Start CH-DEMO-17 @ commission-v1 within A @ P2-A; B @ P1-B.",
+          "finish": "Residents confirm each approved notice; whole-street reopening waits for both sections. The shift has an accepted owner and the staffing concern has separate follow-up.",
+          "steps": [
+            {
+              "id": "L01",
+              "pattern": "M03",
+              "actor": "Alex · outgoing foreperson",
+              "place": "Orgo · CH-DEMO-17 → Scope register",
+              "needs": [],
+              "action": "Set the scope for CH-DEMO-17 @ commission-v1. Keep section versions separate: A @ P2-A; B @ P1-B.",
+              "proof": "Commission, work item, scope and explicit section-review rule.",
+              "guard": true,
+              "entry": "People expect different outcomes from the same assignment.",
+              "result": "The team can estimate the work against an agreed scope.",
+              "recovery": "If an addition is still under discussion, record it as a separate change request.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L02",
+              "pattern": "M22",
+              "actor": "Alex · outgoing foreperson",
+              "place": "Orgo · CH-DEMO-17 → Shift offer",
+              "needs": [
+                "L01"
+              ],
+              "action": "Record open work and the version for each scope item. A: A12 progress and access check; confirm remaining tasks.; B: B12 waits for a separate progress submission.",
+              "proof": "Dated offer listing last accepted evidence, open work, holds and A @ P2-A; B @ P1-B.",
+              "guard": false,
+              "entry": "An intervention has just changed a case, an object or a result.",
+              "result": "Offer sent; Alex · outgoing foreperson retains responsibility until acceptance.",
+              "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L03",
+              "pattern": "M11",
+              "actor": "Alex · outgoing foreperson",
+              "place": "Orgo · Staffing · CH-DEMO-17 → Coverage register",
+              "needs": [
+                "L02"
+              ],
+              "action": "Verify the designated incoming lead and permitted recovery candidate.",
+              "proof": "Explicit incoming designation DEMO-COVERAGE-01; standby DEMO-COVERAGE-02.",
+              "guard": true,
+              "entry": "A defined task needs a qualified person to see it through.",
+              "result": "The task shows its owner and appears in that person’s worklist.",
+              "recovery": "If the person declines, return the task to the assignment queue with the reason.",
+              "visible": "Staffing roles only; no personal reasons on the shared board."
+            },
+            {
+              "id": "L04",
+              "pattern": "M32",
+              "actor": "Alex · outgoing foreperson",
+              "place": "Orgo · Plan register · CH-DEMO-17 → Last accepted record",
+              "needs": [
+                "L02"
+              ],
+              "action": "Compare the offer with the last accepted record and versions.",
+              "proof": "Verified cutoff, first open item and holds. A: A-PROGRESS-01 / A-PLAN-P2; B: progress reference missing / B-PLAN-P1",
+              "guard": true,
+              "entry": "A result and its checklist are ready for inspection.",
+              "result": "Conforming work moves to a decision and specific defects go back for correction.",
+              "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L05",
+              "pattern": "M29",
+              "actor": "Alex · outgoing foreperson",
+              "place": "Orgo · CH-DEMO-17 → Handoff review",
+              "needs": [
+                "L03",
+                "L04"
+              ],
+              "action": "Match coverage to the open work and retain the outgoing assignment.",
+              "proof": "Named receiver, verified cut-off and next reporting commitment.",
+              "guard": false,
+              "entry": "Several teams depend on a shared milestone or resource.",
+              "result": "The teams’ calendars show the same handover dates.",
+              "recovery": "If a delay affects other work, review dates with the teams that depend on it.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L06",
+              "pattern": "M27",
+              "actor": "Morgan · proposed relief lead",
+              "place": "Orgo · CH-DEMO-17 → Accept shift",
+              "needs": [
+                "L05"
+              ],
+              "action": "Open CH-DEMO-17 @ commission-v1 and restate the first open item, versions, holds and next update before accepting.",
+              "proof": "Explicit receipt and acceptance for A @ P2-A; B @ P1-B.",
+              "guard": true,
+              "entry": "A shift change leaves work in progress and alerts to monitor.",
+              "result": "Accepted handoff transfers responsibility to the recorded receiver.",
+              "recovery": "If declined, return to Alex · outgoing foreperson at Orgo · Staffing · CH-DEMO-17 → Refused handoff; no reassignment until the designated alternate accepts.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L07",
+              "pattern": "M17",
+              "actor": "Section crew",
+              "place": "Orgo · CH-DEMO-17 → A / Crew progress",
+              "needs": [
+                "L01"
+              ],
+              "action": "Record observed progress only for A @ P2-A.",
+              "proof": "Dated scope-specific progress record. Candidate reference: A-PROGRESS-01. Verify it; presence is not acceptance.",
+              "guard": false,
+              "entry": "A decision depends on facts that someone must gather in the field.",
+              "result": "The team can interpret the observations in context.",
+              "recovery": "If a value looks unlikely, preserve the original reading and repeat the measurement.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L08",
+              "pattern": "M22",
+              "actor": "Alex · outgoing foreperson",
+              "place": "Orgo · CH-DEMO-17 → A / Progress submission",
+              "needs": [
+                "L07"
+              ],
+              "action": "Submit section A @ P2-A progress and retain the source observation.",
+              "proof": "Progress submission linked to A @ P2-A.",
+              "guard": false,
+              "entry": "An intervention has just changed a case, an object or a result.",
+              "result": "Another person can reconstruct the intervention from the case file.",
+              "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L09",
+              "pattern": "M38",
+              "actor": "Plan engineer",
+              "place": "Orgo · Plan register · CH-DEMO-17 → A / Plan register",
+              "needs": [
+                "L01"
+              ],
+              "action": "Identify and verify the applicable revision for A @ P2-A. Do not extend its authority.",
+              "proof": "Approved plan source and effective scope. Candidate reference: A-PLAN-P2. Verify it; presence is not acceptance.",
+              "guard": true,
+              "entry": "A claim that may influence a decision relies on a secondhand reference.",
+              "result": "The verified fact can inform the decision within the limits of its source.",
+              "recovery": "If the source cannot be found, mark the claim as uncertain and seek independent confirmation.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L10",
+              "pattern": "M32",
+              "actor": "Section inspector",
+              "place": "Orgo · CH-DEMO-17 → A / Finding",
+              "needs": [
+                "L08",
+                "L09"
+              ],
+              "action": "Record a separate finding for A @ P2-A and hold discrepant evidence.",
+              "proof": "Dated finding citing the submitted progress and approved plan. Candidate reference: A-FINDING-01. Verify it; presence is not acceptance.",
+              "guard": true,
+              "entry": "A result and its checklist are ready for inspection.",
+              "result": "Conforming work moves to a decision and specific defects go back for correction.",
+              "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L11",
+              "pattern": "M17",
+              "actor": "Section crew",
+              "place": "Orgo · CH-DEMO-17 → B / Crew progress",
+              "needs": [
+                "L01"
+              ],
+              "action": "Record observed progress only for B @ P1-B.",
+              "proof": "Dated scope-specific progress record. Missing reference: obtain evidence before confirming.",
+              "guard": false,
+              "entry": "A decision depends on facts that someone must gather in the field.",
+              "result": "The team can interpret the observations in context.",
+              "recovery": "If a value looks unlikely, preserve the original reading and repeat the measurement.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L12",
+              "pattern": "M22",
+              "actor": "Alex · outgoing foreperson",
+              "place": "Orgo · CH-DEMO-17 → B / Progress submission",
+              "needs": [
+                "L11"
+              ],
+              "action": "Submit section B @ P1-B progress and retain the source observation.",
+              "proof": "Progress submission linked to B @ P1-B.",
+              "guard": false,
+              "entry": "An intervention has just changed a case, an object or a result.",
+              "result": "Another person can reconstruct the intervention from the case file.",
+              "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L13",
+              "pattern": "M38",
+              "actor": "Plan engineer",
+              "place": "Orgo · Plan register · CH-DEMO-17 → B / Plan register",
+              "needs": [
+                "L01"
+              ],
+              "action": "Identify and verify the applicable revision for B @ P1-B. Do not extend its authority.",
+              "proof": "Approved plan source and effective scope. Candidate reference: B-PLAN-P1. Verify it; presence is not acceptance.",
+              "guard": true,
+              "entry": "A claim that may influence a decision relies on a secondhand reference.",
+              "result": "The verified fact can inform the decision within the limits of its source.",
+              "recovery": "If the source cannot be found, mark the claim as uncertain and seek independent confirmation.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L14",
+              "pattern": "M32",
+              "actor": "Section inspector",
+              "place": "Orgo · CH-DEMO-17 → B / Finding",
+              "needs": [
+                "L12",
+                "L13"
+              ],
+              "action": "Record a separate finding for B @ P1-B and hold discrepant evidence.",
+              "proof": "Dated finding citing the submitted progress and approved plan. Missing reference: obtain evidence before confirming.",
+              "guard": true,
+              "entry": "A result and its checklist are ready for inspection.",
+              "result": "Conforming work moves to a decision and specific defects go back for correction.",
+              "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L15",
+              "pattern": "M35",
+              "actor": "Designated city official",
+              "place": "Orgo · CH-DEMO-17 → A / City review",
+              "needs": [
+                "L10"
+              ],
+              "action": "Review proposed reopening for A @ P2-A only. Record a distinct municipal authorization.",
+              "proof": "Explicit municipal decision naming the section, conditions and version.",
+              "guard": true,
+              "entry": "The next step requires clearance from an authorized person.",
+              "result": "The designated team can proceed within the approved limits.",
+              "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L16",
+              "pattern": "M50",
+              "actor": "Section crew",
+              "place": "Orgo · CH-DEMO-17 → A / Access observation",
+              "needs": [
+                "L15"
+              ],
+              "action": "Confirm actual access for A @ P2-A after authorization. Record observed time and access modes.",
+              "proof": "Dated field observation. Candidate reference: A-ACCESS-01. Verify it; presence is not acceptance.",
+              "guard": true,
+              "entry": "An interruption has made a service unavailable and a recovery option is ready.",
+              "result": "Users receive a recovery notice with any remaining limits.",
+              "recovery": "If the test fails, reactivate the fallback procedure and preserve the pending queue.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L17",
+              "pattern": "M24",
+              "actor": "Designated city official",
+              "place": "Konnaxion · CH-DEMO-17 → A / Public preview",
+              "needs": [
+                "L15",
+                "L16"
+              ],
+              "action": "Prepare only the approved section, timing, access and feedback route.",
+              "proof": "Preview matches the decision and observation; no staffing or union records.",
+              "guard": true,
+              "entry": "People with specific needs must be able to understand an approved result.",
+              "result": "An adapted version is ready for the chosen channel.",
+              "recovery": "If simplification changes the meaning, restore the precise term and explain it.",
+              "visible": "Proposed public fields only: section, timing, access, feedback route."
+            },
+            {
+              "id": "L18",
+              "pattern": "M48",
+              "actor": "Designated city official",
+              "place": "Konnaxion · CH-DEMO-17 → A / Publish notice",
+              "needs": [
+                "L17"
+              ],
+              "action": "Publish a versioned notice for A @ P2-A and verify its public view.",
+              "proof": "Notice version and confirmation of the projected public fields.",
+              "guard": true,
+              "entry": "An approved version is ready to replace the one on a publishing channel.",
+              "result": "The publication register shows the current version and when it went live.",
+              "recovery": "If publication is incomplete, restore the most recent approved version that remains valid.",
+              "visible": "Public notice allowlist only; no staff notes, evidence notes or union records."
+            },
+            {
+              "id": "L19",
+              "pattern": "M36",
+              "actor": "Resident",
+              "place": "Konnaxion · CH-DEMO-17 → A / Resident notice",
+              "needs": [
+                "L18"
+              ],
+              "action": "Open the dated notice and confirm the stated access and feedback route.",
+              "proof": "Resident receipt for A and notice version.",
+              "guard": true,
+              "entry": "A recipient has a deliverable and agreed acceptance criteria.",
+              "result": "The recipient can use accepted items while each outstanding concern gets a separate follow-up.",
+              "recovery": "If a defect prevents acceptance, explain the refusal and agree on a date for another review.",
+              "visible": "Public notice fields only."
+            },
+            {
+              "id": "L20",
+              "pattern": "M35",
+              "actor": "Designated city official",
+              "place": "Orgo · CH-DEMO-17 → B / City review",
+              "needs": [
+                "L14"
+              ],
+              "action": "Review proposed reopening for B @ P1-B only. Record a distinct municipal authorization.",
+              "proof": "Explicit municipal decision naming the section, conditions and version.",
+              "guard": true,
+              "entry": "The next step requires clearance from an authorized person.",
+              "result": "The designated team can proceed within the approved limits.",
+              "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L21",
+              "pattern": "M50",
+              "actor": "Section crew",
+              "place": "Orgo · CH-DEMO-17 → B / Access observation",
+              "needs": [
+                "L20"
+              ],
+              "action": "Confirm actual access for B @ P1-B after authorization. Record observed time and access modes.",
+              "proof": "Dated field observation. Missing reference: obtain evidence before confirming.",
+              "guard": true,
+              "entry": "An interruption has made a service unavailable and a recovery option is ready.",
+              "result": "Users receive a recovery notice with any remaining limits.",
+              "recovery": "If the test fails, reactivate the fallback procedure and preserve the pending queue.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L22",
+              "pattern": "M24",
+              "actor": "Designated city official",
+              "place": "Konnaxion · CH-DEMO-17 → B / Public preview",
+              "needs": [
+                "L20",
+                "L21"
+              ],
+              "action": "Prepare only the approved section, timing, access and feedback route.",
+              "proof": "Preview matches the decision and observation; no staffing or union records.",
+              "guard": true,
+              "entry": "People with specific needs must be able to understand an approved result.",
+              "result": "An adapted version is ready for the chosen channel.",
+              "recovery": "If simplification changes the meaning, restore the precise term and explain it.",
+              "visible": "Proposed public fields only: section, timing, access, feedback route."
+            },
+            {
+              "id": "L23",
+              "pattern": "M48",
+              "actor": "Designated city official",
+              "place": "Konnaxion · CH-DEMO-17 → B / Publish notice",
+              "needs": [
+                "L22"
+              ],
+              "action": "Publish a versioned notice for B @ P1-B and verify its public view.",
+              "proof": "Notice version and confirmation of the projected public fields.",
+              "guard": true,
+              "entry": "An approved version is ready to replace the one on a publishing channel.",
+              "result": "The publication register shows the current version and when it went live.",
+              "recovery": "If publication is incomplete, restore the most recent approved version that remains valid.",
+              "visible": "Public notice allowlist only; no staff notes, evidence notes or union records."
+            },
+            {
+              "id": "L24",
+              "pattern": "M36",
+              "actor": "Resident",
+              "place": "Konnaxion · CH-DEMO-17 → B / Resident notice",
+              "needs": [
+                "L23"
+              ],
+              "action": "Open the dated notice and confirm the stated access and feedback route.",
+              "proof": "Resident receipt for B and notice version.",
+              "guard": true,
+              "entry": "A recipient has a deliverable and agreed acceptance criteria.",
+              "result": "The recipient can use accepted items while each outstanding concern gets a separate follow-up.",
+              "recovery": "If a defect prevents acceptance, explain the refusal and agree on a date for another review.",
+              "visible": "Public notice fields only."
+            },
+            {
+              "id": "L25",
+              "pattern": "M35",
+              "actor": "Designated city official",
+              "place": "Orgo · CH-DEMO-17 → Street-wide reopening",
+              "needs": [
+                "L16",
+                "L21"
+              ],
+              "action": "Review whole-street reopening only when all sections have confirmed access.",
+              "proof": "Distinct whole-street decision citing every section and version.",
+              "guard": true,
+              "entry": "The next step requires clearance from an authorized person.",
+              "result": "The designated team can proceed within the approved limits.",
+              "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+              "visible": "Assigned working roles only; review access in the real system."
+            },
+            {
+              "id": "L26",
+              "pattern": "M46",
+              "actor": "Union representative",
+              "place": "Private union channel · CH-DEMO-17 → Private staffing concern",
+              "needs": [
+                "L01"
+              ],
+              "action": "Record the staffing concern in its separate channel. Share only an appropriate coverage outcome with authorized roles.",
+              "proof": "Private union follow-up and named next owner.",
+              "guard": false,
+              "entry": "Someone requests a review of a decision that affects them.",
+              "result": "Private follow-up recorded independently of reopening.",
+              "recovery": "If the reviewer took part in the original decision, reassign the review.",
+              "visible": "Union representatives and authorized participants only; never part of the public notice."
+            }
+          ],
+          "composition": {
+            "format": "koa.compose/1.0",
+            "template": "street",
+            "title": "One street, two sections",
+            "outcome": "Residents confirm each approved notice; whole-street reopening waits for both sections. The shift has an accepted owner and the staffing concern has separate follow-up.",
+            "workItem": "CH-DEMO-17",
+            "version": "commission-v1",
+            "roles": {
+              "outgoing": "Alex · outgoing foreperson",
+              "incoming": "Morgan · proposed relief lead",
+              "backup": "Taylor · designated alternate",
+              "crew": "Section crew",
+              "engineer": "Plan engineer",
+              "inspector": "Section inspector",
+              "city": "Designated city official",
+              "resident": "Resident",
+              "union": "Union representative"
+            },
+            "channels": {
+              "operations": "Orgo",
+              "plans": "Orgo · Plan register",
+              "staffing": "Orgo · Staffing",
+              "public": "Konnaxion",
+              "union": "Private union channel"
+            },
+            "scope": [
+              {
+                "id": "A",
+                "version": "P2-A",
+                "work": "A12 progress and access check; confirm remaining tasks.",
+                "evidence": {
+                  "progress": "A-PROGRESS-01",
+                  "plan": "A-PLAN-P2",
+                  "finding": "A-FINDING-01",
+                  "access": "A-ACCESS-01"
+                },
+                "public": {
+                  "timing": "Monday, 4 pm (fictional)",
+                  "access": "Section A open to vehicles and pedestrians after field confirmation.",
+                  "feedback": "Konnaxion · My street → Feedback"
+                }
+              },
+              {
+                "id": "B",
+                "version": "P1-B",
+                "work": "B12 waits for a separate progress submission.",
+                "evidence": {
+                  "plan": "B-PLAN-P1"
+                },
+                "public": {
+                  "timing": "Tuesday, 10 am (fictional)",
+                  "access": "Section B open after its own field confirmation.",
+                  "feedback": "Konnaxion · My street → Feedback"
+                }
+              }
+            ],
+            "authority": {
+              "incoming": "DEMO-COVERAGE-01",
+              "backup": "DEMO-COVERAGE-02",
+              "engineer": "DEMO-PLAN-MANDATE",
+              "inspector": "DEMO-INSPECTION-MANDATE",
+              "city": "DEMO-CITY-DESIGNATION"
+            },
+            "separateReview": true,
+            "interruptions": [
+              "handoff-refusal",
+              "finding-withdrawal"
+            ]
+          }
+        }
+      },
+      "events": [
+        {
+          "type": "accept",
+          "id": "L01",
+          "actor": "Alex · outgoing foreperson",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Commission, work item, scope and explicit section-review rule."
+        },
+        {
+          "type": "accept",
+          "id": "L02",
+          "actor": "Alex · outgoing foreperson",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Dated offer listing last accepted evidence, open work, holds and A @ P2-A; B @ P1-B."
+        },
+        {
+          "type": "accept",
+          "id": "L03",
+          "actor": "Alex · outgoing foreperson",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Explicit incoming designation DEMO-COVERAGE-01; standby DEMO-COVERAGE-02."
+        },
+        {
+          "type": "accept",
+          "id": "L04",
+          "actor": "Alex · outgoing foreperson",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Verified cutoff, first open item and holds. A: A-PROGRESS-01 / A-PLAN-P2; B: progress reference missing / B-PLAN-P1"
+        },
+        {
+          "type": "accept",
+          "id": "L05",
+          "actor": "Alex · outgoing foreperson",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Named receiver, verified cut-off and next reporting commitment."
+        },
+        {
+          "type": "accept",
+          "id": "L07",
+          "actor": "Section crew",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Dated scope-specific progress record. Candidate reference: A-PROGRESS-01. Verify it; presence is not acceptance."
+        },
+        {
+          "type": "accept",
+          "id": "L08",
+          "actor": "Alex · outgoing foreperson",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Progress submission linked to A @ P2-A."
+        },
+        {
+          "type": "accept",
+          "id": "L09",
+          "actor": "Plan engineer",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Approved plan source and effective scope. Candidate reference: A-PLAN-P2. Verify it; presence is not acceptance."
+        },
+        {
+          "type": "accept",
+          "id": "L10",
+          "actor": "Section inspector",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Dated finding citing the submitted progress and approved plan. Candidate reference: A-FINDING-01. Verify it; presence is not acceptance."
+        },
+        {
+          "type": "accept",
+          "id": "L13",
+          "actor": "Plan engineer",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Approved plan source and effective scope. Candidate reference: B-PLAN-P1. Verify it; presence is not acceptance."
+        },
+        {
+          "type": "accept",
+          "id": "L15",
+          "actor": "Designated city official",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Explicit municipal decision naming the section, conditions and version."
+        },
+        {
+          "type": "accept",
+          "id": "L16",
+          "actor": "Section crew",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Dated field observation. Candidate reference: A-ACCESS-01. Verify it; presence is not acceptance."
+        },
+        {
+          "type": "accept",
+          "id": "L17",
+          "actor": "Designated city official",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Preview matches the decision and observation; no staffing or union records."
+        },
+        {
+          "type": "accept",
+          "id": "L18",
+          "actor": "Designated city official",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Notice version and confirmation of the projected public fields."
+        },
+        {
+          "type": "accept",
+          "id": "L19",
+          "actor": "Resident",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Resident receipt for A and notice version."
+        },
+        {
+          "type": "block",
+          "id": "L06",
+          "actor": "Morgan · proposed relief lead",
+          "confirmed": true,
+          "note": "The proposed relief lead declines the shift in this fictional rehearsal."
+        },
+        {
+          "type": "recover",
+          "id": "L06",
+          "actor": "Alex · outgoing foreperson",
+          "confirmed": true,
+          "note": "Standby designation DEMO-COVERAGE-02 verified; offer redirected, outgoing owner retained."
+        },
+        {
+          "type": "resume",
+          "id": "L06",
+          "actor": "Taylor · designated alternate",
+          "confirmed": true,
+          "note": "Designated alternate opened the same work item and versions."
+        },
+        {
+          "type": "accept",
+          "id": "L06",
+          "actor": "Taylor · designated alternate",
+          "confirmed": true,
+          "note": "Fictional rehearsal · Explicit receipt and acceptance for A @ P2-A; B @ P1-B."
+        },
+        {
+          "type": "reopen",
+          "id": "L10",
+          "actor": "Section inspector",
+          "confirmed": true,
+          "note": "Finding A-FINDING-01 withdrawn; corrected evidence must be reviewed."
+        }
+      ]
+    }
+  ]
+}

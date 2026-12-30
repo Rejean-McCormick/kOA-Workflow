@@ -132,3 +132,8 @@ form .two>*{min-width:0}textarea{resize:vertical}form .primary{margin-top:10px}
  #paper .chart{overflow:visible}#paper article .tag{color:var(--teal)}
 }
 button.trial{background:#e0f1dc;color:#0c5b48;border-color:#b8d6c5}button.trial:hover{background:#ceeec8}
+
+/* Generated examples use the same offline Studio layout. */
+.composition-panel{margin:12px 0}
+.composition-panel .lane{padding:12px 0}
+#scenarioInput{font-family:ui-monospace,monospace;min-height:20rem;resize:vertical;width:100%;font-size:.85rem}

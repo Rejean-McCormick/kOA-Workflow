@@ -1,0 +1,608 @@
+[
+  {
+    "purpose": "Identify and scope",
+    "decisions": 31,
+    "patterns": [
+      {
+        "id": "M03",
+        "count": 9,
+        "sources": [
+          "W031/D01",
+          "W063/D04",
+          "W005/D01",
+          "W009/D01"
+        ]
+      },
+      {
+        "id": "M04",
+        "count": 16,
+        "sources": [
+          "W063/D01",
+          "W022/D01",
+          "W026/D02",
+          "W040/D01"
+        ]
+      },
+      {
+        "id": "M08",
+        "count": 6,
+        "sources": [
+          "W015/D01",
+          "W016/D01",
+          "W020/D01",
+          "W050/D01"
+        ]
+      }
+    ]
+  },
+  {
+    "purpose": "Collect and verify evidence",
+    "decisions": 136,
+    "patterns": [
+      {
+        "id": "M09",
+        "count": 14,
+        "sources": [
+          "W031/D03",
+          "W063/D03",
+          "W009/D04",
+          "W019/D02"
+        ]
+      },
+      {
+        "id": "M17",
+        "count": 30,
+        "sources": [
+          "W035/D03",
+          "ksm-roadworks/D04",
+          "W001/D02",
+          "W006/D02"
+        ]
+      },
+      {
+        "id": "M22",
+        "count": 21,
+        "sources": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ]
+      },
+      {
+        "id": "M23",
+        "count": 24,
+        "sources": [
+          "W021/D04",
+          "W035/D04",
+          "W005/D04",
+          "W008/D05"
+        ]
+      },
+      {
+        "id": "M38",
+        "count": 47,
+        "sources": [
+          "W021/D02",
+          "W031/D02",
+          "W035/D02",
+          "W061/D03"
+        ]
+      }
+    ]
+  },
+  {
+    "purpose": "Coordinate and transfer",
+    "decisions": 55,
+    "patterns": [
+      {
+        "id": "M11",
+        "count": 9,
+        "sources": [
+          "W062/D02",
+          "W010/D02",
+          "W024/D03",
+          "W029/D02"
+        ]
+      },
+      {
+        "id": "M25",
+        "count": 7,
+        "sources": [
+          "ksm-roadworks/D02",
+          "W028/D04",
+          "W029/D04",
+          "W036/D03"
+        ]
+      },
+      {
+        "id": "M26",
+        "count": 22,
+        "sources": [
+          "W064/D06",
+          "W004/D03",
+          "W006/D06",
+          "W008/D04"
+        ]
+      },
+      {
+        "id": "M27",
+        "count": 8,
+        "sources": [
+          "W021/D05",
+          "W062/D05",
+          "ksm-roadworks/D08",
+          "W003/D05"
+        ]
+      },
+      {
+        "id": "M29",
+        "count": 9,
+        "sources": [
+          "W062/D04",
+          "W022/D04",
+          "W046/D04",
+          "W050/D06"
+        ]
+      }
+    ]
+  },
+  {
+    "purpose": "Check and authorize",
+    "decisions": 55,
+    "patterns": [
+      {
+        "id": "M32",
+        "count": 20,
+        "sources": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ]
+      },
+      {
+        "id": "M33",
+        "count": 9,
+        "sources": [
+          "W063/D05",
+          "W013/D05",
+          "W014/D04",
+          "W030/D05"
+        ]
+      },
+      {
+        "id": "M35",
+        "count": 18,
+        "sources": [
+          "W031/D05",
+          "W061/D05",
+          "ksm-roadworks/D12",
+          "W009/D05"
+        ]
+      },
+      {
+        "id": "M36",
+        "count": 8,
+        "sources": [
+          "W035/D06",
+          "ksm-roadworks/D11",
+          "W004/D05",
+          "W049/D05"
+        ]
+      }
+    ]
+  },
+  {
+    "purpose": "Hold, correct and resume",
+    "decisions": 54,
+    "patterns": [
+      {
+        "id": "M31",
+        "count": 6,
+        "sources": [
+          "W061/D06",
+          "ksm-roadworks/D07",
+          "W011/D01",
+          "W014/D02"
+        ]
+      },
+      {
+        "id": "M39",
+        "count": 6,
+        "sources": [
+          "W061/D02",
+          "W024/D01",
+          "W072/D02",
+          "W090/D01"
+        ]
+      },
+      {
+        "id": "M40",
+        "count": 20,
+        "sources": [
+          "W021/D01",
+          "W035/D01",
+          "W061/D01",
+          "W064/D01"
+        ]
+      },
+      {
+        "id": "M42",
+        "count": 18,
+        "sources": [
+          "W064/D02",
+          "W001/D04",
+          "W006/D04",
+          "W011/D04"
+        ]
+      },
+      {
+        "id": "M43",
+        "count": 4,
+        "sources": [
+          "W019/D05",
+          "W071/D04",
+          "W074/D04",
+          "W090/D04"
+        ]
+      }
+    ]
+  },
+  {
+    "purpose": "Project and confirm",
+    "decisions": 58,
+    "patterns": [
+      {
+        "id": "M14",
+        "count": 6,
+        "sources": [
+          "W002/D03",
+          "W009/D03",
+          "W056/D03",
+          "W057/D02"
+        ]
+      },
+      {
+        "id": "M24",
+        "count": 8,
+        "sources": [
+          "W031/D04",
+          "W007/D03",
+          "W015/D05",
+          "W030/D04"
+        ]
+      },
+      {
+        "id": "M47",
+        "count": 11,
+        "sources": [
+          "W062/D06",
+          "ksm-roadworks/D09",
+          "W018/D06",
+          "W025/D05"
+        ]
+      },
+      {
+        "id": "M48",
+        "count": 17,
+        "sources": [
+          "W031/D06",
+          "W035/D05",
+          "W001/D05",
+          "W013/D06"
+        ]
+      },
+      {
+        "id": "M54",
+        "count": 13,
+        "sources": [
+          "ksm-roadworks/D14",
+          "W001/D06",
+          "W007/D06",
+          "W012/D06"
+        ]
+      },
+      {
+        "id": "M55",
+        "count": 3,
+        "sources": [
+          "W003/D06",
+          "W047/D05",
+          "W056/D05"
+        ]
+      }
+    ]
+  },
+  {
+    "purpose": "Other domain-specific or supporting patterns",
+    "decisions": 206,
+    "patterns": [
+      {
+        "id": "M01",
+        "count": 25,
+        "sources": [
+          "ksm-roadworks/D01",
+          "W002/D01",
+          "W004/D01",
+          "W006/D01"
+        ]
+      },
+      {
+        "id": "M02",
+        "count": 1,
+        "sources": [
+          "W095/D01"
+        ]
+      },
+      {
+        "id": "M05",
+        "count": 2,
+        "sources": [
+          "W058/D02",
+          "W089/D01"
+        ]
+      },
+      {
+        "id": "M06",
+        "count": 8,
+        "sources": [
+          "W005/D05",
+          "W011/D03",
+          "W016/D04",
+          "W034/D04"
+        ]
+      },
+      {
+        "id": "M07",
+        "count": 16,
+        "sources": [
+          "W003/D01",
+          "W022/D03",
+          "W026/D04",
+          "W028/D02"
+        ]
+      },
+      {
+        "id": "M10",
+        "count": 26,
+        "sources": [
+          "W003/D02",
+          "W004/D02",
+          "W007/D02",
+          "W008/D02"
+        ]
+      },
+      {
+        "id": "M12",
+        "count": 4,
+        "sources": [
+          "W025/D01",
+          "W050/D04",
+          "W059/D02",
+          "W091/D01"
+        ]
+      },
+      {
+        "id": "M13",
+        "count": 10,
+        "sources": [
+          "ksm-roadworks/D03",
+          "W041/D02",
+          "W044/D03",
+          "W047/D03"
+        ]
+      },
+      {
+        "id": "M15",
+        "count": 5,
+        "sources": [
+          "W047/D02",
+          "W049/D03",
+          "W066/D05",
+          "W089/D03"
+        ]
+      },
+      {
+        "id": "M16",
+        "count": 8,
+        "sources": [
+          "W063/D06",
+          "ksm-roadworks/D06",
+          "W002/D02",
+          "W017/D03"
+        ]
+      },
+      {
+        "id": "M18",
+        "count": 5,
+        "sources": [
+          "W012/D05",
+          "W033/D04",
+          "W068/D03",
+          "W082/D03"
+        ]
+      },
+      {
+        "id": "M19",
+        "count": 6,
+        "sources": [
+          "W020/D03",
+          "W038/D05",
+          "W049/D04",
+          "W085/D06"
+        ]
+      },
+      {
+        "id": "M20",
+        "count": 7,
+        "sources": [
+          "W013/D03",
+          "W015/D02",
+          "W020/D02",
+          "W047/D04"
+        ]
+      },
+      {
+        "id": "M21",
+        "count": 3,
+        "sources": [
+          "W089/D04",
+          "W091/D03",
+          "W096/D05"
+        ]
+      },
+      {
+        "id": "M28",
+        "count": 1,
+        "sources": [
+          "W086/D03"
+        ]
+      },
+      {
+        "id": "M30",
+        "count": 7,
+        "sources": [
+          "W003/D04",
+          "W013/D04",
+          "W018/D04",
+          "W025/D04"
+        ]
+      },
+      {
+        "id": "M34",
+        "count": 0,
+        "sources": []
+      },
+      {
+        "id": "M37",
+        "count": 13,
+        "sources": [
+          "W061/D04",
+          "W002/D05",
+          "W007/D05",
+          "W020/D05"
+        ]
+      },
+      {
+        "id": "M41",
+        "count": 5,
+        "sources": [
+          "W027/D04",
+          "W039/D01",
+          "W053/D06",
+          "W075/D02"
+        ]
+      },
+      {
+        "id": "M44",
+        "count": 1,
+        "sources": [
+          "W032/D03"
+        ]
+      },
+      {
+        "id": "M45",
+        "count": 1,
+        "sources": [
+          "W089/D05"
+        ]
+      },
+      {
+        "id": "M46",
+        "count": 2,
+        "sources": [
+          "W019/D01",
+          "W084/D01"
+        ]
+      },
+      {
+        "id": "M49",
+        "count": 6,
+        "sources": [
+          "W002/D04",
+          "W048/D05",
+          "W078/D04",
+          "W086/D06"
+        ]
+      },
+      {
+        "id": "M50",
+        "count": 1,
+        "sources": [
+          "ksm-roadworks/D13",
+          "W095/D04"
+        ]
+      },
+      {
+        "id": "M51",
+        "count": 0,
+        "sources": []
+      },
+      {
+        "id": "M52",
+        "count": 10,
+        "sources": [
+          "W005/D02",
+          "W027/D05",
+          "W032/D05",
+          "W045/D06"
+        ]
+      },
+      {
+        "id": "M53",
+        "count": 12,
+        "sources": [
+          "W024/D06",
+          "W036/D06",
+          "W037/D06",
+          "W039/D07"
+        ]
+      },
+      {
+        "id": "M56",
+        "count": 3,
+        "sources": [
+          "W011/D06",
+          "W014/D05",
+          "W054/D05"
+        ]
+      },
+      {
+        "id": "M57",
+        "count": 4,
+        "sources": [
+          "W015/D04",
+          "W016/D05",
+          "W020/D04",
+          "W088/D05"
+        ]
+      },
+      {
+        "id": "M58",
+        "count": 4,
+        "sources": [
+          "W020/D06",
+          "W078/D06",
+          "W094/D06",
+          "W097/D04"
+        ]
+      },
+      {
+        "id": "M59",
+        "count": 10,
+        "sources": [
+          "W019/D07",
+          "W025/D06",
+          "W029/D06",
+          "W033/D07"
+        ]
+      },
+      {
+        "id": "M60",
+        "count": 0,
+        "sources": []
+      }
+    ]
+  }
+]

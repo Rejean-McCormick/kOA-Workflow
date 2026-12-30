@@ -1,0 +1,37 @@
+{
+  "format": "koa.compose/1.0",
+  "template": "handoff",
+  "title": "Handoff reuse · W062",
+  "outcome": "The designated receiver acknowledges the current version, open work and next action; outgoing ownership persists until acceptance.",
+  "workItem": "CH17-DEMO",
+  "version": "P2",
+  "roles": {
+    "outgoing": "Outgoing foreperson",
+    "incoming": "Incoming crew lead",
+    "backup": "Designated relief lead"
+  },
+  "channels": {
+    "operations": "Orgo · Handover",
+    "plans": "Orgo · Work log",
+    "staffing": "Orgo · Relief roster"
+  },
+  "scope": [
+    {
+      "id": "A",
+      "version": "P2",
+      "work": "Sector A open items",
+      "evidence": {
+        "progress": "Verified P2 cutoff reference",
+        "plan": "Fictional source revision reference"
+      }
+    }
+  ],
+  "authority": {
+    "incoming": "DEMO-RECEIVER-MANDATE",
+    "backup": "DEMO-ALTERNATE-MANDATE"
+  },
+  "separateReview": true,
+  "interruptions": [
+    "handoff-refusal"
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "composition": {
+    "input": {
+      "format": "koa.compose/1.0",
+      "template": "handoff",
+      "title": "Handoff reuse · W021",
+      "outcome": "The designated receiver acknowledges the current version, open work and next action; outgoing ownership persists until acceptance.",
+      "workItem": "K81-DEMO",
+      "version": "amendment-v2",
+      "roles": {
+        "outgoing": "Outgoing nurse",
+        "incoming": "Incoming nurse",
+        "backup": "Designated relief nurse"
+      },
+      "channels": {
+        "operations": "Orgo · Shift board",
+        "plans": "Klinik · Restricted record",
+        "staffing": "Orgo · Staffing"
+      },
+      "scope": [
+        {
+          "id": "A",
+          "version": "amendment-v2",
+          "work": "Visit record review",
+          "evidence": {
+            "progress": "Verified amendment reference",
+            "plan": "Fictional source revision reference"
+          }
+        }
+      ],
+      "authority": {
+        "incoming": "DEMO-RECEIVER-MANDATE",
+        "backup": "DEMO-ALTERNATE-MANDATE"
+      },
+      "separateReview": true,
+      "interruptions": [
+        "handoff-refusal"
+      ]
+    },
+    "trace": {
+      "L01": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W031/D01",
+          "W063/D04",
+          "W005/D01",
+          "W009/D01"
+        ],
+        "recipe": null,
+        "dependencyReasons": [],
+        "purpose": "Set the scope",
+        "authority": null
+      },
+      "L02": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The offer must identify the governed case and versions."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      },
+      "L03": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D02",
+          "W010/D02",
+          "W024/D03",
+          "W029/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Coverage must match the offered duties and scope."
+          }
+        ],
+        "purpose": "Assign responsibility",
+        "authority": {
+          "role": "Incoming nurse",
+          "reference": "DEMO-RECEIVER-MANDATE"
+        }
+      },
+      "L04": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Verify the cut-off independently of staffing."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": null
+      },
+      "L05": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D04",
+          "W022/D04",
+          "W046/D04",
+          "W050/D06"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L03",
+            "why": "The proposed receiver must have an explicit mandate."
+          },
+          {
+            "from": "L04",
+            "why": "The receiver needs the verified open work, not just a roster entry."
+          }
+        ],
+        "purpose": "Coordinate teams",
+        "authority": null
+      },
+      "L06": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W021/D05",
+          "W062/D05",
+          "ksm-roadworks/D08",
+          "W003/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L05",
+            "why": "Ownership transfers only after identified work and coverage have been reviewed."
+          }
+        ],
+        "purpose": "Take over a shift",
+        "authority": {
+          "role": "Incoming nurse",
+          "reference": "DEMO-RECEIVER-MANDATE"
+        }
+      }
+    },
+    "handoffs": {
+      "L06": {
+        "outgoing": "Outgoing nurse",
+        "incoming": "Incoming nurse",
+        "backup": "Designated relief nurse",
+        "backupAuthority": "DEMO-ALTERNATE-MANDATE",
+        "station": "Orgo · Staffing · K81-DEMO → Refused handoff",
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "A @ amendment-v2"
+      }
+    },
+    "publications": {},
+    "gaps": []
+  },
+  "format": "koa.plan/1.0",
+  "edition": 1,
+  "id": "custom",
+  "title": "Handoff reuse · W021",
+  "domain": "Generated example · Review required",
+  "trigger": "Start K81-DEMO @ amendment-v2 within A @ amendment-v2.",
+  "start": "Start K81-DEMO @ amendment-v2 within A @ amendment-v2.",
+  "finish": "The designated receiver acknowledges the current version, open work and next action; outgoing ownership persists until acceptance.",
+  "measure": "Measure elapsed time from intake to final evidence, excluding rehearsals.",
+  "discussion": "Who can verify whether the outcome was useful?",
+  "systems": [
+    "Orgo · Shift board",
+    "Klinik · Restricted record",
+    "Orgo · Staffing"
+  ],
+  "roles": [
+    {
+      "name": "Outgoing nurse",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · Shift board · K81-DEMO → Scope register",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "K81-DEMO @ amendment-v2 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Incoming nurse",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · Shift board · K81-DEMO → Accept shift",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "K81-DEMO @ amendment-v2 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Designated relief nurse",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · Staffing · K81-DEMO → Refused handoff",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "K81-DEMO @ amendment-v2 · Last accepted evidence, current scope and outstanding work."
+    }
+  ],
+  "stages": [
+    {
+      "id": "T0",
+      "title": "Custom workflow",
+      "tasks": []
+    }
+  ],
+  "tests": [
+    {
+      "event": "The receiving lead declines the handoff.",
+      "response": "Outgoing owner resolves the refusal and the designated alternate explicitly accepts.",
+      "proof": "Responsibility remains with the outgoing owner until acceptance."
+    }
+  ],
+  "steps": [
+    {
+      "id": "L01",
+      "pattern": "M03",
+      "actor": "Outgoing nurse",
+      "place": "Orgo · Shift board · K81-DEMO → Scope register",
+      "needs": [],
+      "action": "Set the scope for K81-DEMO @ amendment-v2. Keep section versions separate: A @ amendment-v2.",
+      "proof": "Commission, work item, scope and explicit section-review rule.",
+      "guard": true,
+      "entry": "People expect different outcomes from the same assignment.",
+      "result": "The team can estimate the work against an agreed scope.",
+      "recovery": "If an addition is still under discussion, record it as a separate change request.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "People expect different outcomes from the same assignment.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W031/D01",
+          "W063/D04",
+          "W005/D01",
+          "W009/D01"
+        ],
+        "recipe": null,
+        "dependencyReasons": [],
+        "purpose": "Set the scope",
+        "authority": null
+      }
+    },
+    {
+      "id": "L02",
+      "pattern": "M22",
+      "actor": "Outgoing nurse",
+      "place": "Orgo · Shift board · K81-DEMO → Shift offer",
+      "needs": [
+        "L01"
+      ],
+      "action": "Record open work and the version for each scope item. A: Visit record review",
+      "proof": "Dated offer listing last accepted evidence, open work, holds and A @ amendment-v2.",
+      "guard": false,
+      "entry": "An intervention has just changed a case, an object or a result.",
+      "result": "Offer sent; Outgoing nurse retains responsibility until acceptance.",
+      "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An intervention has just changed a case, an object or a result.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The offer must identify the governed case and versions."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      }
+    },
+    {
+      "id": "L03",
+      "pattern": "M11",
+      "actor": "Outgoing nurse",
+      "place": "Orgo · Staffing · K81-DEMO → Coverage register",
+      "needs": [
+        "L02"
+      ],
+      "action": "Verify the designated incoming lead and permitted recovery candidate.",
+      "proof": "Explicit incoming designation DEMO-RECEIVER-MANDATE; standby DEMO-ALTERNATE-MANDATE.",
+      "guard": true,
+      "entry": "A defined task needs a qualified person to see it through.",
+      "result": "The task shows its owner and appears in that person’s worklist.",
+      "recovery": "If the person declines, return the task to the assignment queue with the reason.",
+      "visible": "Staffing roles only; no personal reasons on the shared board.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A defined task needs a qualified person to see it through.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D02",
+          "W010/D02",
+          "W024/D03",
+          "W029/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Coverage must match the offered duties and scope."
+          }
+        ],
+        "purpose": "Assign responsibility",
+        "authority": {
+          "role": "Incoming nurse",
+          "reference": "DEMO-RECEIVER-MANDATE"
+        }
+      }
+    },
+    {
+      "id": "L04",
+      "pattern": "M32",
+      "actor": "Outgoing nurse",
+      "place": "Klinik · Restricted record · K81-DEMO → Last accepted record",
+      "needs": [
+        "L02"
+      ],
+      "action": "Compare the offer with the last accepted record and versions.",
+      "proof": "Verified cutoff, first open item and holds. A: Verified amendment reference / Fictional source revision reference",
+      "guard": true,
+      "entry": "A result and its checklist are ready for inspection.",
+      "result": "Conforming work moves to a decision and specific defects go back for correction.",
+      "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A result and its checklist are ready for inspection.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Verify the cut-off independently of staffing."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": null
+      }
+    },
+    {
+      "id": "L05",
+      "pattern": "M29",
+      "actor": "Outgoing nurse",
+      "place": "Orgo · Shift board · K81-DEMO → Handoff review",
+      "needs": [
+        "L03",
+        "L04"
+      ],
+      "action": "Match coverage to the open work and retain the outgoing assignment.",
+      "proof": "Named receiver, verified cut-off and next reporting commitment.",
+      "guard": false,
+      "entry": "Several teams depend on a shared milestone or resource.",
+      "result": "The teams’ calendars show the same handover dates.",
+      "recovery": "If a delay affects other work, review dates with the teams that depend on it.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "Several teams depend on a shared milestone or resource.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D04",
+          "W022/D04",
+          "W046/D04",
+          "W050/D06"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L03",
+            "why": "The proposed receiver must have an explicit mandate."
+          },
+          {
+            "from": "L04",
+            "why": "The receiver needs the verified open work, not just a roster entry."
+          }
+        ],
+        "purpose": "Coordinate teams",
+        "authority": null
+      }
+    },
+    {
+      "id": "L06",
+      "pattern": "M27",
+      "actor": "Incoming nurse",
+      "place": "Orgo · Shift board · K81-DEMO → Accept shift",
+      "needs": [
+        "L05"
+      ],
+      "action": "Open K81-DEMO @ amendment-v2 and restate the first open item, versions, holds and next update before accepting.",
+      "proof": "Explicit receipt and acceptance for A @ amendment-v2.",
+      "guard": true,
+      "entry": "A shift change leaves work in progress and alerts to monitor.",
+      "result": "Accepted handoff transfers responsibility to the recorded receiver.",
+      "recovery": "If declined, return to Outgoing nurse at Orgo · Staffing · K81-DEMO → Refused handoff; no reassignment until the designated alternate accepts.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A shift change leaves work in progress and alerts to monitor.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "K81-DEMO",
+        "version": "amendment-v2",
+        "scope": "case",
+        "sourceRefs": [
+          "W021/D05",
+          "W062/D05",
+          "ksm-roadworks/D08",
+          "W003/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L05",
+            "why": "Ownership transfers only after identified work and coverage have been reviewed."
+          }
+        ],
+        "purpose": "Take over a shift",
+        "authority": {
+          "role": "Incoming nurse",
+          "reference": "DEMO-RECEIVER-MANDATE"
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "L01",
+      "to": "L02",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L02",
+      "to": "L03",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L02",
+      "to": "L04",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L03",
+      "to": "L05",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L04",
+      "to": "L05",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L05",
+      "to": "L06",
+      "relay": true,
+      "move": true
+    }
+  ],
+  "levels": [
+    [
+      "L01"
+    ],
+    [
+      "L02"
+    ],
+    [
+      "L03",
+      "L04"
+    ],
+    [
+      "L05"
+    ],
+    [
+      "L06"
+    ]
+  ],
+  "stats": {
+    "steps": 6,
+    "roles": 2,
+    "links": 6,
+    "depth": 5,
+    "relays": 1,
+    "changes": 6,
+    "joins": 1,
+    "forks": 1,
+    "guards": 4
+  },
+  "patterns": [
+    {
+      "id": "M03",
+      "title": "Set the scope",
+      "family": 1,
+      "entry": "People expect different outcomes from the same assignment.",
+      "action": "Agree on the deliverable, the limits of the work and who will accept the result.",
+      "proof": "The sponsor confirms in writing what the assignment includes and excludes.",
+      "exit": "The team can estimate the work against an agreed scope.",
+      "recovery": "If an addition is still under discussion, record it as a separate change request.",
+      "layout": "Place inclusions and exclusions side by side above the estimate.",
+      "operations": [
+        "O05",
+        "O10",
+        "O65"
+      ],
+      "principles": [
+        "P06",
+        "P22",
+        "P27"
+      ]
+    },
+    {
+      "id": "M22",
+      "title": "Document the work",
+      "family": 3,
+      "entry": "An intervention has just changed a case, an object or a result.",
+      "action": "Describe the action, attach its evidence and annotate the part that changed.",
+      "proof": "A dated entry identifies who made the change, what changed and which item it affected.",
+      "exit": "Another person can reconstruct the intervention from the case file.",
+      "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+      "layout": "Open the activity log beside the item and carry its reference into each new entry.",
+      "operations": [
+        "O30",
+        "O12",
+        "O73"
+      ],
+      "principles": [
+        "P14",
+        "P26",
+        "P33"
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "Assign responsibility",
+      "family": 2,
+      "entry": "A defined task needs a qualified person to see it through.",
+      "action": "Check skills and workload, then offer the task with its due date.",
+      "proof": "The assignee accepts the task and confirms the expected outcome.",
+      "exit": "The task shows its owner and appears in that person’s worklist.",
+      "recovery": "If the person declines, return the task to the assignment queue with the reason.",
+      "layout": "Show availability in the owner selector next to the due date.",
+      "operations": [
+        "O03",
+        "O15",
+        "O34"
+      ],
+      "principles": [
+        "P09",
+        "P22",
+        "P23"
+      ]
+    },
+    {
+      "id": "M32",
+      "title": "Check against criteria",
+      "family": 5,
+      "entry": "A result and its checklist are ready for inspection.",
+      "action": "Inspect the result one criterion at a time and record an observation for each finding.",
+      "proof": "Every finding in the completed checklist points to verifiable evidence in the result.",
+      "exit": "Conforming work moves to a decision and specific defects go back for correction.",
+      "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+      "layout": "Scroll the result to the passage linked to the selected checklist item.",
+      "operations": [
+        "O42",
+        "O41",
+        "O30"
+      ],
+      "principles": [
+        "P04",
+        "P17",
+        "P19"
+      ]
+    },
+    {
+      "id": "M29",
+      "title": "Coordinate teams",
+      "family": 4,
+      "entry": "Several teams depend on a shared milestone or resource.",
+      "action": "Agree on handovers and record commitments in a shared calendar.",
+      "proof": "Each team confirms what it will provide, to whom and by which date.",
+      "exit": "The teams’ calendars show the same handover dates.",
+      "recovery": "If a delay affects other work, review dates with the teams that depend on it.",
+      "layout": "Link calendars through shared milestones and reveal affected tasks before a date changes.",
+      "operations": [
+        "O38",
+        "O16",
+        "O39"
+      ],
+      "principles": [
+        "P07",
+        "P11",
+        "P14"
+      ]
+    },
+    {
+      "id": "M27",
+      "title": "Take over a shift",
+      "family": 4,
+      "entry": "A shift change leaves work in progress and alerts to monitor.",
+      "action": "Review recent events together and ask the incoming person to confirm the first planned action.",
+      "proof": "The handover note names the incoming person and the alerts they have taken over.",
+      "exit": "The incoming person monitors active work until the next handover.",
+      "recovery": "If the replacement is absent, notify the on-call lead and maintain the agreed coverage.",
+      "layout": "Group open tasks by due time and pin active alerts above the shift log.",
+      "operations": [
+        "O36",
+        "O37",
+        "O40",
+        "O65"
+      ],
+      "principles": [
+        "P20",
+        "P22",
+        "P23"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "id": "P06",
+      "title": "Start with the intended value",
+      "group": "Flow",
+      "rule": "Identify what the recipient needs to do with the result. Connect each step to an acceptance criterion or a specific obligation in the agreed scope.",
+      "test": "Give a recipient a result marked complete. Observe whether they can perform the agreed task without requesting more information.",
+      "measure": "Percentage of reviewed deliveries usable on the first attempt."
+    },
+    {
+      "id": "P22",
+      "title": "Keep an owner assigned",
+      "group": "Responsibility",
+      "rule": "Assign someone to follow up on every open case. During a handoff, keep the sender responsible until the incoming owner accepts.",
+      "test": "Have one person decline an assignment and let a second offer expire. Identify who must find a replacement at each step.",
+      "measure": "Average minutes without an assigned owner per open case during the observation period."
+    },
+    {
+      "id": "P27",
+      "title": "Maintain a shared reference",
+      "group": "Traceability",
+      "rule": "Identify the authoritative application for each shared value. Propagate new versions and indicate when a local copy is awaiting an update.",
+      "test": "Revise a plan while one workstation is offline. Reconnect it and verify that both teams open the same current plan.",
+      "measure": "Median minutes from a version taking effect to its availability at all affected workstations."
+    },
+    {
+      "id": "P14",
+      "title": "Bring related tasks together",
+      "group": "Flow",
+      "rule": "Group the evidence, criteria, and decisions for the same item in one workspace. Preserve the access rights of each role.",
+      "test": "Ask a reviewer to inspect an item and record a decision. Observe whether they have to leave the case to find a criterion or supporting evidence.",
+      "measure": "Average trips outside the case to gather evidence per decision."
+    },
+    {
+      "id": "P26",
+      "title": "Preserve provenance",
+      "group": "Traceability",
+      "rule": "Link each material fact to a dated source and version. For an AI summary, retain the passages supporting each conclusion and flag uncertainty.",
+      "test": "Change a source after generating a summary. From a conclusion, retrieve the original passage and identify what needs a fresh review.",
+      "measure": "Percentage of reviewed claims traceable to the exact source version used."
+    },
+    {
+      "id": "P33",
+      "title": "Preserve context",
+      "group": "Agency",
+      "rule": "Keep the selection, filters, draft, and return point when a lookup opens another application. Recheck the version and access rights on return.",
+      "test": "Open an external opinion from a filtered queue and return. Check the selected case, draft entries, and notice of any recent changes.",
+      "measure": "Percentage of tested returns that restore the right case and work in progress without retyping."
+    },
+    {
+      "id": "P09",
+      "title": "Pull work as capacity opens up",
+      "group": "Flow",
+      "rule": "Let the receiving team claim the next eligible case when it has capacity. Keep the remaining cases in the ready queue.",
+      "test": "Have two people claim different cases at the same time with one slot left. Check that only one case starts and the other keeps its place.",
+      "measure": "Starts without available capacity per 100 cases started."
+    },
+    {
+      "id": "P23",
+      "title": "Close the handoff loop",
+      "group": "Responsibility",
+      "rule": "Record sending, delivery, and acceptance of responsibility as separate events. Give senders a way to track the request and follow up if they get no reply.",
+      "test": "Simulate delivery without a response from the receiving team. At the deadline, verify that the sender can follow up and the assignment is still pending.",
+      "measure": "Percentage of handoff requests due in the period that received an acceptance or refusal on time."
+    },
+    {
+      "id": "P04",
+      "title": "Standardize",
+      "group": "5S",
+      "rule": "Define how work enters and leaves each shared state, who may act, and what data must travel with it. Map each application’s local terms to these definitions.",
+      "test": "Move an incomplete request and then a complete one across two applications. Check that both agree on the state and the next actions available.",
+      "measure": "Inconsistent state changes per 100 transitions between applications."
+    },
+    {
+      "id": "P17",
+      "title": "Prevent errors",
+      "group": "Quality",
+      "rule": "Rule out incompatible choices while preparing an action. Recheck the conditions at the time of saving, including during imports.",
+      "test": "Submit the same invalid combination through a form and an import. Check that both paths report the conflict and preserve valid data.",
+      "measure": "Invalid combinations saved per 100 invalid test submissions."
+    },
+    {
+      "id": "P19",
+      "title": "Check at the point of work",
+      "group": "Quality",
+      "rule": "Place each check where the person doing the work can still correct it. Link each finding to the relevant criterion and the data to review.",
+      "test": "Introduce an inconsistency in a draft. Check that the author can locate and correct it before handing the work over.",
+      "measure": "Percentage of all detected issues found at the step where they originated."
+    },
+    {
+      "id": "P07",
+      "title": "Map the entire flow",
+      "group": "Flow",
+      "rule": "Link events across applications through a case ID. Map waits, handoffs, and returns from the original request through acceptance.",
+      "test": "Reconstruct a case returned for correction. Account for the owner and duration of every interval, including gaps between applications.",
+      "measure": "Median hours from request to acceptance by case type."
+    },
+    {
+      "id": "P11",
+      "title": "Level the workload",
+      "group": "Flow",
+      "rule": "Schedule planned work against capacity for each period. Leave room for unexpected demand and show which commitments would move when priorities change.",
+      "test": "Insert an urgent request into a busy week. Check with the teams which commitments they can still meet and which need new dates.",
+      "measure": "Planned hours minus available hours per team per day."
+    },
+    {
+      "id": "P20",
+      "title": "Protect the ability to resume",
+      "group": "Quality",
+      "rule": "Save the last confirmed action separately from work in draft. Check for changes made elsewhere before repeating any operation after an interruption.",
+      "test": "Disconnect after the system records a submission and before confirmation appears. Reopen the case and check that exactly one submission exists.",
+      "measure": "Duplicate actions per 100 resumptions after an interruption."
+    }
+  ],
+  "operations": [
+    {
+      "id": "O05",
+      "title": "Set the scope",
+      "input": "Objective, constraints, and related requests",
+      "output": "Scope listing what is included and excluded",
+      "check": "A borderline request can be assigned or referred for a decision using the stated boundaries."
+    },
+    {
+      "id": "O10",
+      "title": "Define",
+      "input": "Expected outcome and known constraints",
+      "output": "Definition with observable criteria",
+      "check": "Two people can use the criteria to distinguish a passing case from one that needs review."
+    },
+    {
+      "id": "O65",
+      "title": "Confirm",
+      "input": "Statement or event and a means of checking it",
+      "output": "Dated confirmation tied to the subject",
+      "check": "The record identifies who confirmed what and which evidence supports it."
+    },
+    {
+      "id": "O30",
+      "title": "Record",
+      "input": "Event, context, and reporting person",
+      "output": "Dated entry in the case history",
+      "check": "The timeline shows what happened, when, and who reported it."
+    },
+    {
+      "id": "O12",
+      "title": "Attach",
+      "input": "Target case and identified document",
+      "output": "Document linked to the case with its version",
+      "check": "An authorized reader can open the expected version from the right case."
+    },
+    {
+      "id": "O73",
+      "title": "Annotate",
+      "input": "Specific passage, item, or observed detail",
+      "output": "Note attached to a precise location and version",
+      "check": "Another reader can follow the note to the exact detail the author flagged."
+    },
+    {
+      "id": "O03",
+      "title": "Identify",
+      "input": "Available clues and possible matches",
+      "output": "Unique match or flagged ambiguity",
+      "check": "The clues point to a single item before any records are linked."
+    },
+    {
+      "id": "O15",
+      "title": "Assign",
+      "input": "Work to allocate and eligible person",
+      "output": "Proposed assignment with scope and due date",
+      "check": "The recipient can see the task and respond. Someone remains responsible for follow-up in the meantime."
+    },
+    {
+      "id": "O34",
+      "title": "Accept",
+      "input": "Offer of work and terms of responsibility",
+      "output": "Accepted commitment with owner and deadline",
+      "check": "Both parties see the same owner and agreed next action."
+    },
+    {
+      "id": "O42",
+      "title": "Inspect",
+      "input": "Item or batch and an inspection plan",
+      "output": "Record of observed conditions and defects",
+      "check": "The inspector identifies the units examined and the location of each defect."
+    },
+    {
+      "id": "O41",
+      "title": "Verify",
+      "input": "Item and a set of criteria",
+      "output": "Result for each criterion",
+      "check": "Each finding links to the evidence used to reach it."
+    },
+    {
+      "id": "O38",
+      "title": "Coordinate",
+      "input": "Interdependent tasks and team commitments",
+      "output": "Agreed division of tasks and handoffs",
+      "check": "Each team knows whose input it needs, when it is due, and who receives the result."
+    },
+    {
+      "id": "O16",
+      "title": "Plan",
+      "input": "Steps, dependencies, and availability",
+      "output": "Schedule of tasks and handoffs",
+      "check": "Every task starts after its mandatory prerequisites are complete."
+    },
+    {
+      "id": "O39",
+      "title": "Synchronize",
+      "input": "Copies to update and known versions",
+      "output": "Changes propagated and conflicts identified",
+      "check": "Copies agree on compatible updates and conflicting versions remain available for review."
+    },
+    {
+      "id": "O36",
+      "title": "Hand over",
+      "input": "Work in progress and instructions for the next person",
+      "output": "Current work status passed to the incoming owner",
+      "check": "The incoming owner can find the last confirmed action, known risks, and open commitments."
+    },
+    {
+      "id": "O37",
+      "title": "Consult",
+      "input": "Focused question and relevant material",
+      "output": "Advice attributed to a person or reference",
+      "check": "The advice addresses the question and identifies the limits of the answer."
+    },
+    {
+      "id": "O40",
+      "title": "Resume",
+      "input": "Interrupted work and last saved state",
+      "output": "Case reopened at the next valid step",
+      "check": "Draft work is recovered and previously confirmed actions are not repeated."
+    }
+  ]
+}

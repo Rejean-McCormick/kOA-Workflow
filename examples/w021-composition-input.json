@@ -1,0 +1,37 @@
+{
+  "format": "koa.compose/1.0",
+  "template": "handoff",
+  "title": "Handoff reuse · W021",
+  "outcome": "The designated receiver acknowledges the current version, open work and next action; outgoing ownership persists until acceptance.",
+  "workItem": "K81-DEMO",
+  "version": "amendment-v2",
+  "roles": {
+    "outgoing": "Outgoing nurse",
+    "incoming": "Incoming nurse",
+    "backup": "Designated relief nurse"
+  },
+  "channels": {
+    "operations": "Orgo · Shift board",
+    "plans": "Klinik · Restricted record",
+    "staffing": "Orgo · Staffing"
+  },
+  "scope": [
+    {
+      "id": "A",
+      "version": "amendment-v2",
+      "work": "Visit record review",
+      "evidence": {
+        "progress": "Verified amendment reference",
+        "plan": "Fictional source revision reference"
+      }
+    }
+  ],
+  "authority": {
+    "incoming": "DEMO-RECEIVER-MANDATE",
+    "backup": "DEMO-ALTERNATE-MANDATE"
+  },
+  "separateReview": true,
+  "interruptions": [
+    "handoff-refusal"
+  ]
+}

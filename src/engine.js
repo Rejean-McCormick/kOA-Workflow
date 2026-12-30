@@ -1,6 +1,7 @@
 /* kOA · Workflow Studio. Pure engine with no persistence or network access. */
 'use strict';
 function createWorkflow(data) {
+  const composer=(typeof module!=='undefined'&&module.exports?require('./composer'):createScenarioComposer)(data);
   const index = a=>Object.fromEntries(a.map(x=>[x.id,x]));
   const patterns=index(data.patterns), principles=index(data.principles), operations=index(data.operations);
   const cases=index([...data.cases,...(data.roleCases||[])]);
@@ -24,13 +25,29 @@ function createWorkflow(data) {
     return {...x,stage:'T0',when:'On demand',question:x.entry||p.entry,result:x.result||p.exit,recovery:x.recovery||p.recovery,visible:x.visible||'Specify who may see this result before sharing.',alternative:'',source:'manual'};
   }
   function fromScratch(c){
-    check(shape(c,'title hook finish steps')&&str(c.title,120)&&str(c.hook)&&str(c.finish)&&arr(c.steps,80)&&c.steps.length,'Provide a title, starting condition, outcome and at least one pattern.');
+    check(shape(c,'title hook finish steps composition')&&str(c.title,120)&&str(c.hook)&&str(c.finish)&&arr(c.steps,80)&&c.steps.length,'Provide a title, starting condition, outcome and at least one pattern.');
     const steps=c.steps.map(s=>{
       check(/^L[0-9]{2,4}$/.test(s.id)&&!Object.hasOwn(s,'before'),'Invalid custom step ID.');
       return manual(s);
     });
-    const roles=[...new Set(steps.map(s=>s.actor))].map(name=>({name,role:'Local owner',entry:steps.find(s=>s.actor===name).place,limit:'Agree on the scope and audience with this role.',resume:'Last accepted evidence and outstanding work.'}));
-    return {id:'custom',number:0,domain:'Original workflow',title:c.title,hook:c.hook,finish:c.finish,start:c.hook,measure:'Measure elapsed time from intake to final evidence, excluding rehearsals.',discussion:'Who can verify whether the outcome was useful?',roles,systems:[],tests:[],steps,stages:[{id:'T0',title:'Custom workflow',tasks:[]}]};
+    const generated=Object.hasOwn(c,'composition')?composer.compose(c.composition):null;
+    if(generated){
+      // The explicit input is replayed to verify protected graph semantics. Narrative and stations are editable.
+      check(steps.length===generated.custom.steps.length,'Generated steps cannot be added or removed. Change the saved input and recompose.');
+      const expected=index(generated.custom.steps);
+      for(const s of steps){
+        const t=named(expected,s.id);
+        check(t&&['actor','pattern','guard','needs'].every(k=>JSON.stringify(s[k])===JSON.stringify(t[k])),'Protected generated owner, pattern, checkpoint or dependency changed at '+s.id+'. Recompose from explicit inputs.');
+        s.trace=generated.trace[s.id];
+      }
+    }
+    const names=[...new Set(steps.map(s=>s.actor))];
+    if(generated)for(const h of Object.values(generated.handoffs))if(!names.includes(h.backup))names.push(h.backup);
+    const roles=names.map(name=>({name,role:generated?'Proposed scenario role':'Local owner',entry:steps.find(s=>s.actor===name)?.place||Object.values(generated.handoffs).find(h=>h.backup===name).station,limit:generated?'Explicit scenario designation only; no real authority or access implied.':'Agree on the scope and audience with this role.',resume:generated?c.composition.workItem+' @ '+c.composition.version+' · Last accepted evidence, current scope and outstanding work.':'Last accepted evidence and outstanding work.'}));
+    const tests=generated?[
+      ...(c.composition.template==='street'?[{event:'One section is ready; another is waiting.',response:'Review only the permitted section; the whole-street decision waits.',proof:'Independent finding and access prerequisites.'},...(c.composition.interruptions.includes('finding-withdrawal')?[{event:'A published finding is withdrawn.',response:'Reopen the affected finding; its dependent publication becomes invalid and a correction task is created.',proof:'Unaffected decisions survive; correction owner and previous evidence remain in history.'}]:[])]:[]),
+      ...(c.composition.interruptions.includes('handoff-refusal')?[{event:'The receiving lead declines the handoff.',response:'Outgoing owner resolves the refusal and the designated alternate explicitly accepts.',proof:'Responsibility remains with the outgoing owner until acceptance.'}]:[])]:[];
+    return {id:'custom',number:0,domain:generated?'Generated example · Review required':'Original workflow',title:c.title,hook:c.hook,finish:c.finish,start:c.hook,measure:'Measure elapsed time from intake to final evidence, excluding rehearsals.',discussion:'Who can verify whether the outcome was useful?',roles,systems:generated?[...new Set(Object.values(c.composition.channels))]:[],tests,steps,stages:[{id:'T0',title:'Custom workflow',tasks:[]}],...(generated?{generated:{input:c.composition,trace:generated.trace,handoffs:generated.handoffs,publications:generated.publications,gaps:generated.gaps}}:{})};
   }
   // Keep the narrative in reading order. Dependencies determine readiness.
   function graph(steps) {
@@ -104,27 +121,72 @@ function createWorkflow(data) {
     }
     return {state,invalid};
   }
+  const pending=(g,id)=>g.recoveries?.find(t=>t.step===id&&t.status==='pending');
+  const actorOf=(g,id)=>g.assigned?.[id]||g.by[id].actor;
+  function authorityMissing(g,id){
+    const a=g.by[id].trace?.authority;
+    if(!a)return false;
+    const h=g.c.generated?.handoffs[id];
+    return h&&actorOf(g,id)===h.backup?!h.backupAuthority:!a.reference;
+  }
   function status(g,id){
     if(g.state[id])return g.state[id].state;
-    return g.by[id].needs.every(k=>g.state[k]?.state==='done')?'ready':'wait';
+    return !pending(g,id)&&!authorityMissing(g,id)&&g.by[id].needs.every(k=>g.state[k]?.state==='done')?'ready':'wait';
+  }
+  function recoveryTask(g,step,kind,source){
+    if(pending(g,step))return;
+    const meta=kind==='refusal'?g.c.generated.handoffs[step]:g.c.generated.publications[step];
+    const backup=kind==='refusal'&&actorOf(g,step)!==meta.backup&&meta.backupAuthority?meta.backup:null;
+    g.recoveries.push({id:'C'+String(g.recoveries.length+1).padStart(3,'0'),step,kind,source,owner:kind==='refusal'?meta.outgoing:meta.owner,station:meta.station,
+      action:kind==='refusal'?(backup?'Verify the explicit standby designation and reroute the offer to '+backup+'. Outgoing owner remains assigned.':'No authorized alternate remains. Keep the outgoing assignment and obtain a new reviewed designation.'):'Withdraw or correct the affected notice; retain its former version and record the correction receipt.',
+      ...(kind==='refusal'?{backup}:{}),status:'pending'});
+  }
+  function handoffStatus(g){
+    return Object.entries(g.c.generated?.handoffs||{}).map(([id,h])=>({id,workItem:h.workItem,version:h.version,scope:h.scope,owner:g.state[id]?.state==='done'?actorOf(g,id):h.outgoing,candidate:actorOf(g,id),accepted:g.state[id]?.state==='done'}));
+  }
+  function publicNotice(g){
+    check(g.c.generated?.input.template==='street','Only the generated street workflow has a public projection.');
+    const notices=Object.entries(g.c.generated.publications).flatMap(([id,p])=>{
+      if(g.state[id]?.state==='done')return [{section:p.section,noticeVersion:p.scope+' / notice '+g.publicVersions[id], timing:p.public.timing,access:p.public.access,feedback:p.public.feedback,status:'published in rehearsal'}];
+      const last=g.recoveries.filter(t=>t.step===id&&t.kind==='correction').at(-1);
+      return last?[{section:p.section,status:last.status==='pending'?'correction pending — prior notice no longer valid':'withdrawn — replacement not yet approved'}]:[];
+    });
+    return {format:'koa.public-notice/1.0',simulation:true,notices};
   }
   function apply(g,e) {
     check(shape(e,'id actor type note confirmed')&&named(g.by,e.id)&&str(e.note,900),'Provide evidence or a reason for this change.');
     const s=g.by[e.id], st=status(g,s.id), changed=[];
-    check(s.actor===e.actor,'This decision belongs to '+s.actor+'.');
+    if(e.type==='recover'){
+      const task=pending(g,e.id);
+      check(task&&task.owner===e.actor,'No pending recovery assigned to this actor.');
+      check(e.confirmed===true,'Recovery requires explicit confirmation.');
+      if(task.kind==='refusal'){
+        check(task.backup,'No authorized alternate remains; obtain a new reviewed designation.');
+        g.assigned[e.id]=task.backup;
+      }
+      task.status='resolved';task.note=e.note;
+      return changed;
+    }
+    check(actorOf(g,e.id)===e.actor,'This decision belongs to '+actorOf(g,e.id)+'.');
     if(e.type==='accept'){
-      check(st==='ready','Prerequisites have not been met.');
+      check(!authorityMissing(g,e.id),'Missing explicit scenario designation.');
+      check(st==='ready','Prerequisites have not been met or a correction task is pending.');
       check(!s.guard||e.confirmed===true,'This checkpoint requires explicit confirmation.');
       g.state[e.id]={state:'done',note:e.note};
+      if(g.c.generated?.publications[e.id])g.publicVersions[e.id]=(g.publicVersions[e.id]||0)+1;
     }else if(e.type==='block'){
       check(st==='ready','This step cannot be blocked now.');
       g.state[e.id]={state:'blocked',note:e.note};
+      if(g.c.generated?.handoffs[e.id])recoveryTask(g,e.id,'refusal',e.id);
     }else if(e.type==='resume'){
-      check(st==='blocked','This step is not blocked.');
+      check(st==='blocked'&&!pending(g,e.id),'This step is not blocked or its recovery task is still pending.');
       delete g.state[e.id];
     }else if(e.type==='reopen'){
       check(st==='done','Only a completed step can be reopened.');
-      for(const k of children(g,e.id))if(g.state[k]){delete g.state[k];changed.push(k)}
+      for(const k of children(g,e.id))if(g.state[k]){
+        if(g.state[k].state==='done'&&g.c.generated?.publications[k])recoveryTask(g,k,'correction',e.id);
+        delete g.state[k];changed.push(k);
+      }
     }else throw new Error('Unknown event.');
     return changed;
   }
@@ -134,7 +196,12 @@ function createWorkflow(data) {
     for(const [i,d] of book.editions.entries()){
       check(shape(d,'spec events')&&arr(d.events,3000)&&(total+=d.events.length)<=5000,'Invalid or oversized history.');
       const g=compile(book.id,d.spec);
+      if(prev&&(prev.c.generated||g.c.generated)){
+        check(!!prev.c.generated===!!g.c.generated,'Keep generated drafts in a separate session.');
+        check(!log.some(e=>e.type!=='edition')||JSON.stringify(prev.spec)===JSON.stringify(g.spec),'Save a new generated draft before changing inputs or prose after rehearsal has begun. Preserve the original history.');
+      }
       Object.assign(g,carry(prev,g));
+      if(g.c.generated){g.recoveries=prev?.recoveries||[];g.assigned=prev?.assigned||{};g.publicVersions=prev?.publicVersions||{};}
       log.push({edition:i+1,type:'edition',invalid:g.invalid,rules:d.spec.rules,inserts:d.spec.inserts.length});
       for(const e of d.events)log.push({...e,edition:i+1,invalid:apply(g,e)});
       prev=g;
@@ -142,7 +209,7 @@ function createWorkflow(data) {
     prev.log=log;prev.edition=book.editions.length;
     prev.ready=prev.steps.filter(s=>status(prev,s.id)==='ready').map(s=>s.id);
     prev.done=prev.steps.filter(s=>status(prev,s.id)==='done').length;
-    prev.complete=prev.done===prev.steps.length;
+    prev.complete=prev.done===prev.steps.length&&!prev.recoveries?.some(t=>t.status==='pending');
     return prev;
   }
   function revise(book,spec){
@@ -158,7 +225,7 @@ function createWorkflow(data) {
   }
   function documentOf(g){
     const used=[...new Set(g.steps.map(s=>s.pattern))].map(k=>patterns[k]);
-    return {...(g.c.profile?{profile:g.c.profile}:{}),format:'koa.plan/1.0',edition:g.edition||1,id:g.c.id,title:g.c.title,domain:g.c.domain,trigger:g.c.hook,start:g.c.start,finish:g.c.finish,measure:g.c.measure,discussion:g.c.discussion,systems:g.c.systems,roles:g.c.roles,stages:g.c.stages,tests:g.c.tests,steps:g.steps,edges:g.edges,levels:g.rank,stats:g.stats,
+    return {...(g.c.profile?{profile:g.c.profile}:{}),...(g.c.generated?{composition:g.c.generated}:{}),format:'koa.plan/1.0',edition:g.edition||1,id:g.c.id,title:g.c.title,domain:g.c.domain,trigger:g.c.hook,start:g.c.start,finish:g.c.finish,measure:g.c.measure,discussion:g.c.discussion,systems:g.c.systems,roles:g.c.roles,stages:g.c.stages,tests:g.c.tests,steps:g.steps,edges:g.edges,levels:g.rank,stats:g.stats,
       patterns:used,principles:[...new Set(used.flatMap(m=>m.principles))].map(k=>principles[k]),
       operations:[...new Set(used.flatMap(m=>m.operations))].map(k=>operations[k])};
   }
@@ -195,6 +262,6 @@ function createWorkflow(data) {
     }
     return b;
   }
-  return {shippingDemo,compose,patterns,principles,operations,cases,format,fresh,compile,graph,event,revise,replay,status,children,variants,documentOf};
+  return {shippingDemo,compose,composeScenario:input=>composer.compose(input).custom,compositionGroups:composer.groups,actorOf,authorityMissing,handoffStatus,publicNotice,patterns,principles,operations,cases,format,fresh,compile,graph,event,revise,replay,status,children,variants,documentOf};
 }
 if(typeof module!=='undefined'&&module.exports)module.exports=createWorkflow;

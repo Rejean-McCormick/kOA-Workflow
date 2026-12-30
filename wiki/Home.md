@@ -6,7 +6,7 @@ kOA-Workflow brings together the *Workflow Codex* field guide and the offline Wo
 
 ## Start with a role
 
-Open the saved `kOA-Workflow-Studio.html` file. **100 roles** offers 100 short workflows across ten sectors. Choose **12 to try first** or search for a role in English or French. **Index français** switches the directory to French. The detailed simulations run in English.
+Open the saved `kOA-Workflow-Studio.html` file. Studio starts in **500 journeys**, with five guided rehearsals per role. Search for `W071-03` to try a journey. Select **100 roles → 12 to try first** to explore the original role workflows. **Index français** switches the role directory to French.
 
 Try **W031 · Cabinet minister**. A homepage claims a Saturday service is available everywhere, but only two regions qualify. Choose **Brief → Rehearse the interruption** to see what the web editor must check before publishing. [Getting started](Getting-Started.md) walks through the decisions.
 
@@ -46,3 +46,10 @@ The packing list and dock reservation remain usable while the repair is under re
 ## Scope
 
 Each role workflow has one optional interruption. The 14 longer workshops have 448 combinations of conditions across their stories. The simulator records a facilitator’s choices and illustrates dependencies. Use fictional data. The outcomes, confirmations and access boundaries require human review before implementation in a live service.
+
+
+<!-- orkestra-workflow-navigation-20261229:begin -->
+## Work with OrKestra
+
+[OrKestra](https://github.com/Rejean-McCormick/OrKestra/wiki) organizes reusable role and environment recipes. Its optional local launcher v3 can open the original W role and D decision in the offline Studio. Continue to use this Studio for workflow design, dependencies, fictional rehearsal and recovery; OrKestra owns the composition plan, not the simulator.
+<!-- orkestra-workflow-navigation-20261229:end -->

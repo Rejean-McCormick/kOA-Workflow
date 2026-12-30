@@ -76,3 +76,9 @@ A future Graph adapter can read `steps` and `edges` from the plan. An audit adap
 - Review actual authority, consent, data minimization, escalation and denial with the people involved. A role label in a file provides no authentication.
 - Pilot one transition at a time. Compare work and waiting time separately, collect reports from both sides, and stop a rollout on an unresolved material error.
 - Preserve external evidence and versioned inputs in the responsible system. A mutable JSON file is a design record and offers no tamper protection.
+
+## Generated examples (1.2)
+
+The explicit input format `koa.compose/1.0` is described in [composition.md](composition.md). A generated custom session adds an optional `custom.composition` input to the existing session container. Replay recompiles the protected graph and rejects unexpected owner, dependency, pattern or checkpoint changes. A `recover` event references the affected step and requires the pending recovery task's actor, a note and explicit confirmation. Recovery tasks are derived deterministically from events; no additional mutable task database or external state is implied.
+
+The plan includes the composition input, source references and dependency reasons. The separate `koa.public-notice/1.0` projection excludes full workflow and event details. Do not publish the plan or session as a resident view. Older reference case and ordinary custom exports remain byte-compatible.

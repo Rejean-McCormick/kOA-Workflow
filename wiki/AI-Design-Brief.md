@@ -26,3 +26,8 @@ In Studio, choose a case and switch on one condition. Under **Files**, export **
 | What cannot be inferred from the graph? | Whether the evidence is truthful, how much time the change saves or whether the role has authority in the real organization. |
 
 For review criteria, see [Validation and field testing](Validation-and-Field-Testing.md).
+
+
+## Composed example
+
+Use an explicit composition input and its resolved plan to distinguish the supplied outcome, role labels, scope, evidence and mandate references from design proposals. Review each prerequisite reason and catalogue source decision. Test selective invalidation, public projection and a refused handoff with outgoing ownership preserved until an explicitly designated alternate accepts. Do not infer professional authorization from a role title or treat a simulator receipt as a live integration.

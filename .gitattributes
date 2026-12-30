@@ -10,3 +10,7 @@ examples/furniture-plan.json linguist-generated=true
 
 # Markdown hard line breaks in the generated reference.
 Workflow-Codex.md whitespace=-blank-at-eol
+
+# Preserve owner-supplied Windows utilities byte for byte.
+GitSink.bat -text whitespace=cr-at-eol
+ZmartZnap.pyw -text

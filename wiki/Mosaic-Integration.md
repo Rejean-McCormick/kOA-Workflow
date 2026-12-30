@@ -47,3 +47,10 @@ The plan command prints a separate design. To reproduce it in Studio, enable **T
 - Before any real handoff, define who can assign work, how the recipient acknowledges it and what the audience may see. Opening a link changes no decision status.
 
 [Case library](Case-Library.md) · [Designing workstations](Designing-Workstations.md) · [Home](Home.md)
+
+
+<!-- orkestra-workflow-navigation-20261229:begin -->
+## Separate local reference to OrKestra
+
+Existing Mosaic and ordinary Studio links remain unchanged. The optional OrKestra launcher v3 uses a local role/decision fragment of the form `#W071/D03/orkestra`. The marker only exposes the assisted return affordance; it carries no input data, user identity, permission, effect receipt or session. A valid W/D link selects the original Studio decision, and its existing prerequisites and confirmations still apply. OrKestra may combine role analogies in different settings, but does not replace the native graph. This is separate from Mosaic native task mappings and does not qualify a Wormhole or IK integration.
+<!-- orkestra-workflow-navigation-20261229:end -->

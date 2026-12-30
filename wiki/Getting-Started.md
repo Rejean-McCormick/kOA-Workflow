@@ -8,6 +8,10 @@ Download `kOA-Workflow-Studio.html` and open the saved file in a recent desktop 
 
 You play all the roles. Use fictional details throughout. The studio records simulated decisions locally and sends nothing to the workshop or library.
 
+## Rehearse a guided journey
+
+Studio opens to **500 journeys**. Search for `W071-03` and open the result. Use **Next** to step through the event log. Select **Incident** or **Resolution** to jump to a saved example. Select **Take over here** to continue from the selected event in your own attempt. Use **100 roles** to switch to the role decision graphs.
+
 ## Check a public notice in W031
 
 1. In **100 roles**, choose **12 to try first** and search for `W031`, `Cabinet minister` or `Ministre`. **Index français** changes the directory labels and mission summaries. Choose **English index** to follow the English button names below.
@@ -38,3 +42,12 @@ Under **Files**, choose **Save session · JSON** to keep your notes, selections 
 Continue with [Simulation and Recovery](Simulation-and-Recovery.md) or [Building a Workflow](Building-a-Workflow.md).
 
 [Home](Home.md)
+
+
+<!-- orkestra-workflow-navigation-20261229:begin -->
+## Open a role from OrKestra
+
+With the optional bridge installed in the two sibling source checkouts, choose a model in the OrKestra launcher, then **Related workflows**, a W role and a D decision. Review its M pattern and source evidence before choosing **Open in Workflow Studio**. The local Studio opens the original decision, e.g. `#W071/D03/orkestra`, without importing a plan or marking a decision accepted.
+
+**Return to OrKestra** shows application-switch instructions: use Alt+Tab or the taskbar on Windows to return to the launcher that is still open. Export your Studio session in **Files** before closing the browser tab if needed. The browser deliberately does not launch or focus a native process; the Studio keeps its own local rehearsal. [OrKestra guide](https://github.com/Rejean-McCormick/OrKestra/wiki/Getting-Started).
+<!-- orkestra-workflow-navigation-20261229:end -->

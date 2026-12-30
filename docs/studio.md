@@ -1,12 +1,18 @@
 # kOA Workflow Studio
 
-English edition 1.1 with a bilingual directory · A local design and rehearsal tool for organizing work across applications.
+Edition 1.2.1 · A local design and rehearsal tool with a bilingual role directory and 500 guided journeys.
 
 Open [kOA-Workflow-Studio.html](../kOA-Workflow-Studio.html) in a recent desktop browser. The file is self-contained. All data and fonts are included. You can use it offline without a server or a build step. The browser runs every role as a facilitator. Use fictional information only.
 
+## Explore 500 guided journeys
+
+Studio opens to **500 journeys**. Each of the 100 roles has five scenarios. Search by role, task or journey code such as `W071-03`. **Next** follows the event log. **Incident** and **Resolution** jump to saved examples. Choose **Take over here** to rehearse from the event you are viewing. Export the attempt from **Files** if you need to keep it outside this browser. The French case evidence keeps its original wording.
+
+The [journey guide](studio-500.md) covers replay controls, attempt storage and the source files behind the 500 journeys.
+
 ## Explore 100 role workflows
 
-Choose **Index français** to switch the [role index](roles.md) and mission summaries. The detailed simulations use English. Search by role, task, application, ID or pattern. Pick **12 to try first** to sample different kinds of handoff, or **Koali links** to explore roles from the original workshops and related functions. The employment filter uses figures for whole occupational groups in Québec.
+Select **100 roles** to open the role directory. Choose **Index français** to switch the [role index](roles.md) and mission summaries. The original role simulations use English. Search by role, task, application, ID or pattern. Pick **12 to try first** to sample different kinds of handoff, or **Koali links** to explore roles from the original workshops and related functions. The employment filter uses figures for whole occupational groups in Québec.
 
 Open **Brief** to see the trigger, expected result, privacy limits and measure. **Open** takes you to the current rehearsal. **Rehearse the interruption** activates R1 and opens the affected checkpoint. The change can reopen work that depends on the checkpoint. Use **Layout** to compare the stations and **History** to trace the consequences.
 
@@ -19,6 +25,14 @@ Each role has one condition. **W039** follows a lawyer coordinating two versions
 3. Reopen D13 and state what changed. D15 and D16 lose permission to proceed. The parallel packing record D14 and dock booking D10 survive. Open **History** to see why.
 4. Enable **The camera is on loan**. R4 enters before the repair. Compare the two designs under **Layout**. Inspect what Rémi needs from Judith and what should appear at the receiving station.
 5. Choose **Files** to keep the session or export the plan, AI instructions or print view. A session stores your notes and earlier editions. A plan contains the design and its definitions.
+
+## Compose from explicit inputs
+
+Choose **Compose a workflow** in the directory or **Create → Compose from explicit inputs** in Studio. Select one of three fictional input examples, edit the JSON, generate and review the draft. The graph maintains explicit role assignments, work item and version, scoped evidence, and one reason for each prerequisite. Each step links back to actual catalogue decisions.
+
+The municipal example permits A to advance while B waits. Use **Files → Open a saved session or composition input** to open the [partial](../examples/street-partial-session.json), [refusal](../examples/street-refusal-session.json) or [correction](../examples/street-correction-session.json) rehearsal. Use **Resident notice preview** to inspect the allowlisted public output. Record recovery tasks as their displayed owner. Only the designated alternate can accept the redirected offer, and the outgoing assignment remains until acceptance.
+
+Use **Files** to save the explicit input, resolved plan, public notice only or full session. The generated graph's protected dependencies and responsibility labels are not editable in place; recompose the input to alter them. Edit descriptive prose and stations before recording events. Preserve the original session when creating a new draft. See the [composition guide](composition.md) for the model, source comparisons and limits.
 
 ## Compose another workflow
 
@@ -74,6 +88,8 @@ node tools/cli.js mosaic
 ```
 
 CLI commands print their results to standard output. Redirect to a new file to keep a variant. Sessions and starter drafts open in Studio. Plans are analysis exports. For a reproducible historical run, retain the same release of the dictionaries and case files as the session.
+
+For the optional browser rehearsal check, run `node tools/composition-browser-smoke.js` with Playwright and Chromium. The script exercises the standalone Studio, including `#W071/D03/orkestra` and the return instructions. Set `CHROME_BIN` if using a local Chromium executable.
 
 Optional publication tools use Python 3 with ReportLab for both PDF books and Node with Playwright and Chromium for the handouts. Set `CHROME_BIN` if supplying your own browser.
 

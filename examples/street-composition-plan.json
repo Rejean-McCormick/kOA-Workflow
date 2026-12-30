@@ -1,0 +1,2896 @@
+{
+  "composition": {
+    "input": {
+      "format": "koa.compose/1.0",
+      "template": "street",
+      "title": "One street, two sections",
+      "outcome": "Residents confirm each approved notice; whole-street reopening waits for both sections. The shift has an accepted owner and the staffing concern has separate follow-up.",
+      "workItem": "CH-DEMO-17",
+      "version": "commission-v1",
+      "roles": {
+        "outgoing": "Alex · outgoing foreperson",
+        "incoming": "Morgan · proposed relief lead",
+        "backup": "Taylor · designated alternate",
+        "crew": "Section crew",
+        "engineer": "Plan engineer",
+        "inspector": "Section inspector",
+        "city": "Designated city official",
+        "resident": "Resident",
+        "union": "Union representative"
+      },
+      "channels": {
+        "operations": "Orgo",
+        "plans": "Orgo · Plan register",
+        "staffing": "Orgo · Staffing",
+        "public": "Konnaxion",
+        "union": "Private union channel"
+      },
+      "scope": [
+        {
+          "id": "A",
+          "version": "P2-A",
+          "work": "A12 progress and access check; confirm remaining tasks.",
+          "evidence": {
+            "progress": "A-PROGRESS-01",
+            "plan": "A-PLAN-P2",
+            "finding": "A-FINDING-01",
+            "access": "A-ACCESS-01"
+          },
+          "public": {
+            "timing": "Monday, 4 pm (fictional)",
+            "access": "Section A open to vehicles and pedestrians after field confirmation.",
+            "feedback": "Konnaxion · My street → Feedback"
+          }
+        },
+        {
+          "id": "B",
+          "version": "P1-B",
+          "work": "B12 waits for a separate progress submission.",
+          "evidence": {
+            "plan": "B-PLAN-P1"
+          },
+          "public": {
+            "timing": "Tuesday, 10 am (fictional)",
+            "access": "Section B open after its own field confirmation.",
+            "feedback": "Konnaxion · My street → Feedback"
+          }
+        }
+      ],
+      "authority": {
+        "incoming": "DEMO-COVERAGE-01",
+        "backup": "DEMO-COVERAGE-02",
+        "engineer": "DEMO-PLAN-MANDATE",
+        "inspector": "DEMO-INSPECTION-MANDATE",
+        "city": "DEMO-CITY-DESIGNATION"
+      },
+      "separateReview": true,
+      "interruptions": [
+        "handoff-refusal",
+        "finding-withdrawal"
+      ]
+    },
+    "trace": {
+      "L01": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W031/D01",
+          "W063/D04",
+          "W005/D01",
+          "W009/D01"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [],
+        "purpose": "Set the scope",
+        "authority": null
+      },
+      "L02": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The offer must identify the governed case and versions."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      },
+      "L03": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D02",
+          "W010/D02",
+          "W024/D03",
+          "W029/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Coverage must match the offered duties and scope."
+          }
+        ],
+        "purpose": "Assign responsibility",
+        "authority": {
+          "role": "Morgan · proposed relief lead",
+          "reference": "DEMO-COVERAGE-01"
+        }
+      },
+      "L04": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Verify the cut-off independently of staffing."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": null
+      },
+      "L05": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D04",
+          "W022/D04",
+          "W046/D04",
+          "W050/D06"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L03",
+            "why": "The proposed receiver must have an explicit mandate."
+          },
+          {
+            "from": "L04",
+            "why": "The receiver needs the verified open work, not just a roster entry."
+          }
+        ],
+        "purpose": "Coordinate teams",
+        "authority": null
+      },
+      "L06": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W021/D05",
+          "W062/D05",
+          "ksm-roadworks/D08",
+          "W003/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L05",
+            "why": "Ownership transfers only after identified work and coverage have been reviewed."
+          }
+        ],
+        "purpose": "Take over a shift",
+        "authority": {
+          "role": "Morgan · proposed relief lead",
+          "reference": "DEMO-COVERAGE-01"
+        }
+      },
+      "L07": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W035/D03",
+          "ksm-roadworks/D04",
+          "W001/D02",
+          "W006/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "A progress report must name the commissioned section."
+          }
+        ],
+        "purpose": "Record observations",
+        "authority": null
+      },
+      "L08": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L07",
+            "why": "The foreperson must submit the crew observation against its section."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      },
+      "L09": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W021/D02",
+          "W031/D02",
+          "W035/D02",
+          "W061/D03"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The applicable plan revision is independent of crew progress."
+          }
+        ],
+        "purpose": "Verify the source",
+        "authority": {
+          "role": "Plan engineer",
+          "reference": "DEMO-PLAN-MANDATE"
+        }
+      },
+      "L10": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L08",
+            "why": "Inspection must address submitted evidence for this section."
+          },
+          {
+            "from": "L09",
+            "why": "Inspection must cite the applicable revision for this section."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": {
+          "role": "Section inspector",
+          "reference": "DEMO-INSPECTION-MANDATE"
+        }
+      },
+      "L11": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W035/D03",
+          "ksm-roadworks/D04",
+          "W001/D02",
+          "W006/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "A progress report must name the commissioned section."
+          }
+        ],
+        "purpose": "Record observations",
+        "authority": null
+      },
+      "L12": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L11",
+            "why": "The foreperson must submit the crew observation against its section."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      },
+      "L13": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W021/D02",
+          "W031/D02",
+          "W035/D02",
+          "W061/D03"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The applicable plan revision is independent of crew progress."
+          }
+        ],
+        "purpose": "Verify the source",
+        "authority": {
+          "role": "Plan engineer",
+          "reference": "DEMO-PLAN-MANDATE"
+        }
+      },
+      "L14": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L12",
+            "why": "Inspection must address submitted evidence for this section."
+          },
+          {
+            "from": "L13",
+            "why": "Inspection must cite the applicable revision for this section."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": {
+          "role": "Section inspector",
+          "reference": "DEMO-INSPECTION-MANDATE"
+        }
+      },
+      "L15": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W031/D05",
+          "W061/D05",
+          "ksm-roadworks/D12",
+          "W009/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L10",
+            "why": "Separate review is permitted only for this section’s verified finding."
+          }
+        ],
+        "purpose": "Authorize a step",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      },
+      "L16": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "ksm-roadworks/D13",
+          "W095/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L15",
+            "why": "Authorization is not evidence that access is physically restored."
+          }
+        ],
+        "purpose": "Restore service",
+        "authority": null
+      },
+      "L17": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W031/D04",
+          "W007/D03",
+          "W015/D05",
+          "W030/D04"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L15",
+            "why": "The preview must respect the authorized scope."
+          },
+          {
+            "from": "L16",
+            "why": "Actual access must be separately observed before making a reopening claim."
+          }
+        ],
+        "purpose": "Adapt the result to its audience",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      },
+      "L18": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W031/D06",
+          "W035/D05",
+          "W001/D05",
+          "W013/D06"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L17",
+            "why": "Publish only the reviewed public preview."
+          }
+        ],
+        "purpose": "Publish a version",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      },
+      "L19": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W035/D06",
+          "ksm-roadworks/D11",
+          "W004/D05",
+          "W049/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L18",
+            "why": "The recipient must receive the approved public notice, not an internal record."
+          }
+        ],
+        "purpose": "Accept a delivery",
+        "authority": null
+      },
+      "L20": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W031/D05",
+          "W061/D05",
+          "ksm-roadworks/D12",
+          "W009/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L14",
+            "why": "Separate review is permitted only for this section’s verified finding."
+          }
+        ],
+        "purpose": "Authorize a step",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      },
+      "L21": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "ksm-roadworks/D13",
+          "W095/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L20",
+            "why": "Authorization is not evidence that access is physically restored."
+          }
+        ],
+        "purpose": "Restore service",
+        "authority": null
+      },
+      "L22": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W031/D04",
+          "W007/D03",
+          "W015/D05",
+          "W030/D04"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L20",
+            "why": "The preview must respect the authorized scope."
+          },
+          {
+            "from": "L21",
+            "why": "Actual access must be separately observed before making a reopening claim."
+          }
+        ],
+        "purpose": "Adapt the result to its audience",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      },
+      "L23": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W031/D06",
+          "W035/D05",
+          "W001/D05",
+          "W013/D06"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L22",
+            "why": "Publish only the reviewed public preview."
+          }
+        ],
+        "purpose": "Publish a version",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      },
+      "L24": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W035/D06",
+          "ksm-roadworks/D11",
+          "W004/D05",
+          "W049/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L23",
+            "why": "The recipient must receive the approved public notice, not an internal record."
+          }
+        ],
+        "purpose": "Accept a delivery",
+        "authority": null
+      },
+      "L25": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W031/D05",
+          "W061/D05",
+          "ksm-roadworks/D12",
+          "W009/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L16",
+            "why": "Whole-street authorization requires actual access confirmation for every commissioned section."
+          },
+          {
+            "from": "L21",
+            "why": "Whole-street authorization requires actual access confirmation for every commissioned section."
+          }
+        ],
+        "purpose": "Authorize a step",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      },
+      "L26": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W019/D01",
+          "W084/D01"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The staffing concern may be addressed separately once the case is identified."
+          }
+        ],
+        "purpose": "Handle a challenge",
+        "authority": null
+      }
+    },
+    "handoffs": {
+      "L06": {
+        "outgoing": "Alex · outgoing foreperson",
+        "incoming": "Morgan · proposed relief lead",
+        "backup": "Taylor · designated alternate",
+        "backupAuthority": "DEMO-COVERAGE-02",
+        "station": "Orgo · Staffing · CH-DEMO-17 → Refused handoff",
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A; B @ P1-B"
+      }
+    },
+    "publications": {
+      "L18": {
+        "owner": "Designated city official",
+        "station": "Konnaxion · CH-DEMO-17 → A / Notice correction",
+        "section": "A",
+        "scope": "A @ P2-A",
+        "public": {
+          "timing": "Monday, 4 pm (fictional)",
+          "access": "Section A open to vehicles and pedestrians after field confirmation.",
+          "feedback": "Konnaxion · My street → Feedback"
+        }
+      },
+      "L23": {
+        "owner": "Designated city official",
+        "station": "Konnaxion · CH-DEMO-17 → B / Notice correction",
+        "section": "B",
+        "scope": "B @ P1-B",
+        "public": {
+          "timing": "Tuesday, 10 am (fictional)",
+          "access": "Section B open after its own field confirmation.",
+          "feedback": "Konnaxion · My street → Feedback"
+        }
+      }
+    },
+    "gaps": [
+      "Missing progress evidence for B @ P1-B. Obtain and review before accepting the corresponding step.",
+      "Missing finding evidence for B @ P1-B. Obtain and review before accepting the corresponding step.",
+      "Missing access evidence for B @ P1-B. Obtain and review before accepting the corresponding step."
+    ]
+  },
+  "format": "koa.plan/1.0",
+  "edition": 1,
+  "id": "custom",
+  "title": "One street, two sections",
+  "domain": "Generated example · Review required",
+  "trigger": "Start CH-DEMO-17 @ commission-v1 within A @ P2-A; B @ P1-B.",
+  "start": "Start CH-DEMO-17 @ commission-v1 within A @ P2-A; B @ P1-B.",
+  "finish": "Residents confirm each approved notice; whole-street reopening waits for both sections. The shift has an accepted owner and the staffing concern has separate follow-up.",
+  "measure": "Measure elapsed time from intake to final evidence, excluding rehearsals.",
+  "discussion": "Who can verify whether the outcome was useful?",
+  "systems": [
+    "Orgo",
+    "Orgo · Plan register",
+    "Orgo · Staffing",
+    "Konnaxion",
+    "Private union channel"
+  ],
+  "roles": [
+    {
+      "name": "Alex · outgoing foreperson",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · CH-DEMO-17 → Scope register",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Morgan · proposed relief lead",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · CH-DEMO-17 → Accept shift",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Section crew",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · CH-DEMO-17 → A / Crew progress",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Plan engineer",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · Plan register · CH-DEMO-17 → A / Plan register",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Section inspector",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · CH-DEMO-17 → A / Finding",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Designated city official",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · CH-DEMO-17 → A / City review",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Resident",
+      "role": "Proposed scenario role",
+      "entry": "Konnaxion · CH-DEMO-17 → A / Resident notice",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Union representative",
+      "role": "Proposed scenario role",
+      "entry": "Private union channel · CH-DEMO-17 → Private staffing concern",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    },
+    {
+      "name": "Taylor · designated alternate",
+      "role": "Proposed scenario role",
+      "entry": "Orgo · Staffing · CH-DEMO-17 → Refused handoff",
+      "limit": "Explicit scenario designation only; no real authority or access implied.",
+      "resume": "CH-DEMO-17 @ commission-v1 · Last accepted evidence, current scope and outstanding work."
+    }
+  ],
+  "stages": [
+    {
+      "id": "T0",
+      "title": "Custom workflow",
+      "tasks": []
+    }
+  ],
+  "tests": [
+    {
+      "event": "One section is ready; another is waiting.",
+      "response": "Review only the permitted section; the whole-street decision waits.",
+      "proof": "Independent finding and access prerequisites."
+    },
+    {
+      "event": "A published finding is withdrawn.",
+      "response": "Reopen the affected finding; its dependent publication becomes invalid and a correction task is created.",
+      "proof": "Unaffected decisions survive; correction owner and previous evidence remain in history."
+    },
+    {
+      "event": "The receiving lead declines the handoff.",
+      "response": "Outgoing owner resolves the refusal and the designated alternate explicitly accepts.",
+      "proof": "Responsibility remains with the outgoing owner until acceptance."
+    }
+  ],
+  "steps": [
+    {
+      "id": "L01",
+      "pattern": "M03",
+      "actor": "Alex · outgoing foreperson",
+      "place": "Orgo · CH-DEMO-17 → Scope register",
+      "needs": [],
+      "action": "Set the scope for CH-DEMO-17 @ commission-v1. Keep section versions separate: A @ P2-A; B @ P1-B.",
+      "proof": "Commission, work item, scope and explicit section-review rule.",
+      "guard": true,
+      "entry": "People expect different outcomes from the same assignment.",
+      "result": "The team can estimate the work against an agreed scope.",
+      "recovery": "If an addition is still under discussion, record it as a separate change request.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "People expect different outcomes from the same assignment.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W031/D01",
+          "W063/D04",
+          "W005/D01",
+          "W009/D01"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [],
+        "purpose": "Set the scope",
+        "authority": null
+      }
+    },
+    {
+      "id": "L02",
+      "pattern": "M22",
+      "actor": "Alex · outgoing foreperson",
+      "place": "Orgo · CH-DEMO-17 → Shift offer",
+      "needs": [
+        "L01"
+      ],
+      "action": "Record open work and the version for each scope item. A: A12 progress and access check; confirm remaining tasks.; B: B12 waits for a separate progress submission.",
+      "proof": "Dated offer listing last accepted evidence, open work, holds and A @ P2-A; B @ P1-B.",
+      "guard": false,
+      "entry": "An intervention has just changed a case, an object or a result.",
+      "result": "Offer sent; Alex · outgoing foreperson retains responsibility until acceptance.",
+      "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An intervention has just changed a case, an object or a result.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The offer must identify the governed case and versions."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      }
+    },
+    {
+      "id": "L03",
+      "pattern": "M11",
+      "actor": "Alex · outgoing foreperson",
+      "place": "Orgo · Staffing · CH-DEMO-17 → Coverage register",
+      "needs": [
+        "L02"
+      ],
+      "action": "Verify the designated incoming lead and permitted recovery candidate.",
+      "proof": "Explicit incoming designation DEMO-COVERAGE-01; standby DEMO-COVERAGE-02.",
+      "guard": true,
+      "entry": "A defined task needs a qualified person to see it through.",
+      "result": "The task shows its owner and appears in that person’s worklist.",
+      "recovery": "If the person declines, return the task to the assignment queue with the reason.",
+      "visible": "Staffing roles only; no personal reasons on the shared board.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A defined task needs a qualified person to see it through.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D02",
+          "W010/D02",
+          "W024/D03",
+          "W029/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Coverage must match the offered duties and scope."
+          }
+        ],
+        "purpose": "Assign responsibility",
+        "authority": {
+          "role": "Morgan · proposed relief lead",
+          "reference": "DEMO-COVERAGE-01"
+        }
+      }
+    },
+    {
+      "id": "L04",
+      "pattern": "M32",
+      "actor": "Alex · outgoing foreperson",
+      "place": "Orgo · Plan register · CH-DEMO-17 → Last accepted record",
+      "needs": [
+        "L02"
+      ],
+      "action": "Compare the offer with the last accepted record and versions.",
+      "proof": "Verified cutoff, first open item and holds. A: A-PROGRESS-01 / A-PLAN-P2; B: progress reference missing / B-PLAN-P1",
+      "guard": true,
+      "entry": "A result and its checklist are ready for inspection.",
+      "result": "Conforming work moves to a decision and specific defects go back for correction.",
+      "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A result and its checklist are ready for inspection.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L02",
+            "why": "Verify the cut-off independently of staffing."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": null
+      }
+    },
+    {
+      "id": "L05",
+      "pattern": "M29",
+      "actor": "Alex · outgoing foreperson",
+      "place": "Orgo · CH-DEMO-17 → Handoff review",
+      "needs": [
+        "L03",
+        "L04"
+      ],
+      "action": "Match coverage to the open work and retain the outgoing assignment.",
+      "proof": "Named receiver, verified cut-off and next reporting commitment.",
+      "guard": false,
+      "entry": "Several teams depend on a shared milestone or resource.",
+      "result": "The teams’ calendars show the same handover dates.",
+      "recovery": "If a delay affects other work, review dates with the teams that depend on it.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "Several teams depend on a shared milestone or resource.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W062/D04",
+          "W022/D04",
+          "W046/D04",
+          "W050/D06"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L03",
+            "why": "The proposed receiver must have an explicit mandate."
+          },
+          {
+            "from": "L04",
+            "why": "The receiver needs the verified open work, not just a roster entry."
+          }
+        ],
+        "purpose": "Coordinate teams",
+        "authority": null
+      }
+    },
+    {
+      "id": "L06",
+      "pattern": "M27",
+      "actor": "Morgan · proposed relief lead",
+      "place": "Orgo · CH-DEMO-17 → Accept shift",
+      "needs": [
+        "L05"
+      ],
+      "action": "Open CH-DEMO-17 @ commission-v1 and restate the first open item, versions, holds and next update before accepting.",
+      "proof": "Explicit receipt and acceptance for A @ P2-A; B @ P1-B.",
+      "guard": true,
+      "entry": "A shift change leaves work in progress and alerts to monitor.",
+      "result": "Accepted handoff transfers responsibility to the recorded receiver.",
+      "recovery": "If declined, return to Alex · outgoing foreperson at Orgo · Staffing · CH-DEMO-17 → Refused handoff; no reassignment until the designated alternate accepts.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A shift change leaves work in progress and alerts to monitor.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W021/D05",
+          "W062/D05",
+          "ksm-roadworks/D08",
+          "W003/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L05",
+            "why": "Ownership transfers only after identified work and coverage have been reviewed."
+          }
+        ],
+        "purpose": "Take over a shift",
+        "authority": {
+          "role": "Morgan · proposed relief lead",
+          "reference": "DEMO-COVERAGE-01"
+        }
+      }
+    },
+    {
+      "id": "L07",
+      "pattern": "M17",
+      "actor": "Section crew",
+      "place": "Orgo · CH-DEMO-17 → A / Crew progress",
+      "needs": [
+        "L01"
+      ],
+      "action": "Record observed progress only for A @ P2-A.",
+      "proof": "Dated scope-specific progress record. Candidate reference: A-PROGRESS-01. Verify it; presence is not acceptance.",
+      "guard": false,
+      "entry": "A decision depends on facts that someone must gather in the field.",
+      "result": "The team can interpret the observations in context.",
+      "recovery": "If a value looks unlikely, preserve the original reading and repeat the measurement.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A decision depends on facts that someone must gather in the field.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W035/D03",
+          "ksm-roadworks/D04",
+          "W001/D02",
+          "W006/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "A progress report must name the commissioned section."
+          }
+        ],
+        "purpose": "Record observations",
+        "authority": null
+      }
+    },
+    {
+      "id": "L08",
+      "pattern": "M22",
+      "actor": "Alex · outgoing foreperson",
+      "place": "Orgo · CH-DEMO-17 → A / Progress submission",
+      "needs": [
+        "L07"
+      ],
+      "action": "Submit section A @ P2-A progress and retain the source observation.",
+      "proof": "Progress submission linked to A @ P2-A.",
+      "guard": false,
+      "entry": "An intervention has just changed a case, an object or a result.",
+      "result": "Another person can reconstruct the intervention from the case file.",
+      "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An intervention has just changed a case, an object or a result.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L07",
+            "why": "The foreperson must submit the crew observation against its section."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      }
+    },
+    {
+      "id": "L09",
+      "pattern": "M38",
+      "actor": "Plan engineer",
+      "place": "Orgo · Plan register · CH-DEMO-17 → A / Plan register",
+      "needs": [
+        "L01"
+      ],
+      "action": "Identify and verify the applicable revision for A @ P2-A. Do not extend its authority.",
+      "proof": "Approved plan source and effective scope. Candidate reference: A-PLAN-P2. Verify it; presence is not acceptance.",
+      "guard": true,
+      "entry": "A claim that may influence a decision relies on a secondhand reference.",
+      "result": "The verified fact can inform the decision within the limits of its source.",
+      "recovery": "If the source cannot be found, mark the claim as uncertain and seek independent confirmation.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A claim that may influence a decision relies on a secondhand reference.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W021/D02",
+          "W031/D02",
+          "W035/D02",
+          "W061/D03"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The applicable plan revision is independent of crew progress."
+          }
+        ],
+        "purpose": "Verify the source",
+        "authority": {
+          "role": "Plan engineer",
+          "reference": "DEMO-PLAN-MANDATE"
+        }
+      }
+    },
+    {
+      "id": "L10",
+      "pattern": "M32",
+      "actor": "Section inspector",
+      "place": "Orgo · CH-DEMO-17 → A / Finding",
+      "needs": [
+        "L08",
+        "L09"
+      ],
+      "action": "Record a separate finding for A @ P2-A and hold discrepant evidence.",
+      "proof": "Dated finding citing the submitted progress and approved plan. Candidate reference: A-FINDING-01. Verify it; presence is not acceptance.",
+      "guard": true,
+      "entry": "A result and its checklist are ready for inspection.",
+      "result": "Conforming work moves to a decision and specific defects go back for correction.",
+      "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A result and its checklist are ready for inspection.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L08",
+            "why": "Inspection must address submitted evidence for this section."
+          },
+          {
+            "from": "L09",
+            "why": "Inspection must cite the applicable revision for this section."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": {
+          "role": "Section inspector",
+          "reference": "DEMO-INSPECTION-MANDATE"
+        }
+      }
+    },
+    {
+      "id": "L11",
+      "pattern": "M17",
+      "actor": "Section crew",
+      "place": "Orgo · CH-DEMO-17 → B / Crew progress",
+      "needs": [
+        "L01"
+      ],
+      "action": "Record observed progress only for B @ P1-B.",
+      "proof": "Dated scope-specific progress record. Missing reference: obtain evidence before confirming.",
+      "guard": false,
+      "entry": "A decision depends on facts that someone must gather in the field.",
+      "result": "The team can interpret the observations in context.",
+      "recovery": "If a value looks unlikely, preserve the original reading and repeat the measurement.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A decision depends on facts that someone must gather in the field.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W035/D03",
+          "ksm-roadworks/D04",
+          "W001/D02",
+          "W006/D02"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "A progress report must name the commissioned section."
+          }
+        ],
+        "purpose": "Record observations",
+        "authority": null
+      }
+    },
+    {
+      "id": "L12",
+      "pattern": "M22",
+      "actor": "Alex · outgoing foreperson",
+      "place": "Orgo · CH-DEMO-17 → B / Progress submission",
+      "needs": [
+        "L11"
+      ],
+      "action": "Submit section B @ P1-B progress and retain the source observation.",
+      "proof": "Progress submission linked to B @ P1-B.",
+      "guard": false,
+      "entry": "An intervention has just changed a case, an object or a result.",
+      "result": "Another person can reconstruct the intervention from the case file.",
+      "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An intervention has just changed a case, an object or a result.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W062/D01",
+          "W064/D05",
+          "W001/D03",
+          "W004/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L11",
+            "why": "The foreperson must submit the crew observation against its section."
+          }
+        ],
+        "purpose": "Document the work",
+        "authority": null
+      }
+    },
+    {
+      "id": "L13",
+      "pattern": "M38",
+      "actor": "Plan engineer",
+      "place": "Orgo · Plan register · CH-DEMO-17 → B / Plan register",
+      "needs": [
+        "L01"
+      ],
+      "action": "Identify and verify the applicable revision for B @ P1-B. Do not extend its authority.",
+      "proof": "Approved plan source and effective scope. Candidate reference: B-PLAN-P1. Verify it; presence is not acceptance.",
+      "guard": true,
+      "entry": "A claim that may influence a decision relies on a secondhand reference.",
+      "result": "The verified fact can inform the decision within the limits of its source.",
+      "recovery": "If the source cannot be found, mark the claim as uncertain and seek independent confirmation.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A claim that may influence a decision relies on a secondhand reference.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W021/D02",
+          "W031/D02",
+          "W035/D02",
+          "W061/D03"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The applicable plan revision is independent of crew progress."
+          }
+        ],
+        "purpose": "Verify the source",
+        "authority": {
+          "role": "Plan engineer",
+          "reference": "DEMO-PLAN-MANDATE"
+        }
+      }
+    },
+    {
+      "id": "L14",
+      "pattern": "M32",
+      "actor": "Section inspector",
+      "place": "Orgo · CH-DEMO-17 → B / Finding",
+      "needs": [
+        "L12",
+        "L13"
+      ],
+      "action": "Record a separate finding for B @ P1-B and hold discrepant evidence.",
+      "proof": "Dated finding citing the submitted progress and approved plan. Missing reference: obtain evidence before confirming.",
+      "guard": true,
+      "entry": "A result and its checklist are ready for inspection.",
+      "result": "Conforming work moves to a decision and specific defects go back for correction.",
+      "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A result and its checklist are ready for inspection.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W062/D03",
+          "W064/D04",
+          "ksm-roadworks/D10",
+          "W006/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L12",
+            "why": "Inspection must address submitted evidence for this section."
+          },
+          {
+            "from": "L13",
+            "why": "Inspection must cite the applicable revision for this section."
+          }
+        ],
+        "purpose": "Check against criteria",
+        "authority": {
+          "role": "Section inspector",
+          "reference": "DEMO-INSPECTION-MANDATE"
+        }
+      }
+    },
+    {
+      "id": "L15",
+      "pattern": "M35",
+      "actor": "Designated city official",
+      "place": "Orgo · CH-DEMO-17 → A / City review",
+      "needs": [
+        "L10"
+      ],
+      "action": "Review proposed reopening for A @ P2-A only. Record a distinct municipal authorization.",
+      "proof": "Explicit municipal decision naming the section, conditions and version.",
+      "guard": true,
+      "entry": "The next step requires clearance from an authorized person.",
+      "result": "The designated team can proceed within the approved limits.",
+      "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "The next step requires clearance from an authorized person.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W031/D05",
+          "W061/D05",
+          "ksm-roadworks/D12",
+          "W009/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L10",
+            "why": "Separate review is permitted only for this section’s verified finding."
+          }
+        ],
+        "purpose": "Authorize a step",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      }
+    },
+    {
+      "id": "L16",
+      "pattern": "M50",
+      "actor": "Section crew",
+      "place": "Orgo · CH-DEMO-17 → A / Access observation",
+      "needs": [
+        "L15"
+      ],
+      "action": "Confirm actual access for A @ P2-A after authorization. Record observed time and access modes.",
+      "proof": "Dated field observation. Candidate reference: A-ACCESS-01. Verify it; presence is not acceptance.",
+      "guard": true,
+      "entry": "An interruption has made a service unavailable and a recovery option is ready.",
+      "result": "Users receive a recovery notice with any remaining limits.",
+      "recovery": "If the test fails, reactivate the fallback procedure and preserve the pending queue.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An interruption has made a service unavailable and a recovery option is ready.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "ksm-roadworks/D13",
+          "W095/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L15",
+            "why": "Authorization is not evidence that access is physically restored."
+          }
+        ],
+        "purpose": "Restore service",
+        "authority": null
+      }
+    },
+    {
+      "id": "L17",
+      "pattern": "M24",
+      "actor": "Designated city official",
+      "place": "Konnaxion · CH-DEMO-17 → A / Public preview",
+      "needs": [
+        "L15",
+        "L16"
+      ],
+      "action": "Prepare only the approved section, timing, access and feedback route.",
+      "proof": "Preview matches the decision and observation; no staffing or union records.",
+      "guard": true,
+      "entry": "People with specific needs must be able to understand an approved result.",
+      "result": "An adapted version is ready for the chosen channel.",
+      "recovery": "If simplification changes the meaning, restore the precise term and explain it.",
+      "visible": "Proposed public fields only: section, timing, access, feedback route.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "People with specific needs must be able to understand an approved result.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W031/D04",
+          "W007/D03",
+          "W015/D05",
+          "W030/D04"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L15",
+            "why": "The preview must respect the authorized scope."
+          },
+          {
+            "from": "L16",
+            "why": "Actual access must be separately observed before making a reopening claim."
+          }
+        ],
+        "purpose": "Adapt the result to its audience",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      }
+    },
+    {
+      "id": "L18",
+      "pattern": "M48",
+      "actor": "Designated city official",
+      "place": "Konnaxion · CH-DEMO-17 → A / Publish notice",
+      "needs": [
+        "L17"
+      ],
+      "action": "Publish a versioned notice for A @ P2-A and verify its public view.",
+      "proof": "Notice version and confirmation of the projected public fields.",
+      "guard": true,
+      "entry": "An approved version is ready to replace the one on a publishing channel.",
+      "result": "The publication register shows the current version and when it went live.",
+      "recovery": "If publication is incomplete, restore the most recent approved version that remains valid.",
+      "visible": "Public notice allowlist only; no staff notes, evidence notes or union records.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An approved version is ready to replace the one on a publishing channel.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W031/D06",
+          "W035/D05",
+          "W001/D05",
+          "W013/D06"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L17",
+            "why": "Publish only the reviewed public preview."
+          }
+        ],
+        "purpose": "Publish a version",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      }
+    },
+    {
+      "id": "L19",
+      "pattern": "M36",
+      "actor": "Resident",
+      "place": "Konnaxion · CH-DEMO-17 → A / Resident notice",
+      "needs": [
+        "L18"
+      ],
+      "action": "Open the dated notice and confirm the stated access and feedback route.",
+      "proof": "Resident receipt for A and notice version.",
+      "guard": true,
+      "entry": "A recipient has a deliverable and agreed acceptance criteria.",
+      "result": "The recipient can use accepted items while each outstanding concern gets a separate follow-up.",
+      "recovery": "If a defect prevents acceptance, explain the refusal and agree on a date for another review.",
+      "visible": "Public notice fields only.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A recipient has a deliverable and agreed acceptance criteria.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "A @ P2-A",
+        "sourceRefs": [
+          "W035/D06",
+          "ksm-roadworks/D11",
+          "W004/D05",
+          "W049/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L18",
+            "why": "The recipient must receive the approved public notice, not an internal record."
+          }
+        ],
+        "purpose": "Accept a delivery",
+        "authority": null
+      }
+    },
+    {
+      "id": "L20",
+      "pattern": "M35",
+      "actor": "Designated city official",
+      "place": "Orgo · CH-DEMO-17 → B / City review",
+      "needs": [
+        "L14"
+      ],
+      "action": "Review proposed reopening for B @ P1-B only. Record a distinct municipal authorization.",
+      "proof": "Explicit municipal decision naming the section, conditions and version.",
+      "guard": true,
+      "entry": "The next step requires clearance from an authorized person.",
+      "result": "The designated team can proceed within the approved limits.",
+      "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "The next step requires clearance from an authorized person.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W031/D05",
+          "W061/D05",
+          "ksm-roadworks/D12",
+          "W009/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L14",
+            "why": "Separate review is permitted only for this section’s verified finding."
+          }
+        ],
+        "purpose": "Authorize a step",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      }
+    },
+    {
+      "id": "L21",
+      "pattern": "M50",
+      "actor": "Section crew",
+      "place": "Orgo · CH-DEMO-17 → B / Access observation",
+      "needs": [
+        "L20"
+      ],
+      "action": "Confirm actual access for B @ P1-B after authorization. Record observed time and access modes.",
+      "proof": "Dated field observation. Missing reference: obtain evidence before confirming.",
+      "guard": true,
+      "entry": "An interruption has made a service unavailable and a recovery option is ready.",
+      "result": "Users receive a recovery notice with any remaining limits.",
+      "recovery": "If the test fails, reactivate the fallback procedure and preserve the pending queue.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An interruption has made a service unavailable and a recovery option is ready.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "ksm-roadworks/D13",
+          "W095/D04"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L20",
+            "why": "Authorization is not evidence that access is physically restored."
+          }
+        ],
+        "purpose": "Restore service",
+        "authority": null
+      }
+    },
+    {
+      "id": "L22",
+      "pattern": "M24",
+      "actor": "Designated city official",
+      "place": "Konnaxion · CH-DEMO-17 → B / Public preview",
+      "needs": [
+        "L20",
+        "L21"
+      ],
+      "action": "Prepare only the approved section, timing, access and feedback route.",
+      "proof": "Preview matches the decision and observation; no staffing or union records.",
+      "guard": true,
+      "entry": "People with specific needs must be able to understand an approved result.",
+      "result": "An adapted version is ready for the chosen channel.",
+      "recovery": "If simplification changes the meaning, restore the precise term and explain it.",
+      "visible": "Proposed public fields only: section, timing, access, feedback route.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "People with specific needs must be able to understand an approved result.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W031/D04",
+          "W007/D03",
+          "W015/D05",
+          "W030/D04"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L20",
+            "why": "The preview must respect the authorized scope."
+          },
+          {
+            "from": "L21",
+            "why": "Actual access must be separately observed before making a reopening claim."
+          }
+        ],
+        "purpose": "Adapt the result to its audience",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      }
+    },
+    {
+      "id": "L23",
+      "pattern": "M48",
+      "actor": "Designated city official",
+      "place": "Konnaxion · CH-DEMO-17 → B / Publish notice",
+      "needs": [
+        "L22"
+      ],
+      "action": "Publish a versioned notice for B @ P1-B and verify its public view.",
+      "proof": "Notice version and confirmation of the projected public fields.",
+      "guard": true,
+      "entry": "An approved version is ready to replace the one on a publishing channel.",
+      "result": "The publication register shows the current version and when it went live.",
+      "recovery": "If publication is incomplete, restore the most recent approved version that remains valid.",
+      "visible": "Public notice allowlist only; no staff notes, evidence notes or union records.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "An approved version is ready to replace the one on a publishing channel.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W031/D06",
+          "W035/D05",
+          "W001/D05",
+          "W013/D06"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L22",
+            "why": "Publish only the reviewed public preview."
+          }
+        ],
+        "purpose": "Publish a version",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      }
+    },
+    {
+      "id": "L24",
+      "pattern": "M36",
+      "actor": "Resident",
+      "place": "Konnaxion · CH-DEMO-17 → B / Resident notice",
+      "needs": [
+        "L23"
+      ],
+      "action": "Open the dated notice and confirm the stated access and feedback route.",
+      "proof": "Resident receipt for B and notice version.",
+      "guard": true,
+      "entry": "A recipient has a deliverable and agreed acceptance criteria.",
+      "result": "The recipient can use accepted items while each outstanding concern gets a separate follow-up.",
+      "recovery": "If a defect prevents acceptance, explain the refusal and agree on a date for another review.",
+      "visible": "Public notice fields only.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "A recipient has a deliverable and agreed acceptance criteria.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "B @ P1-B",
+        "sourceRefs": [
+          "W035/D06",
+          "ksm-roadworks/D11",
+          "W004/D05",
+          "W049/D05"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L23",
+            "why": "The recipient must receive the approved public notice, not an internal record."
+          }
+        ],
+        "purpose": "Accept a delivery",
+        "authority": null
+      }
+    },
+    {
+      "id": "L25",
+      "pattern": "M35",
+      "actor": "Designated city official",
+      "place": "Orgo · CH-DEMO-17 → Street-wide reopening",
+      "needs": [
+        "L16",
+        "L21"
+      ],
+      "action": "Review whole-street reopening only when all sections have confirmed access.",
+      "proof": "Distinct whole-street decision citing every section and version.",
+      "guard": true,
+      "entry": "The next step requires clearance from an authorized person.",
+      "result": "The designated team can proceed within the approved limits.",
+      "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+      "visible": "Assigned working roles only; review access in the real system.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "The next step requires clearance from an authorized person.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W031/D05",
+          "W061/D05",
+          "ksm-roadworks/D12",
+          "W009/D05"
+        ],
+        "recipe": "publish",
+        "dependencyReasons": [
+          {
+            "from": "L16",
+            "why": "Whole-street authorization requires actual access confirmation for every commissioned section."
+          },
+          {
+            "from": "L21",
+            "why": "Whole-street authorization requires actual access confirmation for every commissioned section."
+          }
+        ],
+        "purpose": "Authorize a step",
+        "authority": {
+          "role": "Designated city official",
+          "reference": "DEMO-CITY-DESIGNATION"
+        }
+      }
+    },
+    {
+      "id": "L26",
+      "pattern": "M46",
+      "actor": "Union representative",
+      "place": "Private union channel · CH-DEMO-17 → Private staffing concern",
+      "needs": [
+        "L01"
+      ],
+      "action": "Record the staffing concern in its separate channel. Share only an appropriate coverage outcome with authorized roles.",
+      "proof": "Private union follow-up and named next owner.",
+      "guard": false,
+      "entry": "Someone requests a review of a decision that affects them.",
+      "result": "Private follow-up recorded independently of reopening.",
+      "recovery": "If the reviewer took part in the original decision, reassign the review.",
+      "visible": "Union representatives and authorized participants only; never part of the public notice.",
+      "stage": "T0",
+      "when": "On demand",
+      "question": "Someone requests a review of a decision that affects them.",
+      "alternative": "",
+      "source": "manual",
+      "trace": {
+        "workItem": "CH-DEMO-17",
+        "version": "commission-v1",
+        "scope": "case",
+        "sourceRefs": [
+          "W019/D01",
+          "W084/D01"
+        ],
+        "recipe": null,
+        "dependencyReasons": [
+          {
+            "from": "L01",
+            "why": "The staffing concern may be addressed separately once the case is identified."
+          }
+        ],
+        "purpose": "Handle a challenge",
+        "authority": null
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "L01",
+      "to": "L02",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L02",
+      "to": "L03",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L02",
+      "to": "L04",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L03",
+      "to": "L05",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L04",
+      "to": "L05",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L05",
+      "to": "L06",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L01",
+      "to": "L07",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L07",
+      "to": "L08",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L01",
+      "to": "L09",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L08",
+      "to": "L10",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L09",
+      "to": "L10",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L01",
+      "to": "L11",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L11",
+      "to": "L12",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L01",
+      "to": "L13",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L12",
+      "to": "L14",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L13",
+      "to": "L14",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L10",
+      "to": "L15",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L15",
+      "to": "L16",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L15",
+      "to": "L17",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L16",
+      "to": "L17",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L17",
+      "to": "L18",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L18",
+      "to": "L19",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L14",
+      "to": "L20",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L20",
+      "to": "L21",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L20",
+      "to": "L22",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L21",
+      "to": "L22",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L22",
+      "to": "L23",
+      "relay": false,
+      "move": true
+    },
+    {
+      "from": "L23",
+      "to": "L24",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L16",
+      "to": "L25",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L21",
+      "to": "L25",
+      "relay": true,
+      "move": true
+    },
+    {
+      "from": "L01",
+      "to": "L26",
+      "relay": true,
+      "move": true
+    }
+  ],
+  "levels": [
+    [
+      "L01"
+    ],
+    [
+      "L02",
+      "L07",
+      "L09",
+      "L11",
+      "L13",
+      "L26"
+    ],
+    [
+      "L03",
+      "L04",
+      "L08",
+      "L12"
+    ],
+    [
+      "L05",
+      "L10",
+      "L14"
+    ],
+    [
+      "L06",
+      "L15",
+      "L20"
+    ],
+    [
+      "L16",
+      "L21"
+    ],
+    [
+      "L17",
+      "L22",
+      "L25"
+    ],
+    [
+      "L18",
+      "L23"
+    ],
+    [
+      "L19",
+      "L24"
+    ]
+  ],
+  "stats": {
+    "steps": 26,
+    "roles": 8,
+    "links": 31,
+    "depth": 9,
+    "relays": 22,
+    "changes": 31,
+    "joins": 6,
+    "forks": 6,
+    "guards": 19
+  },
+  "patterns": [
+    {
+      "id": "M03",
+      "title": "Set the scope",
+      "family": 1,
+      "entry": "People expect different outcomes from the same assignment.",
+      "action": "Agree on the deliverable, the limits of the work and who will accept the result.",
+      "proof": "The sponsor confirms in writing what the assignment includes and excludes.",
+      "exit": "The team can estimate the work against an agreed scope.",
+      "recovery": "If an addition is still under discussion, record it as a separate change request.",
+      "layout": "Place inclusions and exclusions side by side above the estimate.",
+      "operations": [
+        "O05",
+        "O10",
+        "O65"
+      ],
+      "principles": [
+        "P06",
+        "P22",
+        "P27"
+      ]
+    },
+    {
+      "id": "M22",
+      "title": "Document the work",
+      "family": 3,
+      "entry": "An intervention has just changed a case, an object or a result.",
+      "action": "Describe the action, attach its evidence and annotate the part that changed.",
+      "proof": "A dated entry identifies who made the change, what changed and which item it affected.",
+      "exit": "Another person can reconstruct the intervention from the case file.",
+      "recovery": "If evidence is missing, flag the uncertainty and contact the person who performed the work.",
+      "layout": "Open the activity log beside the item and carry its reference into each new entry.",
+      "operations": [
+        "O30",
+        "O12",
+        "O73"
+      ],
+      "principles": [
+        "P14",
+        "P26",
+        "P33"
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "Assign responsibility",
+      "family": 2,
+      "entry": "A defined task needs a qualified person to see it through.",
+      "action": "Check skills and workload, then offer the task with its due date.",
+      "proof": "The assignee accepts the task and confirms the expected outcome.",
+      "exit": "The task shows its owner and appears in that person’s worklist.",
+      "recovery": "If the person declines, return the task to the assignment queue with the reason.",
+      "layout": "Show availability in the owner selector next to the due date.",
+      "operations": [
+        "O03",
+        "O15",
+        "O34"
+      ],
+      "principles": [
+        "P09",
+        "P22",
+        "P23"
+      ]
+    },
+    {
+      "id": "M32",
+      "title": "Check against criteria",
+      "family": 5,
+      "entry": "A result and its checklist are ready for inspection.",
+      "action": "Inspect the result one criterion at a time and record an observation for each finding.",
+      "proof": "Every finding in the completed checklist points to verifiable evidence in the result.",
+      "exit": "Conforming work moves to a decision and specific defects go back for correction.",
+      "recovery": "If a criterion cannot be tested, withhold the finding and request the missing information.",
+      "layout": "Scroll the result to the passage linked to the selected checklist item.",
+      "operations": [
+        "O42",
+        "O41",
+        "O30"
+      ],
+      "principles": [
+        "P04",
+        "P17",
+        "P19"
+      ]
+    },
+    {
+      "id": "M29",
+      "title": "Coordinate teams",
+      "family": 4,
+      "entry": "Several teams depend on a shared milestone or resource.",
+      "action": "Agree on handovers and record commitments in a shared calendar.",
+      "proof": "Each team confirms what it will provide, to whom and by which date.",
+      "exit": "The teams’ calendars show the same handover dates.",
+      "recovery": "If a delay affects other work, review dates with the teams that depend on it.",
+      "layout": "Link calendars through shared milestones and reveal affected tasks before a date changes.",
+      "operations": [
+        "O38",
+        "O16",
+        "O39"
+      ],
+      "principles": [
+        "P07",
+        "P11",
+        "P14"
+      ]
+    },
+    {
+      "id": "M27",
+      "title": "Take over a shift",
+      "family": 4,
+      "entry": "A shift change leaves work in progress and alerts to monitor.",
+      "action": "Review recent events together and ask the incoming person to confirm the first planned action.",
+      "proof": "The handover note names the incoming person and the alerts they have taken over.",
+      "exit": "The incoming person monitors active work until the next handover.",
+      "recovery": "If the replacement is absent, notify the on-call lead and maintain the agreed coverage.",
+      "layout": "Group open tasks by due time and pin active alerts above the shift log.",
+      "operations": [
+        "O36",
+        "O37",
+        "O40",
+        "O65"
+      ],
+      "principles": [
+        "P20",
+        "P22",
+        "P23"
+      ]
+    },
+    {
+      "id": "M17",
+      "title": "Record observations",
+      "family": 3,
+      "entry": "A decision depends on facts that someone must gather in the field.",
+      "action": "Observe the situation, take the relevant measurements and record the conditions.",
+      "proof": "Each reading has a unit, a timestamp and a source.",
+      "exit": "The team can interpret the observations in context.",
+      "recovery": "If a value looks unlikely, preserve the original reading and repeat the measurement.",
+      "layout": "Put the unit inside the measurement field and attach a photo or note to the same reading.",
+      "operations": [
+        "O21",
+        "O22",
+        "O23",
+        "O48"
+      ],
+      "principles": [
+        "P19",
+        "P26",
+        "P36"
+      ]
+    },
+    {
+      "id": "M38",
+      "title": "Verify the source",
+      "family": 5,
+      "entry": "A claim that may influence a decision relies on a secondhand reference.",
+      "action": "Trace the claim to its original source and check the passage, date and context.",
+      "proof": "The link, version and cited passage identify the exact supporting evidence.",
+      "exit": "The verified fact can inform the decision within the limits of its source.",
+      "recovery": "If the source cannot be found, mark the claim as uncertain and seek independent confirmation.",
+      "layout": "Open the original excerpt from the citation without leaving the decision view.",
+      "operations": [
+        "O11",
+        "O48",
+        "O41"
+      ],
+      "principles": [
+        "P17",
+        "P26",
+        "P30"
+      ]
+    },
+    {
+      "id": "M35",
+      "title": "Authorize a step",
+      "family": 5,
+      "entry": "The next step requires clearance from an authorized person.",
+      "action": "Check the prerequisites, approve the submitted version and specify the limits of the authorization.",
+      "proof": "The register identifies who authorized which step, for which version and for how long.",
+      "exit": "The designated team can proceed within the approved limits.",
+      "recovery": "If the version changes before work starts, suspend clearance and submit the differences for review.",
+      "layout": "Place approval below the completed checks and carry over the version number reviewed.",
+      "operations": [
+        "O41",
+        "O45",
+        "O18"
+      ],
+      "principles": [
+        "P21",
+        "P22",
+        "P28"
+      ]
+    },
+    {
+      "id": "M50",
+      "title": "Restore service",
+      "family": 7,
+      "entry": "An interruption has made a service unavailable and a recovery option is ready.",
+      "action": "Restore the service, try a common task and check the operations left pending.",
+      "proof": "An end-to-end test succeeds and the pending operations are accounted for without duplicates.",
+      "exit": "Users receive a recovery notice with any remaining limits.",
+      "recovery": "If the test fails, reactivate the fallback procedure and preserve the pending queue.",
+      "layout": "Show test results and the pending queue beside service status before sending the recovery notice.",
+      "operations": [
+        "O61",
+        "O80",
+        "O41",
+        "O58"
+      ],
+      "principles": [
+        "P19",
+        "P20",
+        "P23"
+      ]
+    },
+    {
+      "id": "M24",
+      "title": "Adapt the result to its audience",
+      "family": 3,
+      "entry": "People with specific needs must be able to understand an approved result.",
+      "action": "Select useful details, adapt the language and check which facts the audience can see.",
+      "proof": "The audience preview preserves essential facts and hides restricted information.",
+      "exit": "An adapted version is ready for the chosen channel.",
+      "recovery": "If simplification changes the meaning, restore the precise term and explain it.",
+      "layout": "Connect the audience selector to the preview and mark changes in the source text.",
+      "operations": [
+        "O19",
+        "O32",
+        "O41"
+      ],
+      "principles": [
+        "P24",
+        "P30",
+        "P34"
+      ]
+    },
+    {
+      "id": "M48",
+      "title": "Publish a version",
+      "family": 7,
+      "entry": "An approved version is ready to replace the one on a publishing channel.",
+      "action": "Check the preview, publish the version and test the link from the audience’s view.",
+      "proof": "The public link opens the approved version and all its resources load.",
+      "exit": "The publication register shows the current version and when it went live.",
+      "recovery": "If publication is incomplete, restore the most recent approved version that remains valid.",
+      "layout": "Group the preview, changes since the live version and the publish control in one view.",
+      "operations": [
+        "O20",
+        "O41",
+        "O59",
+        "O80"
+      ],
+      "principles": [
+        "P27",
+        "P29",
+        "P30"
+      ]
+    },
+    {
+      "id": "M36",
+      "title": "Accept a delivery",
+      "family": 5,
+      "entry": "A recipient has a deliverable and agreed acceptance criteria.",
+      "action": "Inspect the deliverable with the recipient and record acceptance or outstanding concerns.",
+      "proof": "A dated report identifies the delivery and assigns an owner to each outstanding concern.",
+      "exit": "The recipient can use accepted items while each outstanding concern gets a separate follow-up.",
+      "recovery": "If a defect prevents acceptance, explain the refusal and agree on a date for another review.",
+      "layout": "Open a concern from the relevant criterion and carry it into the follow-up list.",
+      "operations": [
+        "O42",
+        "O46",
+        "O30"
+      ],
+      "principles": [
+        "P06",
+        "P23",
+        "P28"
+      ]
+    },
+    {
+      "id": "M46",
+      "title": "Handle a challenge",
+      "family": 6,
+      "entry": "Someone requests a review of a decision that affects them.",
+      "action": "Record their objection, hear their reasons and assign an independent reviewer.",
+      "proof": "A written response addresses every objection and identifies the facts behind the conclusion.",
+      "exit": "The person receives the reviewed decision and the remaining options for appeal.",
+      "recovery": "If the reviewer took part in the original decision, reassign the review.",
+      "layout": "Open the challenge from the decision record and pair each objection with its response.",
+      "operations": [
+        "O57",
+        "O67",
+        "O54",
+        "O63"
+      ],
+      "principles": [
+        "P21",
+        "P28",
+        "P35"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "id": "P06",
+      "title": "Start with the intended value",
+      "group": "Flow",
+      "rule": "Identify what the recipient needs to do with the result. Connect each step to an acceptance criterion or a specific obligation in the agreed scope.",
+      "test": "Give a recipient a result marked complete. Observe whether they can perform the agreed task without requesting more information.",
+      "measure": "Percentage of reviewed deliveries usable on the first attempt."
+    },
+    {
+      "id": "P22",
+      "title": "Keep an owner assigned",
+      "group": "Responsibility",
+      "rule": "Assign someone to follow up on every open case. During a handoff, keep the sender responsible until the incoming owner accepts.",
+      "test": "Have one person decline an assignment and let a second offer expire. Identify who must find a replacement at each step.",
+      "measure": "Average minutes without an assigned owner per open case during the observation period."
+    },
+    {
+      "id": "P27",
+      "title": "Maintain a shared reference",
+      "group": "Traceability",
+      "rule": "Identify the authoritative application for each shared value. Propagate new versions and indicate when a local copy is awaiting an update.",
+      "test": "Revise a plan while one workstation is offline. Reconnect it and verify that both teams open the same current plan.",
+      "measure": "Median minutes from a version taking effect to its availability at all affected workstations."
+    },
+    {
+      "id": "P14",
+      "title": "Bring related tasks together",
+      "group": "Flow",
+      "rule": "Group the evidence, criteria, and decisions for the same item in one workspace. Preserve the access rights of each role.",
+      "test": "Ask a reviewer to inspect an item and record a decision. Observe whether they have to leave the case to find a criterion or supporting evidence.",
+      "measure": "Average trips outside the case to gather evidence per decision."
+    },
+    {
+      "id": "P26",
+      "title": "Preserve provenance",
+      "group": "Traceability",
+      "rule": "Link each material fact to a dated source and version. For an AI summary, retain the passages supporting each conclusion and flag uncertainty.",
+      "test": "Change a source after generating a summary. From a conclusion, retrieve the original passage and identify what needs a fresh review.",
+      "measure": "Percentage of reviewed claims traceable to the exact source version used."
+    },
+    {
+      "id": "P33",
+      "title": "Preserve context",
+      "group": "Agency",
+      "rule": "Keep the selection, filters, draft, and return point when a lookup opens another application. Recheck the version and access rights on return.",
+      "test": "Open an external opinion from a filtered queue and return. Check the selected case, draft entries, and notice of any recent changes.",
+      "measure": "Percentage of tested returns that restore the right case and work in progress without retyping."
+    },
+    {
+      "id": "P09",
+      "title": "Pull work as capacity opens up",
+      "group": "Flow",
+      "rule": "Let the receiving team claim the next eligible case when it has capacity. Keep the remaining cases in the ready queue.",
+      "test": "Have two people claim different cases at the same time with one slot left. Check that only one case starts and the other keeps its place.",
+      "measure": "Starts without available capacity per 100 cases started."
+    },
+    {
+      "id": "P23",
+      "title": "Close the handoff loop",
+      "group": "Responsibility",
+      "rule": "Record sending, delivery, and acceptance of responsibility as separate events. Give senders a way to track the request and follow up if they get no reply.",
+      "test": "Simulate delivery without a response from the receiving team. At the deadline, verify that the sender can follow up and the assignment is still pending.",
+      "measure": "Percentage of handoff requests due in the period that received an acceptance or refusal on time."
+    },
+    {
+      "id": "P04",
+      "title": "Standardize",
+      "group": "5S",
+      "rule": "Define how work enters and leaves each shared state, who may act, and what data must travel with it. Map each application’s local terms to these definitions.",
+      "test": "Move an incomplete request and then a complete one across two applications. Check that both agree on the state and the next actions available.",
+      "measure": "Inconsistent state changes per 100 transitions between applications."
+    },
+    {
+      "id": "P17",
+      "title": "Prevent errors",
+      "group": "Quality",
+      "rule": "Rule out incompatible choices while preparing an action. Recheck the conditions at the time of saving, including during imports.",
+      "test": "Submit the same invalid combination through a form and an import. Check that both paths report the conflict and preserve valid data.",
+      "measure": "Invalid combinations saved per 100 invalid test submissions."
+    },
+    {
+      "id": "P19",
+      "title": "Check at the point of work",
+      "group": "Quality",
+      "rule": "Place each check where the person doing the work can still correct it. Link each finding to the relevant criterion and the data to review.",
+      "test": "Introduce an inconsistency in a draft. Check that the author can locate and correct it before handing the work over.",
+      "measure": "Percentage of all detected issues found at the step where they originated."
+    },
+    {
+      "id": "P07",
+      "title": "Map the entire flow",
+      "group": "Flow",
+      "rule": "Link events across applications through a case ID. Map waits, handoffs, and returns from the original request through acceptance.",
+      "test": "Reconstruct a case returned for correction. Account for the owner and duration of every interval, including gaps between applications.",
+      "measure": "Median hours from request to acceptance by case type."
+    },
+    {
+      "id": "P11",
+      "title": "Level the workload",
+      "group": "Flow",
+      "rule": "Schedule planned work against capacity for each period. Leave room for unexpected demand and show which commitments would move when priorities change.",
+      "test": "Insert an urgent request into a busy week. Check with the teams which commitments they can still meet and which need new dates.",
+      "measure": "Planned hours minus available hours per team per day."
+    },
+    {
+      "id": "P20",
+      "title": "Protect the ability to resume",
+      "group": "Quality",
+      "rule": "Save the last confirmed action separately from work in draft. Check for changes made elsewhere before repeating any operation after an interruption.",
+      "test": "Disconnect after the system records a submission and before confirmation appears. Reopen the case and check that exactly one submission exists.",
+      "measure": "Duplicate actions per 100 resumptions after an interruption."
+    },
+    {
+      "id": "P36",
+      "title": "Observe work as it happens",
+      "group": "Continuous improvement",
+      "rule": "With their agreement, observe people carrying out a task from start to finish. Add necessary notes, calls, and repeated data entry outside the applications to the workflow map.",
+      "test": "Compare the planned path with one routine case and one difficult case. Ask the people involved to confirm any steps missing from the map.",
+      "measure": "Average steps outside the planned workflow per observed case."
+    },
+    {
+      "id": "P30",
+      "title": "Verify before release",
+      "group": "Traceability",
+      "rule": "Check the version, audience, and actual output for each channel before release. Require a fresh review if any of these changes.",
+      "test": "Replace an attachment or expand the audience after approval. Check that the old approval cannot release the changed notice.",
+      "measure": "Releases with a version, audience, or content mismatch per 100 releases checked against approved previews."
+    },
+    {
+      "id": "P21",
+      "title": "Separate duties",
+      "group": "Responsibility",
+      "rule": "Separate preparation from authorization where an independent review is required. Check the identity of the person acting even when they hold multiple roles.",
+      "test": "Have someone with approval rights prepare a case. Check that a different person must approve that version.",
+      "measure": "Decisions approved by their own authors per 100 decisions requiring independent review."
+    },
+    {
+      "id": "P28",
+      "title": "Record decisions",
+      "group": "Traceability",
+      "rule": "Keep the decision maker, their authority, the date, criteria, and supporting materials with each decision. Link each revision to its predecessor.",
+      "test": "Ask an authorized person who was absent to reconstruct a revised decision. Check that they can distinguish the reasons and evidence for each version.",
+      "measure": "Percentage of reviewed decisions with a retrievable decision maker, authority, date, criteria, and evidence."
+    },
+    {
+      "id": "P24",
+      "title": "Limit disclosure",
+      "group": "Responsibility",
+      "rule": "Define the information each role needs. Apply the same limits to case files, searches, notifications, and exports.",
+      "test": "Add a fictional restricted detail to a test case. Check every channel, including previews, with a role that lacks access to that detail.",
+      "measure": "Channels exposing the restricted detail divided by channels tested."
+    },
+    {
+      "id": "P34",
+      "title": "Adapt to the role",
+      "group": "Agency",
+      "rule": "Organize each role’s starting point around its commitments and permitted decisions. Identify who can act on matters outside its authority, including AI suggestions.",
+      "test": "Open the same case as its author, approver, and recipient. Check the expected task, available actions, and route for seeking help in each role.",
+      "measure": "Percentage of role scenarios in which the person finds the next permitted action unaided."
+    },
+    {
+      "id": "P29",
+      "title": "Make corrections reversible",
+      "group": "Traceability",
+      "rule": "Record the prior state and effects of each correction. Provide a way to undo a local change and send a correction to anyone who received the earlier result.",
+      "test": "Correct one value, edit a different part of the case, and undo the first correction. Check that the second edit survives and affected recipients can be identified.",
+      "measure": "Percentage of test reversals that restore the target value while preserving unrelated changes."
+    },
+    {
+      "id": "P35",
+      "title": "Allow people to challenge decisions",
+      "group": "Agency",
+      "rule": "Link each decision to its rationale, a way to challenge it, and a person authorized to review it. Let people submit evidence and track the response.",
+      "test": "Challenge a decision based on an AI suggestion. Check that a person can examine the evidence, revise the decision, and explain the outcome.",
+      "measure": "Percentage of challenges due in the period that received a reasoned human response on time."
+    }
+  ],
+  "operations": [
+    {
+      "id": "O05",
+      "title": "Set the scope",
+      "input": "Objective, constraints, and related requests",
+      "output": "Scope listing what is included and excluded",
+      "check": "A borderline request can be assigned or referred for a decision using the stated boundaries."
+    },
+    {
+      "id": "O10",
+      "title": "Define",
+      "input": "Expected outcome and known constraints",
+      "output": "Definition with observable criteria",
+      "check": "Two people can use the criteria to distinguish a passing case from one that needs review."
+    },
+    {
+      "id": "O65",
+      "title": "Confirm",
+      "input": "Statement or event and a means of checking it",
+      "output": "Dated confirmation tied to the subject",
+      "check": "The record identifies who confirmed what and which evidence supports it."
+    },
+    {
+      "id": "O30",
+      "title": "Record",
+      "input": "Event, context, and reporting person",
+      "output": "Dated entry in the case history",
+      "check": "The timeline shows what happened, when, and who reported it."
+    },
+    {
+      "id": "O12",
+      "title": "Attach",
+      "input": "Target case and identified document",
+      "output": "Document linked to the case with its version",
+      "check": "An authorized reader can open the expected version from the right case."
+    },
+    {
+      "id": "O73",
+      "title": "Annotate",
+      "input": "Specific passage, item, or observed detail",
+      "output": "Note attached to a precise location and version",
+      "check": "Another reader can follow the note to the exact detail the author flagged."
+    },
+    {
+      "id": "O03",
+      "title": "Identify",
+      "input": "Available clues and possible matches",
+      "output": "Unique match or flagged ambiguity",
+      "check": "The clues point to a single item before any records are linked."
+    },
+    {
+      "id": "O15",
+      "title": "Assign",
+      "input": "Work to allocate and eligible person",
+      "output": "Proposed assignment with scope and due date",
+      "check": "The recipient can see the task and respond. Someone remains responsible for follow-up in the meantime."
+    },
+    {
+      "id": "O34",
+      "title": "Accept",
+      "input": "Offer of work and terms of responsibility",
+      "output": "Accepted commitment with owner and deadline",
+      "check": "Both parties see the same owner and agreed next action."
+    },
+    {
+      "id": "O42",
+      "title": "Inspect",
+      "input": "Item or batch and an inspection plan",
+      "output": "Record of observed conditions and defects",
+      "check": "The inspector identifies the units examined and the location of each defect."
+    },
+    {
+      "id": "O41",
+      "title": "Verify",
+      "input": "Item and a set of criteria",
+      "output": "Result for each criterion",
+      "check": "Each finding links to the evidence used to reach it."
+    },
+    {
+      "id": "O38",
+      "title": "Coordinate",
+      "input": "Interdependent tasks and team commitments",
+      "output": "Agreed division of tasks and handoffs",
+      "check": "Each team knows whose input it needs, when it is due, and who receives the result."
+    },
+    {
+      "id": "O16",
+      "title": "Plan",
+      "input": "Steps, dependencies, and availability",
+      "output": "Schedule of tasks and handoffs",
+      "check": "Every task starts after its mandatory prerequisites are complete."
+    },
+    {
+      "id": "O39",
+      "title": "Synchronize",
+      "input": "Copies to update and known versions",
+      "output": "Changes propagated and conflicts identified",
+      "check": "Copies agree on compatible updates and conflicting versions remain available for review."
+    },
+    {
+      "id": "O36",
+      "title": "Hand over",
+      "input": "Work in progress and instructions for the next person",
+      "output": "Current work status passed to the incoming owner",
+      "check": "The incoming owner can find the last confirmed action, known risks, and open commitments."
+    },
+    {
+      "id": "O37",
+      "title": "Consult",
+      "input": "Focused question and relevant material",
+      "output": "Advice attributed to a person or reference",
+      "check": "The advice addresses the question and identifies the limits of the answer."
+    },
+    {
+      "id": "O40",
+      "title": "Resume",
+      "input": "Interrupted work and last saved state",
+      "output": "Case reopened at the next valid step",
+      "check": "Draft work is recovered and previously confirmed actions are not repeated."
+    },
+    {
+      "id": "O21",
+      "title": "Observe",
+      "input": "Situation and focus of observation",
+      "output": "Facts with location, time, and context",
+      "check": "The record distinguishes what was observed from proposed interpretations."
+    },
+    {
+      "id": "O22",
+      "title": "Measure",
+      "input": "Quantity, method, and unit",
+      "output": "Dated reading with unit and measurement conditions",
+      "check": "Another person can repeat the measurement under the same conditions and compare readings."
+    },
+    {
+      "id": "O23",
+      "title": "Enter data",
+      "input": "Supplied values and target case",
+      "output": "Values saved in the appropriate fields",
+      "check": "When the case reopens, its identity, values, and units match the source."
+    },
+    {
+      "id": "O48",
+      "title": "Cite a source",
+      "input": "Claim and supporting material",
+      "output": "Claim linked to a specific source and version",
+      "check": "A reviewer can locate the passage or observation that supports the claim."
+    },
+    {
+      "id": "O11",
+      "title": "Search",
+      "input": "Question and search clues",
+      "output": "Permitted matches with distinguishing details",
+      "check": "The search returns a known match and excludes records outside the person’s access rights."
+    },
+    {
+      "id": "O45",
+      "title": "Approve",
+      "input": "Specific proposal and supporting evidence",
+      "output": "Approval tied to a version and scope",
+      "check": "The approval identifies who granted it and exactly which work may proceed."
+    },
+    {
+      "id": "O18",
+      "title": "Authorize",
+      "input": "Requested action, role, and conditions",
+      "output": "Permission for a specific action and scope",
+      "check": "The permitted action works within the approved scope and remains unavailable outside it."
+    },
+    {
+      "id": "O61",
+      "title": "Restore",
+      "input": "Disrupted service and a known working state",
+      "output": "Service returned to operation",
+      "check": "An affected user can complete the task that failed and retrieve earlier work."
+    },
+    {
+      "id": "O80",
+      "title": "Test",
+      "input": "Scenario, starting conditions, and expected outcome",
+      "output": "Observed outcome and comparison with expectations",
+      "check": "Another person can repeat the scenario and identify the first step where any discrepancy appears."
+    },
+    {
+      "id": "O58",
+      "title": "Notify",
+      "input": "Change and list of affected people",
+      "output": "Targeted notices with delivery status",
+      "check": "Each intended recipient has a delivery record or a visible follow-up for a failed attempt."
+    },
+    {
+      "id": "O19",
+      "title": "Filter",
+      "input": "Accessible records and selection criteria",
+      "output": "Subset matching the criteria",
+      "check": "A qualifying item appears and an excluded one leaves the view. The source records remain intact."
+    },
+    {
+      "id": "O32",
+      "title": "Adapt",
+      "input": "Source material and recipient needs",
+      "output": "Version tailored to the role, language, or channel",
+      "check": "Relevant facts and qualifications remain intact and restricted details are excluded."
+    },
+    {
+      "id": "O20",
+      "title": "Create a version",
+      "input": "Current item and any earlier reference",
+      "output": "Dated version with its own ID and origin",
+      "check": "The new version can be cited independently and earlier versions remain retrievable."
+    },
+    {
+      "id": "O59",
+      "title": "Publish",
+      "input": "Approved version, audience, and channel",
+      "output": "Version available through the designated channel",
+      "check": "A member of the intended audience can retrieve the approved version at the published location."
+    },
+    {
+      "id": "O46",
+      "title": "Accept delivery",
+      "input": "Delivered items and acceptance criteria",
+      "output": "Formal receipt listing accepted items and any exceptions",
+      "check": "The recipient can account for each item and identify who will resolve each exception."
+    },
+    {
+      "id": "O57",
+      "title": "Challenge",
+      "input": "Decision and grounds for objection",
+      "output": "Objection linked to the disputed decision",
+      "check": "The person raising the objection can track its review and supply supporting evidence."
+    },
+    {
+      "id": "O67",
+      "title": "Listen",
+      "input": "Firsthand account or feedback",
+      "output": "Record of the speaker’s concerns and priorities",
+      "check": "The speaker can review the account and correct any misinterpretation."
+    },
+    {
+      "id": "O54",
+      "title": "Reconsider",
+      "input": "Earlier decision and new evidence or objection",
+      "output": "Decision upheld or amended with reasons",
+      "check": "A reviewer can trace the outcome to the original decision and the new evidence."
+    },
+    {
+      "id": "O63",
+      "title": "Respond",
+      "input": "Request or objection and supporting facts",
+      "output": "Reply linked to the original request",
+      "check": "The recipient can identify the answer, its basis, and any outstanding action."
+    }
+  ]
+}

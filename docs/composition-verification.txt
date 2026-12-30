@@ -1,0 +1,63 @@
+kOA-Workflow 1.2.0 — local verification
+
+Baseline: Node 24.24.0; repository c16b64e, wiki e10fceb; 189 tracked files in the source snapshot matched the bundle checkout byte for byte. All 23 initial tests passed, and index verification passed.
+Baseline role enumeration, W031 baseline plan and W031 R1 plan match 1.2 output byte for byte.
+
+Final Node check
+
+> koa-workflow@1.2.0 check
+> npm test && node --check src/app.js && node --check src/engine.js && node --check src/directory.js && node --check src/roles.js && node --check src/composer.js && node --check src/composition-ui.js
+
+
+> koa-workflow@1.2.0 test
+> node --test tests/engine.test.js tests/repository.test.js tests/roles.test.js tests/composition.test.js tests/studio-runtime.test.js
+
+✔ Explicit inputs compose deterministic protected steps, scope and source-grounded dependency reasons (52.223765ms)
+✔ Partial scope review advances A only, and public projection excludes internal records (144.794792ms)
+✔ Withdrawing A invalidates only its dependents, creates correction, and blocks stale republication (113.539525ms)
+✔ When B was already published, withdrawing A preserves B and never leaks union notes (128.026549ms)
+✔ Refusal retains outgoing ownership until an authorized alternate explicitly accepts (188.926898ms)
+✔ Explicit designation gaps fail closed; invalid graph or actor edits are rejected (219.08427ms)
+✔ Same refusal mechanism is reusable for W021 and W062 without clinical or staffing disclosure (15.956179ms)
+✔ Generated artifacts rebuild byte-for-byte and remain CLI-readable (1709.27457ms)
+✔ Catalog covers 8 families, 60 patterns, 40 principles and 80 operations without dangling links (5.315241ms)
+✔ 14 case files match their actors, stages, 170 evidence records, 56 stress tests and 70 rules (8.088722ms)
+✔ All 448 distinct compositions reach completion and enforce every join and dependency (3304.811832ms)
+ℹ 448 dependency graphs, 6560 acceptances, 672 joins checked one prerequisite early.
+✔ Reopening each baseline and fully constrained step clears exactly its dependent work (86.703674ms)
+ℹ 410 reopenings checked against an independent traversal.
+✔ Each of the 70 rule additions and removals preserves evidence outside the affected branch (80.653294ms)
+✔ Insert and remove a custom checkpoint immediately before the D05 join (10.252893ms)
+✔ Rules and custom inserts at one anchor form an ordered chain after both original inputs (2.921193ms)
+✔ Custom parallel work survives pauses, branch edits, rework and a JSON history round trip (7.319202ms)
+✔ Invalid custom graphs reject cycles, missing IDs, duplicate IDs and malformed links (2.102779ms)
+✔ Invalid configurations cannot assign an unknown owner, bypass a join or add unknown rules (3.091899ms)
+✔ Actor ownership, evidence and explicit checkpoint confirmation are mandatory on replay (8.943921ms)
+✔ Imported history is validated from its first edition, including size and format limits (3.869432ms)
+✔ Five outcomes each generate eight functional draft configurations (30.612969ms)
+✔ The loading dock example holds release while the other 23 tables are packed (0.659985ms)
+✔ The offline application rebuilds byte for byte (963.810484ms)
+✔ GitHub description fits and all local documentation links resolve (7.140001ms)
+✔ Wiki navigation covers all pages in portable and owner-specific exports (4.507834ms)
+✔ All 14 wiki exercises refer to the correct rule and anchor (0.700175ms)
+✔ CLI regenerates the checked-in examples and validates saved sessions (2002.590572ms)
+✔ 100 different lead roles, missions and triggers across 10 sectors (13.201918ms)
+✔ Every Koali participant has a trace to the original workshop and its decisions (5.9116ms)
+✔ Every role workflow completes with and without its optional disruption (431.273739ms)
+ℹ 1290 accepted steps, 158 joins, 1250 premature releases rejected across 200 runs.
+✔ Each disruption invalidates only its target and dependent decisions (72.093849ms)
+✔ Embedded Studio script renders baseline, generated workflow, public projection and recovery controllers (592.430807ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3870.756841
+
+Index: Verified 100 roles, 44 Québec profiles and 73 workshop appearances.
+The 73 total includes the furniture pilot; 66 original Koali role appearances remain unchanged.
+Generated artifact verification: 11 composition artifacts reproduce byte for byte.
+
+Offline browser verification: attempted Playwright Chromium launch; the installed /usr/bin/chromium wrapper points to an absent executable in this environment. No real browser layout or interaction pass is claimed. The embedded script passed the minimal DOM runtime smoke test (W031, roadworks, saved furniture session, generated draft, public projection, recovery, History and Layout). The optional browser smoke script is provided for execution on a machine with Chromium.
